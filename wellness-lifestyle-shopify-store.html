@@ -88,6 +88,11 @@
     content="RethinkingWeb helps businesses innovate smarter and transform faster with managed IT services, AI agents, system integrations, cybersecurity, cloud and custom web and mobile development.">
   <meta name="twitter:image" content="https://www.rethinkingweb.com/images/og-image.png">
  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* The "See More Case Studies" row keeps every card at its normal width and centres them, so it looks right with 2 cards (candle card hidden)
+       and with 3 cards once it is restored. Phones keep the single column from css/case2.css. */
+    @media (min-width: 769px) { .cs-more-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 376px)); justify-content: center; } }
+  </style>
 </head>
 
 <body>
@@ -816,6 +821,8 @@
       <h2 class="section-title">See More <em>Case Studies</em></h2>
 
       <div class="cs-more-grid">
+        <!-- HIDDEN until the Home Fragrance & Candle Brand case study page exists (candle-home-fragrance-shopify-store.html).
+             To show it again: create that page, then remove this comment opener and the closer after the card.
         <article class="cs-card">
           <div class="cs-card__image">
             <img src="images/case-web-ecommercee.jpeg" alt="Shopify Storefront for a Home Fragrance & Candle Brand"
@@ -828,6 +835,7 @@
             <a href="candle-home-fragrance-shopify-store.html" class="cs-card__link">Learn more <span>→</span></a>
           </div>
         </article>
+        -->
         <article class="cs-card">
           <div class="cs-card__image">
             <img src="images/case-ecommerce.jpeg" alt="Shopify Storefront for a Skincare & Beauty Brand"
