@@ -3,791 +3,909 @@
 
   <!-- Core -->
   <url>
-    <loc>https://rethinkingweb.com/</loc>
+    <loc>https://www.rethinkingweb.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/about.html</loc>
+    <loc>https://www.rethinkingweb.com/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/contact.html</loc>
+    <loc>https://www.rethinkingweb.com/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/team.html</loc>
+    <loc>https://www.rethinkingweb.com/team</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/careers.html</loc>
+    <loc>https://www.rethinkingweb.com/careers</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/whyus.html</loc>
+    <loc>https://www.rethinkingweb.com/whyus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/testimonials.html</loc>
+    <loc>https://www.rethinkingweb.com/testimonials</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Services -->
   <url>
-    <loc>https://rethinkingweb.com/solutions.html</loc>
+    <loc>https://www.rethinkingweb.com/solutions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/consulting.html</loc>
+    <loc>https://www.rethinkingweb.com/consulting</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/consulting-providers.html</loc>
+    <loc>https://www.rethinkingweb.com/consulting-providers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/managed.html</loc>
+    <loc>https://www.rethinkingweb.com/managed</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/software.html</loc>
+    <loc>https://www.rethinkingweb.com/software</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/web-development.html</loc>
+    <loc>https://www.rethinkingweb.com/web-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/mobile-development.html</loc>
+    <loc>https://www.rethinkingweb.com/mobile-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/cloud.html</loc>
+    <loc>https://www.rethinkingweb.com/cloud</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/cyber.html</loc>
+    <loc>https://www.rethinkingweb.com/cyber</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/seo.html</loc>
+    <loc>https://www.rethinkingweb.com/seo</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/web-performance.html</loc>
+    <loc>https://www.rethinkingweb.com/web-performance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/airtable.html</loc>
+    <loc>https://www.rethinkingweb.com/airtable</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Staff Augmentation -->
   <url>
-    <loc>https://rethinkingweb.com/staff-augmentation.html</loc>
+    <loc>https://www.rethinkingweb.com/staff-augmentation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/specialist-staff-augmentation.html</loc>
+    <loc>https://www.rethinkingweb.com/specialist-staff-augmentation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/dedicated-expert-pods.html</loc>
+    <loc>https://www.rethinkingweb.com/dedicated-expert-pods</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/sme-on-demand.html</loc>
+    <loc>https://www.rethinkingweb.com/sme-on-demand</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/fractional-interim-leadership.html</loc>
+    <loc>https://www.rethinkingweb.com/fractional-interim-leadership</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/tool-experts.html</loc>
+    <loc>https://www.rethinkingweb.com/tool-experts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Integrations: hub + pillar pages -->
   <url>
-    <loc>https://rethinkingweb.com/integration-services.html</loc>
+    <loc>https://www.rethinkingweb.com/integration-services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/sap-business-one.html</loc>
+    <loc>https://www.rethinkingweb.com/sap-business-one</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio.html</loc>
+    <loc>https://www.rethinkingweb.com/attio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Integrations: Twenty CRM pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/twenty-gmail-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-gmail-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-outlook-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-outlook-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-stripe-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-stripe-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-intercom-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-intercom-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-hubspot-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/twenty-slack-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/twenty-slack-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: SAP Business One pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/sap-business-one-zuper-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/sap-business-one-zuper-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/sap-business-one-amazon-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/sap-business-one-amazon-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/sap-business-one-stripe-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/sap-business-one-stripe-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/sap-business-one-edi-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/sap-business-one-edi-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: Salesforce pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/salesforce-netsuite-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-netsuite-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce-sap-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-sap-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce-quickbooks-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-quickbooks-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce-marketo-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-marketo-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/salesforce-slack-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/salesforce-slack-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: Shopify pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/shopify-netsuite-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-netsuite-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify-sap-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-sap-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify-quickbooks-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-quickbooks-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify-shipstation-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-shipstation-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/shopify-amazon-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/shopify-amazon-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: WooCommerce pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-sap-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-sap-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-netsuite-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-netsuite-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-quickbooks-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-quickbooks-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-shipstation-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-shipstation-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-mailchimp-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-mailchimp-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: Attio pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/attio-gmail-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-gmail-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-outlook-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-outlook-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-hubspot-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-intercom-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-intercom-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-slack-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-slack-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/attio-stripe-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/attio-stripe-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: NetSuite pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/netsuite-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite-hubspot-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite-edi-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-edi-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite-avalara-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-avalara-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/netsuite-3pl-wms-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/netsuite-3pl-wms-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: QuickBooks pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-woocommerce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-woocommerce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-hubspot-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-stripe-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-stripe-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/quickbooks-pos-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/quickbooks-pos-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: Zoho pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/zoho-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho-shopify-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho-sap-business-one-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-sap-business-one-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho-quickbooks-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-quickbooks-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho-mailchimp-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-mailchimp-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zoho-twilio-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zoho-twilio-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Integrations: Zuper pairing pages -->
   <url>
-    <loc>https://rethinkingweb.com/zuper-salesforce-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-salesforce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-zoho-crm-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-zoho-crm-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-hubspot-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-quickbooks-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-quickbooks-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-freshsales-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-freshsales-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-business-central-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-business-central-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-billdozer-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-billdozer-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-stripe-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-stripe-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-slack-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-slack-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/zuper-zendesk-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/zuper-zendesk-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Industries -->
   <url>
-    <loc>https://rethinkingweb.com/industry.html</loc>
+    <loc>https://www.rethinkingweb.com/industry</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/healthcare.html</loc>
+    <loc>https://www.rethinkingweb.com/healthcare</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/banks.html</loc>
+    <loc>https://www.rethinkingweb.com/banks</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/non-profit.html</loc>
+    <loc>https://www.rethinkingweb.com/non-profit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/transportation.html</loc>
+    <loc>https://www.rethinkingweb.com/transportation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Case Studies -->
   <url>
-    <loc>https://rethinkingweb.com/case.html</loc>
+    <loc>https://www.rethinkingweb.com/case</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/language-institute.html</loc>
+    <loc>https://www.rethinkingweb.com/language-institute</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/fashion-ecommerce.html</loc>
+    <loc>https://www.rethinkingweb.com/fashion-ecommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/insurance-access-management.html</loc>
+    <loc>https://www.rethinkingweb.com/insurance-access-management</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/workstation-booking.html</loc>
+    <loc>https://www.rethinkingweb.com/workstation-booking</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/natural-products-ecommerce.html</loc>
+    <loc>https://www.rethinkingweb.com/natural-products-ecommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/university-transformation.html</loc>
+    <loc>https://www.rethinkingweb.com/university-transformation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/ecommerce-shipping-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/ecommerce-shipping-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/woocommerce-platform-migration.html</loc>
+    <loc>https://www.rethinkingweb.com/woocommerce-platform-migration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/saas-website-migration-wordpress.html</loc>
+    <loc>https://www.rethinkingweb.com/saas-website-migration-wordpress</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/field-service-management-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/field-service-management-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/security-workforce-management-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/security-workforce-management-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/custom-signage-ecommerce-woocommerce.html</loc>
+    <loc>https://www.rethinkingweb.com/custom-signage-ecommerce-woocommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/skincare-beauty-shopify-store.html</loc>
+    <loc>https://www.rethinkingweb.com/skincare-beauty-shopify-store</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/workplace-investigations-management-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/workplace-investigations-management-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/mobile-reference-app-flutter.html</loc>
+    <loc>https://www.rethinkingweb.com/mobile-reference-app-flutter</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/event-booking-ticketing-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/event-booking-ticketing-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/dance-studio-management-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/dance-studio-management-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/crm-implementation-home-improvement-retailer.html</loc>
+    <loc>https://www.rethinkingweb.com/crm-implementation-home-improvement-retailer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/survey-analytics-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/survey-analytics-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/healthcare-provider-booking-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/healthcare-provider-booking-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/environmental-impact-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/environmental-impact-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/influencer-marketing-commission-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/influencer-marketing-commission-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/job-portal-platform-australia.html</loc>
+    <loc>https://www.rethinkingweb.com/job-portal-platform-australia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/food-delivery-commerce-app.html</loc>
+    <loc>https://www.rethinkingweb.com/food-delivery-commerce-app</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/ai-language-testing-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/ai-language-testing-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/real-estate-agent-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/real-estate-agent-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/community-accounting-management-portal.html</loc>
+    <loc>https://www.rethinkingweb.com/community-accounting-management-portal</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/government-tenders-bidding-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/government-tenders-bidding-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/digital-museum-collection-management.html</loc>
+    <loc>https://www.rethinkingweb.com/digital-museum-collection-management</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/field-operations-mobile-app.html</loc>
+    <loc>https://www.rethinkingweb.com/field-operations-mobile-app</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/d2c-logistics-integration-ecommerce.html</loc>
+    <loc>https://www.rethinkingweb.com/d2c-logistics-integration-ecommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/marketing-analytics-trading-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/marketing-analytics-trading-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/hospital-web-performance-optimization.html</loc>
+    <loc>https://www.rethinkingweb.com/hospital-web-performance-optimization</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/crm-integration-stock-broking-firm.html</loc>
+    <loc>https://www.rethinkingweb.com/crm-integration-stock-broking-firm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/data-loss-prevention-insurance-company.html</loc>
+    <loc>https://www.rethinkingweb.com/data-loss-prevention-insurance-company</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/corporate-gifting-rewards-platform.html</loc>
+    <loc>https://www.rethinkingweb.com/corporate-gifting-rewards-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/naati-exam-prep-mobile-app.html</loc>
+    <loc>https://www.rethinkingweb.com/naati-exam-prep-mobile-app</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/financial-services-page-speed-optimization.html</loc>
+    <loc>https://www.rethinkingweb.com/financial-services-page-speed-optimization</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/healthcare-accounting-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/healthcare-accounting-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/wellness-lifestyle-shopify-store.html</loc>
+    <loc>https://www.rethinkingweb.com/wellness-lifestyle-shopify-store</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/accounting-scheduling-software-integration.html</loc>
+    <loc>https://www.rethinkingweb.com/accounting-scheduling-software-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/accounting-platform-migration-zoho-books.html</loc>
+    <loc>https://www.rethinkingweb.com/accounting-platform-migration-zoho-books</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/accessibility-compliance-testing-edtech.html</loc>
+    <loc>https://www.rethinkingweb.com/accessibility-compliance-testing-edtech</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Legal -->
   <url>
-    <loc>https://rethinkingweb.com/privacy.html</loc>
+    <loc>https://www.rethinkingweb.com/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://rethinkingweb.com/terms.html</loc>
+    <loc>https://www.rethinkingweb.com/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+
+  <!-- AI agents -->
+  <url>
+    <loc>https://www.rethinkingweb.com/agent</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/voice-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/customer-support-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/sales-and-crm-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/finance-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/operations-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/email-and-document-agents</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/agent-governance</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/ai-workflow-audit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Integrations -->
+  <url>
+    <loc>https://www.rethinkingweb.com/salesforce-zuper-integration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/salesforce-zuper-crm-integration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/zuper-netsuite-integration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/zuper-netsuite-invoice-sync</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/zuper-zoho-books-integration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/zuper-zoho-finance-integration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Case studies -->
+  <url>
+    <loc>https://www.rethinkingweb.com/ai-roleplay-training-lms</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/ai-travel-assistant</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/b2b-wholesale-buyer-chatbot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/cbct-conversational-sales-agent</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/structural-engineering-pdf-chatbot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/whatsapp-task-scheduling-agent</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://www.rethinkingweb.com/blog</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
