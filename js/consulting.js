@@ -232,10 +232,12 @@ if (track && prevBtn && nextBtn) {
         reject(new Error('reCAPTCHA script did not load.'));
         return;
       }
+      /* If Google never answers (blocked, offline, wrong key) stop waiting, so the form shows an error instead of sitting on "Sending...". */
+      const timer = setTimeout(() => reject(new Error('reCAPTCHA timed out.')), 10000);
       grecaptcha.ready(() => {
         grecaptcha.execute(RECAPTCHA_SITE_KEY, { action: RECAPTCHA_ACTION })
-          .then(resolve)
-          .catch(reject);
+          .then(t => { clearTimeout(timer); resolve(t); })
+          .catch(e => { clearTimeout(timer); reject(e); });
       });
     });
   }
