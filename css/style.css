@@ -1541,7 +1541,7 @@ input, select, textarea, button { font-family: inherit; }
   border: 1.5px solid var(--border, #E8E2DC);
   border-radius: 8px;
   font-family: var(--font-display, "Inter Tight", Sans-serif);
-clamp:(3rem, 4.5rem, 5vw);
+  clamp:(3rem, 4.5rem, 5vw);
   font-weight: 600;
 
    
