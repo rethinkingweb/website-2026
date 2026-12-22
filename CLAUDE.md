@@ -40,6 +40,10 @@ When adding a new page, include `css/base.css` (first), the page CSS, Tailwind C
 
 Brand colors and neutrals are CSS custom properties in `css/base.css` (e.g. `--orange: #F04E23`, `--charcoal`, `--bg`, `--border`). Dark-mode overrides live there too under `body.dark`. Keep token names consistent; dark mode only works for elements that consume the variables.
 
+## Blog: generated files
+
+`blog/*.html`, the cards in `blog.html` and the `BLOG-POSTS` block in `sitemap.xml` are generated from WordPress by `scripts/build_blog.py` (hourly, via GitHub Actions). Never edit them by hand. For shared changes such as the nav or footer, edit `blog.html` and the post template `blog-post.html`, then run the script. Keep the `<!-- BLOG...:START/END -->` markers. Details: `scripts/README.md`.
+
 ## Forms: EmailJS, no backend
 
 Contact/consultation forms submit client-side via EmailJS — there is no server endpoint despite some HTML still carrying `action="contact-submit.php"` (it's stripped at runtime).

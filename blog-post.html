@@ -8,12 +8,16 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog Post | RethinkingWeb</title>
   <base href="/">
+  <!-- BLOG-POST:HEAD:START -->
+  <!-- This file is the template for blog/<slug>.html (see scripts/README.md).
+       Served directly it is only a noindex stub that forwards old ?slug= links. -->
+  <title>Blog Post | RethinkingWeb</title>
   <meta name="description" content="RethinkingWeb blog post." />
+  <meta name="robots" content="noindex, follow" />
+  <!-- BLOG-POST:HEAD:END -->
   <link rel="stylesheet" href="/css/base.css" />
   <link rel="stylesheet" href="/css/style.css" />
-  <link rel="canonical" href="https://www.rethinkingweb.com/blog" />
    
   <script>
     tailwind.config = {
@@ -662,7 +666,12 @@
   <main class="rw-blog-section">
     <div class="rw-blog-container">
       <article id="rw-post" class="rw-post">
-        <div class="rw-blog-state">Loading post…</div>
+        <!-- BLOG-POST:BODY:START -->
+        <div class="rw-blog-state">
+          This article has moved.<br /><br />
+          <a class="rw-post-back" href="/blog">&larr; Back to all posts</a>
+        </div>
+        <!-- BLOG-POST:BODY:END -->
       </article>
     </div>
   </main>
@@ -791,8 +800,10 @@
     </div>
   </footer>
   <script src="/js/theme.js"></script>
-  <script src="/js/wp-config.js"></script>
+  <script src="/js/blog-nav.js"></script>
+  <!-- BLOG-POST:SCRIPTS:START -->
   <script src="/js/blog-post.js"></script>
+  <!-- BLOG-POST:SCRIPTS:END -->
 </body>
 
 </html>

@@ -1,2 +1,89 @@
-# macOS
+# Only files the live website (or its build script) needs belong in this repo:
+# everything committed here is publicly served. Already tracked files are not
+# affected by these rules. To add an exception, use a "!" line.
+
+# OS / editor
 .DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Working material (audits, exports, notes)
+Improvements/
+Improvements/RethinkingWeb SEO and Internal Link Audit.xlsx - Summary.csv
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.tsv
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.odt
+*.ods
+*.rtf
+*.txt
+!robots.txt
+!llms.txt
+!ads.txt
+!security.txt
+*.md
+!/CLAUDE.md
+!/scripts/README.md
+
+# Design sources
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd
+
+# Archives, dumps, backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.sql
+*.sqlite
+*.db
+*.bak
+*.old
+*.orig
+*.rej
+*.tmp
+*.temp
+*.log
+
+# Scripts and Python output (scripts/ holds the blog generator)
+*.py
+!/scripts/*.py
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.bat
+*.cmd
+*.ps1
+*.sh
+
+# Dry run output of scripts/build_blog.py --out
+/tmp_blog/
+
+# Tooling and secrets
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+.claude/settings.local.json

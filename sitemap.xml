@@ -904,8 +904,78 @@
   <!-- Blog -->
   <url>
     <loc>https://www.rethinkingweb.com/blog</loc>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <!-- BLOG-POSTS:START -->
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/how-to-map-data-fields-correctly-across-4-connected-platforms</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/building-a-zapier-free-integration-stack-native-vs-middleware-sync</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/retail-e-commerce-why-inventory-and-crm-sync-needs-to-be-real-time</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/home-services-businesses-connecting-dispatch-invoicing-and-payments-in-one-flow</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/native-integrations-vs-custom-api-builds-which-does-your-business-need</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/the-hidden-cost-of-disconnected-software-and-how-bidirectional-sync-fixes-it</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/integration-checklist-10-things-to-verify-before-going-live-with-a-new-sync</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/choosing-the-right-integration-partner-questions-to-ask-before-you-sign</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/multi-system-integration-connecting-3-4-tools-without-breaking-your-workflow</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/local-actions-and-other-engagements-in-google-ads</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rethinkingweb.com/blog/what-happens-when-a-customer-orders-a-product-online</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- BLOG-POSTS:END -->
 
 </urlset>
