@@ -736,7 +736,8 @@
             <div class="sap-badge"><span class="badge__dot"></span> Accounting Integration</div>
             <h1 class="sap-hero__title">Salesforce <em>+ QuickBooks</em> Integration</h1>
             <p class="sap-hero__sub">
-              Connect <strong>Salesforce</strong> to QuickBooks so a closed-won opportunity becomes an invoice without
+              Connect <strong data-platform="salesforce">Salesforce</strong> to <strong
+                data-platform="quickbooks">QuickBooks</strong> so a closed-won opportunity becomes an invoice without
               anyone retyping it — and so reps can see what's been paid without interrupting finance.
             </p>
             <div class="sap-hero__cta">
@@ -896,8 +897,8 @@
           <i class="fas fa-circle-check"></i>
           <p><strong>The truth most vendors won't tell you:</strong> if your flow really is opportunity &rarr; invoice
             &rarr; payment status on QuickBooks Online, a pre-built connector is a fine answer and we'll help you
-            configure it. Custom middleware earns its cost when Desktop, multi-entity company files, or approval logic
-            enter the picture.</p>
+            configure it. Custom middleware earns its cost when Desktop, multi-entity company files, approval logic, or
+            non-standard objects enter the picture.</p>
         </div>
       </div>
     </section>
@@ -940,8 +941,8 @@
         </div>
         <div class="sap-body reveal">
           <p>The number moves most on whether you're on <strong>QuickBooks Online or Desktop</strong> (Desktop's Web
-            Connector adds setup), <strong>object count</strong>, and whether records sync <strong>one-way or
-              bi-directionally</strong>. We quote a fixed price after a scoping call, so you know the cost before we
+            Connector adds setup), <strong>object count</strong>, whether records sync <strong>one-way or
+              bi-directionally</strong>, and whether you run <strong>multiple company files</strong>. We quote a fixed price after a scoping call, so you know the cost before we
             write a line of code.</p>
         </div>
       </div>
@@ -997,7 +998,7 @@
           <div class="sap-step reveal">
             <div class="sap-step__num">4</div>
             <h4>Test</h4>
-            <p>We run real deals end to end — amendments, credit notes, duplicates, and failures.</p>
+            <p>We run real deals end to end — amendments, cancellations, credit notes, duplicates, and failures.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">5</div>
@@ -1046,6 +1047,14 @@
             <div class="sap-faq__a">
               <p>Yes. Invoice status, balance, and payment dates are pushed back onto the Salesforce account or
                 opportunity, so reps stop asking finance for updates.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">Do you handle duplicate customer records?<i
+                class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Yes. We define matching rules on a shared external ID and run a de-duplication pass before go-live,
+                since duplicates are the most common cause of failed syncs.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">

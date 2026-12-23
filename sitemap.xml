@@ -405,11 +405,6 @@
 
   <!-- Integrations: QuickBooks pairing pages -->
   <url>
-    <loc>https://www.rethinkingweb.com/quickbooks-salesforce-integration</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.rethinkingweb.com/quickbooks-hubspot-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
