@@ -251,6 +251,7 @@
   <!-- Integrations: Salesforce pairing pages -->
   <url>
     <loc>https://www.rethinkingweb.com/salesforce-netsuite-integration</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -325,6 +326,7 @@
   </url>
   <url>
     <loc>https://www.rethinkingweb.com/woocommerce-quickbooks-integration</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -383,11 +385,6 @@
 
   <!-- Integrations: NetSuite pairing pages -->
   <url>
-    <loc>https://www.rethinkingweb.com/netsuite-salesforce-integration</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.rethinkingweb.com/netsuite-shopify-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -421,11 +418,6 @@
   </url>
   <url>
     <loc>https://www.rethinkingweb.com/quickbooks-shopify-integration</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.rethinkingweb.com/quickbooks-woocommerce-integration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

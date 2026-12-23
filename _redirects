@@ -2,6 +2,18 @@
 # to new flat, extension-less URLs. 301 = permanent (preserves SEO value).
 # Generated 2026-08-21 from the "Top pages" GSC export.
 
+# --- consolidated pages: duplicate -> primary (keep above the /integrations/ rules) ---
+/netsuite-salesforce-integration                       /salesforce-netsuite-integration     301
+/netsuite-salesforce-integration.html                  /salesforce-netsuite-integration     301
+/netsuite-salesforce-integration/                      /salesforce-netsuite-integration     301
+/integrations/netsuite-salesforce-integration.html     /salesforce-netsuite-integration     301
+/integrations/netsuite-salesforce-integration          /salesforce-netsuite-integration     301
+/quickbooks-woocommerce-integration                    /woocommerce-quickbooks-integration  301
+/quickbooks-woocommerce-integration.html               /woocommerce-quickbooks-integration  301
+/quickbooks-woocommerce-integration/                   /woocommerce-quickbooks-integration  301
+/integrations/quickbooks-woocommerce-integration.html  /woocommerce-quickbooks-integration  301
+/integrations/quickbooks-woocommerce-integration       /woocommerce-quickbooks-integration  301
+
 # --- /integrations/ pages -> flat top-level slug ---
 /integrations/sap-business-one.html                    /sap-business-one                    301
 /integrations/quickbooks.html                          /quickbooks                          301
@@ -20,6 +32,8 @@
 /integrations/woocommerce-netsuite-integration.html    /woocommerce-netsuite-integration    301
 /integrations/zoho-salesforce-integration.html         /zoho-salesforce-integration         301
 /integrations/zuper-hubspot-integration.html           /zuper-hubspot-integration           301
+/integrations/salesforce-netsuite-integration.html     /salesforce-netsuite-integration     301
+/integrations/woocommerce-quickbooks-integration.html  /woocommerce-quickbooks-integration  301
 
 # --- other root-level .html pages -> extension-less ---
 /web-performance.html                                  /web-performance                     301

@@ -470,3 +470,24 @@ document.querySelectorAll('.sap-faq__q').forEach(btn => {
     }
   });
 });
+
+/* ── Hero: bold the platform whose hub page the visitor came from ──
+   Opt-in through [data-platform="<hub slug>"] inside .sap-hero__sub.
+   The <strong> in the HTML is the default for every other entry point. */
+(function () {
+  const names = document.querySelectorAll('.sap-hero__sub [data-platform]');
+  if (!names.length || !document.referrer) return;
+
+  const from = new URL(document.referrer);
+  if (from.origin !== window.location.origin) return;
+
+  const slug = from.pathname.replace(/^\/|\/$|\.html$/g, '');
+  if (![...names].some(el => el.dataset.platform === slug)) return;
+
+  names.forEach(el => {
+    const next = document.createElement(el.dataset.platform === slug ? 'strong' : 'span');
+    next.dataset.platform = el.dataset.platform;
+    next.textContent = el.textContent;
+    el.replaceWith(next);
+  });
+})();
