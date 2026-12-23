@@ -10,12 +10,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shopify + QuickBooks Integration: Online &amp; Desktop</title>
   <meta name="description"
-    content="Connect Shopify and QuickBooks Online or Desktop: orders, refunds, fees, sales tax and payouts reconciled, with item updates back to your store." />
+    content="Connect Shopify to QuickBooks and QuickBooks to Shopify, Online or Desktop: orders, refunds, fees, sales tax, payouts and items. See prices and timelines." />
   <link rel="canonical" href="https://www.rethinkingweb.com/shopify-quickbooks-integration" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/sap-business-one-integration.css" />
   <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/case-cards.css" />
   <base href="/">
   
 
@@ -63,7 +64,7 @@
     "serviceType": "Ecommerce Accounting Integration",
     "provider": { "@type": "Organization", "name": "RethinkingWeb", "url": "https://www.rethinkingweb.com/" },
     "areaServed": "Global",
-    "description": "Integration between Shopify and QuickBooks Online or Desktop: orders, refunds, fees, sales tax and payouts into QuickBooks, with configurable item and stock updates back to Shopify.",
+    "description": "Integration between Shopify and QuickBooks in both directions: orders, customers, refunds, fees, sales tax and payouts into QuickBooks, with products and items matched both ways.",
     "url": "https://www.rethinkingweb.com/shopify-quickbooks-integration"
   }
   </script>
@@ -108,7 +109,7 @@
   <meta property="og:site_name" content="RethinkingWeb">
   <meta property="og:title" content="Shopify + QuickBooks Integration: Online &amp; Desktop">
   <meta property="og:description"
-    content="Connect Shopify and QuickBooks Online or Desktop: orders, refunds, fees, sales tax and payouts reconciled, with item updates back to your store.">
+    content="Connect Shopify to QuickBooks and QuickBooks to Shopify, Online or Desktop: orders, refunds, fees, sales tax, payouts and items. See prices and timelines.">
   <meta property="og:url" content="https://www.rethinkingweb.com/shopify-quickbooks-integration">
   <meta property="og:image" content="https://www.rethinkingweb.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -117,7 +118,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shopify + QuickBooks Integration: Online &amp; Desktop">
   <meta name="twitter:description"
-    content="Connect Shopify and QuickBooks Online or Desktop: orders, refunds, fees, sales tax and payouts reconciled, with item updates back to your store.">
+    content="Connect Shopify to QuickBooks and QuickBooks to Shopify, Online or Desktop: orders, refunds, fees, sales tax, payouts and items. See prices and timelines.">
   <meta name="twitter:image" content="https://www.rethinkingweb.com/images/og-image.png">
  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -713,15 +714,17 @@
             </nav>
             <div class="sap-badge"><span class="badge__dot"></span> Ecommerce ↔ Accounting Integration</div>
             <h1 class="sap-hero__title">Shopify <em>+ QuickBooks</em> Integration</h1>
-            <p class="sap-hero__sub">Connect <strong data-platform="shopify">Shopify</strong> to <span
-              data-platform="quickbooks">QuickBooks</span> Online or Desktop, in both directions. Orders, refunds,
-              fees and sales tax post to your books, so every payout matches the bank deposit without CSV exports.
-              Item and stock updates can flow from QuickBooks back to your store, where your setup supports it. We're
-              independent of any one accounting app, so we'll tell you honestly whether a ready-made connector or
-              custom middleware fits your bookkeeping.</p>
+            <p class="sap-hero__sub">We connect <strong data-platform="shopify">Shopify</strong> and <span
+              data-platform="quickbooks">QuickBooks</span> in both directions: Shopify to QuickBooks and QuickBooks to
+              Shopify. Every order becomes a QuickBooks invoice, payouts match the fees Shopify actually deducted,
+              sales tax stays correct across jurisdictions, and items stay matched between both systems, with no CSV
+              exports and no month-end guessing at what Shopify Payments actually deposited, so your books close on
+              day two, not day twelve. We work independently of any one accounting app, so we'll tell you honestly
+              whether Shopify's own QuickBooks channel, an app-store connector, or custom middleware fits your
+              bookkeeping.</p>
             <div class="sap-hero__cta">
               <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-              <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+              <a href="#cost" class="btn btn--outline btn--lg">See Integration Pricing</a>
             </div>
           </div>
 
@@ -769,17 +772,31 @@
           <h2 class="section-title">What Is Shopify <em>+ QuickBooks</em> Integration?</h2>
         </div>
         <div class="sap-body reveal">
-          <p>Shopify-QuickBooks integration is the automated exchange of orders, customers, items, payouts, fees and
-            sales tax between your Shopify store and QuickBooks Online or QuickBooks Desktop. Rather than your
-            bookkeeper creating an invoice for every order by hand, the integration books each sale with the correct
-            product, tax, shipping and discount lines.</p>
-          <p>A store generates accounting entries faster than anyone can key them. Discounts, shipping income, sales
-            tax, gateway fees and refunds all need to land in the right accounts, and that account mapping is what
-            decides whether the numbers can be trusted.</p>
-          <p>It works in two directions. <strong>Shopify to QuickBooks</strong> carries the financial record of what
-            you sold. <strong>QuickBooks to Shopify</strong> can carry item details and stock levels back to the
-            store. The first is needed by almost every merchant; the second depends on where you manage your
-            products.</p>
+          <p>Shopify-QuickBooks integration is the automated exchange of orders, invoices, payouts, fees, and sales
+            tax between your Shopify store and QuickBooks Online. Rather than your bookkeeper manually creating an
+            invoice for every order and later trying to match a lump-sum Shopify Payments deposit against dozens of
+            individual sales, the integration books each transaction with the correct product, tax, discount, and fee
+            breakdown as it happens.</p>
+          <p>A Shopify store generates accounting entries faster than anyone can key them. Orders, discounts, shipping
+            income, sales tax, gateway fees, and refunds all need to land in the right accounts — and the Shopify
+            payout that hits the bank is a net figure that bundles dozens of transactions together.</p>
+          <p>This integration posts Shopify orders into QuickBooks as invoices or sales receipts with tax, shipping,
+            and discounts mapped to the right accounts, creates credit memos for refunds, and reconciles each Shopify
+            payout against the transactions and fees inside it so the bank feed matches without manual work.</p>
+        </div>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">Shopify to QuickBooks</h3>
+            <p>Orders, customers, refunds, payouts, processing fees, sales tax and optional daily summaries post from
+              your store into your books. <a href="#cost" class="font-semibold" style="color:var(--orange)">See
+              pricing</a></p>
+          </div>
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">QuickBooks to Shopify</h3>
+            <p>Products and items are matched in both directions, with tax and item settings flowing back to your
+              store for consistency. <a href="#cost" class="font-semibold" style="color:var(--orange)">See
+              pricing</a></p>
+          </div>
         </div>
       </div>
     </section>
@@ -790,91 +807,89 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Data Flow</div>
           <h2 class="section-title">What Data Syncs Between <em>Shopify &amp; QuickBooks</em>?</h2>
-          <p class="sap-lead">We build both directions, but they aren't mirror images. Accounting data moves one way,
-            from the sale into the books. Product data can move either way, once you decide which system is in charge
-            of it.</p>
+          <p class="sap-lead">We build both directions. Most data moves from Shopify into QuickBooks, products and
+            items are matched both ways, and tax and item settings occasionally flow back for consistency. High-volume
+            stores often summarize by day rather than posting every order individually — we scope that with you.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to QuickBooks: sales into your books</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to QuickBooks</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Orders</strong></td>
-                <td>One-way</td>
-                <td>Each order becomes a QuickBooks sales receipt or invoice with line items, tax, shipping and
-                  discount lines mapped to the right accounts</td>
-              </tr>
-              <tr>
-                <td><strong>Customers</strong></td>
-                <td>One-way</td>
-                <td>Buyers matched to existing records or created, so you avoid duplicate customer entries</td>
-              </tr>
-              <tr>
-                <td><strong>Refunds &amp; returns</strong></td>
-                <td>One-way</td>
-                <td>Credit memos or refund receipts recorded against the original sale to keep revenue accurate</td>
+                <td><strong>Orders / invoices</strong></td>
+                <td>Shopify → QuickBooks</td>
+                <td>Each order becomes a QuickBooks sales receipt or invoice with correct line items and tax,
+                  shipping, and discount lines mapped</td>
               </tr>
               <tr>
                 <td><strong>Payouts</strong></td>
-                <td>One-way</td>
-                <td>Shopify Payments deposits split into gross sales, fees and net, then matched to the bank feed</td>
+                <td>Shopify → QuickBooks</td>
+                <td>Shopify Payments deposits split into gross sales, fees, and net, matched to bank feed</td>
               </tr>
               <tr>
                 <td><strong>Processing fees</strong></td>
-                <td>One-way</td>
-                <td>Booked to an expense account rather than lost inside the deposit</td>
+                <td>Shopify → QuickBooks</td>
+                <td>Payment processing fees split to an expense account and booked as an expense line rather than lost
+                  inside the deposit</td>
               </tr>
               <tr>
                 <td><strong>Sales tax</strong></td>
-                <td>One-way</td>
+                <td>Shopify → QuickBooks</td>
                 <td>Tax collected per order mapped to the correct tax agency and jurisdiction</td>
               </tr>
               <tr>
+                <td><strong>Refunds &amp; returns</strong></td>
+                <td>Shopify → QuickBooks</td>
+                <td>Credit memos or refund receipts created against the original sale to keep revenue accurate</td>
+              </tr>
+              <tr>
+                <td><strong>Customers</strong></td>
+                <td>Shopify → QuickBooks</td>
+                <td>Buyer records created or matched to existing customers to avoid duplicate customer entries</td>
+              </tr>
+              <tr>
                 <td><strong>Daily summaries</strong></td>
-                <td>One-way, optional</td>
-                <td>Journal-style rollups instead of individual orders, for stores with high order volume</td>
+                <td>Shopify → QuickBooks</td>
+                <td>Optional journal-style rollups for stores with high order volume</td>
+              </tr>
+              <tr>
+                <td><strong>Products &amp; items</strong></td>
+                <td>Both directions</td>
+                <td>SKUs matched to QuickBooks items so revenue reports by product</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">QuickBooks to Shopify: item and stock updates</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">QuickBooks to Shopify</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Products &amp; items</strong></td>
-                <td>Configurable, either way</td>
-                <td>SKUs matched to QuickBooks items so revenue reports by product. Where QuickBooks holds the item
-                  list, item details can update the matching Shopify products</td>
+                <td>Both directions</td>
+                <td>SKUs matched to QuickBooks items so revenue reports by product</td>
               </tr>
               <tr>
-                <td><strong>Stock levels</strong></td>
-                <td>Conditional</td>
-                <td>Quantities can update Shopify if you track inventory in QuickBooks and the chosen connector or
-                  custom build supports it</td>
+                <td><strong>Tax &amp; item settings</strong></td>
+                <td>QuickBooks → Shopify</td>
+                <td>Tax and item settings occasionally flowing back for consistency</td>
               </tr>
             </tbody>
           </table>
-        </div>
-        <div class="sap-callout reveal">
-          <i class="fas fa-circle-check"></i>
-          <p><strong>What doesn't flow back:</strong> orders, payouts, fees and tax start in Shopify and are only
-            recorded in QuickBooks. We also set one owner for each product field, because letting both systems edit
-            the same price or quantity is how syncs start overwriting each other.</p>
         </div>
       </div>
     </section>
@@ -887,19 +902,16 @@
           <h2 class="section-title">Why Are Shopify Payouts <em>Hard to Reconcile</em>?</h2>
         </div>
         <div class="sap-body reveal">
-          <p>The hard part of Shopify-QuickBooks accounting isn't the order itself. It's the payout. The Shopify
-            payout that hits the bank is a net figure that bundles dozens of transactions together, and untangling it
-            into gross sales, fees, refunds and tax by hand is where most bookkeeping errors and delayed month-ends
-            come from.</p>
-          <p>A properly built integration reconciles each payout against the transactions and fees inside it, so your
-            P&amp;L reflects what actually happened at checkout. Payments taken through other gateways settle
-            separately from Shopify Payments, so they need their own mapping.</p>
+          <p>The hard part of Shopify-QuickBooks accounting isn't the order itself — it's the payout. Shopify deposits
+            a net amount after processing fees, and untangling that back into gross sales, fees, refunds, and tax by
+            hand is where most bookkeeping errors and delayed month-ends come from. A properly built integration
+            reconciles that automatically, so your P&amp;L reflects what actually happened at checkout.</p>
         </div>
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
           <p><strong>Where a template usually falls short:</strong> pushing an order into QuickBooks is the easy half.
-            Matching a bundled payout back to the individual orders and fees inside it, so the bank reconciliation
-            actually clears, is where most templated connectors stop.</p>
+            Matching a bundled Shopify payout back to the individual orders and fees inside it — so the bank
+            reconciliation actually clears — is where most templated connectors stop.</p>
         </div>
       </div>
     </section>
@@ -909,12 +921,12 @@
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Methods</div>
-          <h2 class="section-title">How Do You Connect <em>Shopify to QuickBooks</em>?</h2>
-          <p class="sap-lead">Two things decide the method: which QuickBooks edition you run, and how much of your
-            bookkeeping is non-standard. QuickBooks Online has a large app ecosystem, so many stores can use a proven
-            app rather than custom code.</p>
+          <h2 class="section-title">How Do You Connect <em>Shopify to QuickBooks</em> and QuickBooks to Shopify?</h2>
+          <p class="sap-lead">QuickBooks Online has a large app ecosystem, so most Shopify-QuickBooks integrations use
+            a proven app rather than custom code — the decision is which app matches your order volume and tax
+            complexity.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">App, iPaaS or custom build</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Choosing an approach</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
@@ -927,28 +939,27 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Shopify Connector by QuickBooks</strong></td>
-                <td>Intuit's own app for QuickBooks Online. It imports sales, refunds, fees and payouts</td>
-                <td>Simple QuickBooks Online stores that want a first-party option</td>
-                <td>Check tax handling and stock sync against your setup; it runs periodically, not instantly</td>
+                <td><strong>App Store connector (e.g. A2X, Synder)</strong></td>
+                <td>Purpose-built apps that summarize Shopify payouts into clean QuickBooks entries</td>
+                <td>Most merchants — proven, well-supported, handles the payout math</td>
+                <td>Monthly subscription tied to order volume tier</td>
               </tr>
               <tr>
-                <td><strong>App-store connector (e.g. A2X, Synder)</strong></td>
-                <td>Purpose-built accounting apps. A2X posts a summary entry per payout; Synder can post per
-                  transaction or as summaries</td>
-                <td>Stores that need clean payout accounting without custom code</td>
-                <td>Monthly subscription; confirm support for your QuickBooks edition</td>
+                <td><strong>Native Shopify-QuickBooks channel</strong></td>
+                <td>Direct connection built into Shopify's admin</td>
+                <td>Very simple stores wanting a no-cost basic sync</td>
+                <td>Limited tax and fee handling for complex setups</td>
               </tr>
               <tr>
-                <td><strong>iPaaS (Make, n8n, Zapier, Celigo)</strong></td>
-                <td>Workflows or templates that call both APIs</td>
-                <td>Standard order-to-invoice flows, non-standard bookkeeping rules, or multi-entity setups</td>
-                <td>Payout reconciliation and fee splitting usually need custom logic</td>
+                <td><strong>iPaaS orchestration (Make, n8n)</strong></td>
+                <td>Custom workflow calling both APIs directly</td>
+                <td>Non-standard bookkeeping rules or multi-entity setups</td>
+                <td>Needs a partner who understands both accounting and APIs</td>
               </tr>
               <tr>
                 <td><strong>Custom middleware</strong></td>
-                <td>Bespoke integration built on both APIs</td>
-                <td>High transaction volume, multi-currency, or franchise and multi-entity accounting</td>
+                <td>Bespoke integration for high-volume or multi-currency books</td>
+                <td>High transaction volume, multi-currency, or franchise/multi-entity accounting</td>
                 <td>Highest build cost, justified only at scale</td>
               </tr>
             </tbody>
@@ -957,16 +968,18 @@
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
           <p><strong>The truth most vendors won't tell you:</strong> for most single-currency Shopify stores, a proven
-            app-store connector is genuinely the right call. We'll configure and validate it rather than build
-            something custom you don't need.</p>
+            app-store connector like A2X is genuinely the right call — we'll configure and validate it rather than
+            build something custom you don't need.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">QuickBooks Online and QuickBooks Desktop connect differently</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">How we build it: QuickBooks Online and Desktop</h3>
+        <p class="sap-lead">Shopify's side is straightforward. The real decision is your QuickBooks edition — Online
+          connects over its cloud REST API, Desktop needs the Web Connector.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Connection</th>
-                <th>How it works</th>
+                <th>Approach</th>
+                <th>What it is</th>
                 <th>Best for</th>
                 <th>Watch out for</th>
               </tr>
@@ -974,69 +987,30 @@
             <tbody>
               <tr>
                 <td><strong>Shopify Admin API &amp; webhooks</strong></td>
-                <td>Shopify's GraphQL Admin API, plus webhooks for order and refund events</td>
-                <td>Picking up sales as they happen, for either QuickBooks edition</td>
-                <td>Webhook delivery needs retry handling and a check for missed events</td>
+                <td>GraphQL/REST access plus real-time order and refund events</td>
+                <td>Posting sales the moment they happen</td>
+                <td>Webhook delivery needs retry handling on your side</td>
               </tr>
               <tr>
                 <td><strong>QuickBooks Online REST API</strong></td>
                 <td>Cloud REST API secured with OAuth 2.0</td>
-                <td>Modern builds on QuickBooks Online, with near real-time posting</td>
+                <td>Modern builds on QBO, near real-time posting</td>
                 <td>Rate limits; production app review before go-live</td>
               </tr>
               <tr>
-                <td><strong>QuickBooks Desktop: Web Connector</strong></td>
+                <td><strong>Web Connector (Desktop / QBXML)</strong></td>
                 <td>Intuit tool that exchanges QBXML with the local company file</td>
-                <td>QuickBooks Desktop files that can't be reached from the cloud</td>
-                <td>Polls on a schedule only, and runs on the host machine</td>
+                <td>QuickBooks Desktop stores that can't be reached from the cloud</td>
+                <td>Polling schedule only; runs on the host machine</td>
+              </tr>
+              <tr>
+                <td><strong>iPaaS connectors</strong></td>
+                <td>Pre-built templates on Zapier, Celigo, or Make</td>
+                <td>Standard order-to-invoice flows going live fast</td>
+                <td>Payout reconciliation and fee splitting usually need custom logic</td>
               </tr>
             </tbody>
           </table>
-        </div>
-        <div class="sap-body reveal">
-          <p><strong>If you're on Desktop:</strong> Intuit retires Desktop versions on a published schedule and
-            stopped selling new US subscriptions to Pro Plus, Premier Plus and Mac Plus after September 30, 2024. We
-            check that your version is still supported before recommending a Desktop build over a move to Online.</p>
-        </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Access and security</h3>
-        <div class="sap-body reveal">
-          <p>QuickBooks Online connections use OAuth 2.0, so you authorize access in your own Intuit account and can
-            revoke it there; the integration never needs your password. The Web Connector instead runs on your own
-            machine, next to the company file. On the Shopify side, an app only receives the access scopes you
-            approve, so it should be limited to the data the sync uses.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ───────── POSTING LEVEL ───────── -->
-    <section class="sap-section">
-      <div class="container">
-        <div class="sap-section__head reveal">
-          <div class="section-label">Posting</div>
-          <h2 class="section-title">Per-Order or <em>Daily Summary</em> Posting?</h2>
-        </div>
-        <div class="sap-body reveal">
-          <p>It depends on volume. <strong>Per-order posting</strong> gives you customer-level detail in QuickBooks. A
-            <strong>daily summary</strong> keeps the file lean by posting journal-style rollups instead. We usually
-            recommend summaries above a few hundred orders a day, and we agree the choice with you before anything is
-            mapped.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ───────── SALES TAX ───────── -->
-    <section class="sap-section sap-section--alt">
-      <div class="container">
-        <div class="sap-section__head reveal">
-          <div class="section-label">Tax &amp; Currency</div>
-          <h2 class="section-title">Sales Tax and <em>Multi-Currency</em></h2>
-        </div>
-        <div class="sap-body reveal">
-          <p>Each Shopify tax jurisdiction is mapped to the correct QuickBooks sales tax agency during setup. Done by
-            hand, this is one of the most common sources of bookkeeping errors.</p>
-          <p>Multi-currency sales are one of the main reasons merchants outgrow a standard app-store connector,
-            because QuickBooks Online's multi-currency handling requires careful setup. Selling through several
-            entities adds a similar layer. We scope both up front.</p>
         </div>
       </div>
     </section>
@@ -1047,47 +1021,82 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Pricing</div>
           <h2 class="section-title">How Much Does Shopify <em>+ QuickBooks</em> Integration Cost?</h2>
-          <p class="sap-lead">The cost depends on your QuickBooks edition, your order volume, and whether payout
-            reconciliation is in scope. We quote a fixed price after reviewing your Chart of Accounts and a sample of
-            real orders, so you know the cost before we write a line of code.</p>
+          <p class="sap-lead">Implementation prices and ongoing fees for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to QuickBooks: pricing</h3>
+        <p class="sap-lead">A Shopify-QuickBooks integration typically costs <strong>$1,500 to $12,000</strong> to set
+          up correctly. App-store connectors sit at the low end plus a monthly subscription; custom multi-entity
+          builds sit at the high end.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
                 <th>Approach</th>
-                <th>What the project covers</th>
-                <th>Ongoing cost</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>App-store connector setup</strong></td>
-                <td>Configuration, account mapping and validation against real orders</td>
-                <td>App subscription, usually tiered by order volume</td>
+                <td><strong>App Store connector setup (A2X/Synder)</strong></td>
+                <td><strong>$1,500 – $4,500</strong></td>
+                <td>$19 – $250/month subscription (volume-tiered)</td>
               </tr>
               <tr>
-                <td><strong>iPaaS orchestration</strong></td>
-                <td>Workflow build, account mapping, refunds and fees</td>
-                <td>Platform subscription plus support retainer</td>
+                <td><strong>iPaaS orchestration (Make/n8n)</strong></td>
+                <td><strong>$3,000 – $8,000</strong></td>
+                <td>$30 – $150/month platform + support retainer</td>
               </tr>
               <tr>
-                <td><strong>QuickBooks Desktop or multi-store build</strong></td>
-                <td>Web Connector setup, scheduled sync, mapping for each store</td>
-                <td>Support retainer only, no platform fee</td>
-              </tr>
-              <tr>
-                <td><strong>Custom multi-entity or multi-currency build</strong></td>
-                <td>Bespoke posting and reconciliation logic</td>
+                <td><strong>Custom multi-entity / multi-currency build</strong></td>
+                <td><strong>$6,000 – $12,000+</strong></td>
                 <td>Support retainer only, no platform fee</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div class="sap-body reveal">
-          <p>The factors that most often add work are <strong>QuickBooks Desktop</strong> (the Web Connector adds
-            setup), <strong>order volume</strong> (which decides per-order or daily summary posting), <strong>payout
-            reconciliation</strong>, multi-currency sales, several sales tax jurisdictions, and bundled products.</p>
+          <p>Multi-currency sales, multiple sales tax jurisdictions, and bundled products are the factors that most
+            often add configuration time. We quote fixed prices after reviewing your Chart of Accounts and a sample of
+            real orders.</p>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">QuickBooks to Shopify: pricing</h3>
+        <p class="sap-lead">A QuickBooks + Shopify integration typically costs between <strong>$2,500 and
+          $12,000</strong> to implement, depending on edition, volume, and whether payout reconciliation is
+          included.</p>
+        <div class="sap-table-wrap reveal">
+          <table class="sap-table">
+            <thead>
+              <tr>
+                <th>Approach</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Orders and customers into QuickBooks Online</strong></td>
+                <td><strong>$2,500 &ndash; $5,000</strong></td>
+                <td>$50 &ndash; $300/month if an iPaaS is used</td>
+              </tr>
+              <tr>
+                <td><strong>Full flow with refunds, fees &amp; payout matching</strong></td>
+                <td><strong>$5,000 &ndash; $9,000</strong></td>
+                <td>Platform subscription plus support retainer</td>
+              </tr>
+              <tr>
+                <td><strong>QuickBooks Desktop or multi-store build</strong></td>
+                <td><strong>$8,000 &ndash; $12,000+</strong></td>
+                <td>Support retainer only, no platform fee</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sap-body reveal">
+          <p>The number moves most on whether you're on <strong>QuickBooks Online or Desktop</strong> (Desktop's Web
+            Connector adds setup), your <strong>order volume</strong> (which decides per-order vs daily summary
+            posting), and whether <strong>payout reconciliation</strong> is in scope. We quote a fixed price after a
+            scoping call, so you know the cost before we write a line of code.</p>
         </div>
       </div>
     </section>
@@ -1098,23 +1107,37 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Timeline</div>
           <h2 class="section-title">How Long Does It <em>Take</em>?</h2>
-          <p class="sap-lead">The biggest schedule risk is a Chart of Accounts that doesn't map cleanly to Shopify's
-            order structure. Deciding where shipping income, discounts, and gateway fees post takes longer than wiring
-            up the API, so we review your books before touching any configuration. You get a schedule with your fixed
-            quote.</p>
+          <p class="sap-lead">Delivery timelines for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to QuickBooks: timeline</h3>
+        <p class="sap-lead">The biggest schedule risk is a Chart of Accounts that doesn't map cleanly to Shopify's
+          order structure, which is why we review your books before touching any configuration.</p>
         <div class="sap-timeline reveal">
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Shorter</div>
-            <h4>Single store on QuickBooks Online</h4>
-            <p>Orders, customers and refunds from one single-currency storefront, on a proven app configured and
-              validated against real orders.</p>
+            <div class="sap-timeline__weeks">1–3 weeks</div>
+            <h4>App-store connectors</h4>
+            <p>Single-currency store on a proven app like A2X or Synder, configured and validated against real
+              orders.</p>
           </div>
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Longer</div>
-            <h4>Desktop, multi-entity or full reconciliation</h4>
-            <p>Web Connector setup, payout matching, fee splitting, several stores or currencies, or high-volume books
-              needing bespoke reconciliation logic.</p>
+            <div class="sap-timeline__weeks">4–8 weeks</div>
+            <h4>Custom / multi-entity builds</h4>
+            <p>Multi-currency, multi-entity, or high-volume books needing bespoke reconciliation logic.</p>
+          </div>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">QuickBooks to Shopify: timeline</h3>
+        <p class="sap-lead">Chart-of-accounts mapping is the schedule driver, not the connection — deciding where
+          shipping income, discounts, and gateway fees post takes longer than wiring up the API.</p>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">2–3 weeks</div>
+            <h4>Standard QuickBooks Online store</h4>
+            <p>Orders, customers, and refunds posting from a single storefront.</p>
+          </div>
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">4–6 weeks</div>
+            <h4>Desktop or full reconciliation</h4>
+            <p>Web Connector setup, payout matching, fee splitting, multiple stores.</p>
           </div>
         </div>
       </div>
@@ -1126,30 +1149,32 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Our Process</div>
           <h2 class="section-title">What Does Our Integration Process <em>Look Like</em>?</h2>
-          <p class="sap-lead">Every engagement follows the same five stages. You get a fixed-price scope and a mapping
-            sheet you sign off before we build.</p>
+          <p class="sap-lead">Every engagement follows the same five stages — you get a fixed-price scope and a
+            mapping sheet you sign off before we build.</p>
         </div>
         <div class="sap-steps">
           <div class="sap-step reveal">
             <div class="sap-step__num">1</div>
             <h4>Discover</h4>
-            <p>We review your store, order volume, tax setup, and QuickBooks chart of accounts.</p>
+            <p>We map your systems, entities, volumes, and the business outcome you need, and review your store, order
+              volume, tax setup, and QuickBooks chart of accounts.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">2</div>
             <h4>Map</h4>
-            <p>We document every field, account, direction, and error rule before building.</p>
+            <p>We document every field, account, direction, transformation, and error rule before building.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">3</div>
             <h4>Build</h4>
-            <p>We implement against a QuickBooks sandbox or test company file and a Shopify development store.</p>
+            <p>We implement on the chosen platform or codebase, against a QuickBooks sandbox or test company file and
+              a Shopify development store.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">4</div>
             <h4>Test</h4>
-            <p>We run real order scenarios end to end: partial refunds, multi-currency, failures, retries,
-              duplicates.</p>
+            <p>We run real order scenarios end to end — partial refunds, multi-currency, failure cases, retries,
+              duplicate handling.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">5</div>
@@ -1167,7 +1192,7 @@
           <div class="section-label">Why a Consultant</div>
           <h2 class="section-title">Consultant vs. <em>Buying a Connector</em></h2>
           <p class="sap-lead">Most bookkeepers can install an app but not validate that the debits and credits are
-            actually correct. We do both: configure the connector and check it against your real financials.</p>
+            actually correct. We do both — configure the connector and check it against your real financials.</p>
         </div>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
@@ -1182,7 +1207,7 @@
               <tr>
                 <td><strong>Recommends</strong></td>
                 <td>Whatever app they resell</td>
-                <td>Whatever fits, including Intuit's own connector</td>
+                <td>Whatever fits, including a $0 native option</td>
               </tr>
               <tr>
                 <td><strong>Chart of Accounts review</strong></td>
@@ -1210,16 +1235,43 @@
       </div>
     </section>
 
-    <!-- ───────── WHY RTW ───────── -->
+    <!-- ───────── WHY RTW (dark band) ───────── -->
+    <section class="sap-why">
+      <div class="container">
+        <div class="sap-why__inner">
+          <div class="sap-why__text reveal">
+            <div class="section-label">Why RethinkingWeb</div>
+            <h2 class="section-title">The Team on <em>Both Sides</em> of the Sync</h2>
+            <p>We build and validate Shopify-QuickBooks integrations for companies across the US, UK, Australia, and
+              India, as a WordPress and WooCommerce ecommerce agency that also does the accounting-side wiring — see our
+              <a href="quickbooks.html">QuickBooks integration</a> page for the broader practice.</p>
+            <p>Because we don't sell a bookkeeping app, we start from your actual Chart of Accounts and tax setup and
+              pick the integration path that reconciles cleanly — whether that's a proven app-store connector or a
+              custom build.</p>
+            <div class="sap-midcta">
+              <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
+            </div>
+          </div>
+          <div class="sap-why__aside reveal">
+            <div class="sap-why__check"><i class="fas fa-check"></i> Platform-agnostic — we recommend, not resell</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Fixed pricing before we build</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> We validate the accounting, not just the connection
+            </div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Rescue &amp; take-over of broken integrations</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> AI automation on the Claude API</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── TRUST FACTORS ───────── -->
     <section class="sap-section">
       <div class="container">
         <div class="sap-section__head reveal">
-          <div class="section-label">Why RethinkingWeb</div>
+          <div class="section-label">Why Trust Us</div>
           <h2 class="section-title">Why Integrate with <em>RethinkingWeb</em></h2>
-          <p class="sap-lead">Integration only pays off if the books stay accurate after go-live. We work on both
-            sides of the sync, the storefront and the accounts, and start from your actual Chart of Accounts and tax
-            setup. See our <a href="quickbooks">QuickBooks integration</a> and <a href="shopify">Shopify
-            integration</a> pages for the broader practice.</p>
+          <p class="sap-lead">Integration only pays off if the books stay accurate after go-live. These are the reasons
+            Shopify merchants hand us the connection between their store and QuickBooks.</p>
         </div>
         <div class="sap-trust">
           <div class="sap-trust__card reveal">
@@ -1237,13 +1289,13 @@
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-user-gear"></i></div>
             <h3>A Named Engineer, Not a Queue</h3>
-            <p>The person who configured your integration is the person who answers when a payout doesn't match or a
-              tax rate changes.</p>
+            <p>The person who configured your integration is the person who answers when a payout doesn't match or a tax
+              rate changes.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-calculator"></i></div>
             <h3>We Validate the Numbers</h3>
-            <p>We don't just connect the apps. We check that gross sales, fees, and tax reconcile against your actual
+            <p>We don't just connect the apps — we check that gross sales, fees, and tax reconcile against your actual
               bank deposits before calling it done.</p>
           </div>
           <div class="sap-trust__card reveal">
@@ -1255,8 +1307,8 @@
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-globe"></i></div>
             <h3>Proven Across Four Countries</h3>
-            <p>We build and run integrations for businesses in the US, UK, Australia, and India, each with different
-              tax and currency requirements.</p>
+            <p>We build and run integrations for businesses in the US, UK, Australia, and India, each with different tax
+              and currency requirements.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-robot"></i></div>
@@ -1267,12 +1319,9 @@
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-shield-halved"></i></div>
             <h3>Monitored After Go-Live</h3>
-            <p>Every integration ships with alerting, so a failed sync or mismatched payout surfaces before your books
+            <p>Every integration ships with alerting so a failed sync or mismatched payout surfaces before your books
               close incorrectly.</p>
           </div>
-        </div>
-        <div class="sap-midcta">
-          <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
         </div>
       </div>
     </section>
@@ -1286,21 +1335,21 @@
         </div>
         <div class="sap-faq">
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Does Shopify integrate natively with QuickBooks?<i
-              class="fas fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Do you integrate both Shopify to QuickBooks and
+              QuickBooks to Shopify?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes, with QuickBooks Online. Intuit publishes the Shopify Connector by QuickBooks, which imports
-                sales, refunds, fees and payouts. Dedicated apps like A2X and Synder offer more control over how
-                entries are posted. QuickBooks Desktop needs a different route, usually the Web Connector.</p>
+              <p>Yes. Shopify to QuickBooks covers orders, customers, refunds, payouts, fees, sales tax and daily
+                summaries. QuickBooks to Shopify covers matched products and items, plus the tax and item settings
+                that flow back for consistency. We scope both directions with you.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Can QuickBooks data sync back to Shopify?<i class="fas
-              fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Does Shopify integrate natively with QuickBooks?<i
+              class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Some of it. Item details and stock levels can flow from QuickBooks to Shopify when QuickBooks is
-                where you manage them and the connector or custom build supports it. Orders, payouts, fees and tax
-                only move from Shopify to QuickBooks.</p>
+              <p>Shopify offers a basic native QuickBooks Online channel in its app store, and there are dedicated
+                apps like A2X and Synder built specifically to handle payout reconciliation, which the native option
+                doesn't do well.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1308,8 +1357,33 @@
               fa-plus"></i></button>
             <div class="sap-faq__a">
               <p>A Shopify webhook fires when an order is created, and the payload is transformed and posted as a
-                QuickBooks invoice or sales receipt, over the QuickBooks Online REST API or through the Web Connector
-                for Desktop.</p>
+                QuickBooks invoice or sales receipt — over the QuickBooks Online REST API, or through the Web
+                Connector for Desktop.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">Should each order post individually or as a daily
+              summary?<i class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>It depends on volume. Per-order posting gives customer-level detail; a daily summary keeps the file
+                lean for high-volume stores. We usually recommend summaries above a few hundred orders a day.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">Why do Shopify payouts need special handling in
+              QuickBooks?<i class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Shopify deposits a net amount after processing fees, refunds, and adjustments are netted out.
+                Recording that single deposit as one sale misstates both revenue and expenses, so a proper integration
+                splits it into gross sales, fees, and net.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">Can Shopify payouts be reconciled against the bank
+              feed?<i class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Yes. A Shopify Payments payout bundles many orders minus fees into one deposit; we post the deposit
+                with fees split to an expense account so it clears against the bank feed without manual matching.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1317,33 +1391,7 @@
               fa-plus"></i></button>
             <div class="sap-faq__a">
               <p>Yes, through the QuickBooks Web Connector using QBXML. It polls on a schedule rather than syncing
-                instantly, so Desktop flows are closer to batch than real time. We confirm your Desktop version is
-                still supported first.</p>
-            </div>
-          </div>
-          <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Why do Shopify payouts need special handling in
-              QuickBooks?<i class="fas fa-plus"></i></button>
-            <div class="sap-faq__a">
-              <p>Shopify deposits a net amount after processing fees, refunds, and adjustments. Recording that single
-                deposit as one sale misstates both revenue and expenses, so a proper integration splits it into gross
-                sales, fees, and net.</p>
-            </div>
-          </div>
-          <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Can Shopify payouts be reconciled against the bank
-              feed?<i class="fas fa-plus"></i></button>
-            <div class="sap-faq__a">
-              <p>Yes. We post the deposit with fees split to an expense account, so it clears against the bank feed
-                without manual matching.</p>
-            </div>
-          </div>
-          <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Should each order post individually or as a daily
-              summary?<i class="fas fa-plus"></i></button>
-            <div class="sap-faq__a">
-              <p>Per-order posting gives customer-level detail; a daily summary keeps the file lean for high-volume
-                stores. We usually recommend summaries above a few hundred orders a day.</p>
+                instantly, so Desktop flows are closer to batch than real time.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1360,32 +1408,47 @@
               fa-plus"></i></button>
             <div class="sap-faq__a">
               <p>Yes. We map each Shopify tax jurisdiction to the correct QuickBooks sales tax agency as part of
-                setup.</p>
+                setup, which is one of the most common sources of bookkeeping errors when done manually.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Can you fix a Shopify sync that's creating duplicates?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. Duplicate customers and doubled-up invoices are among the most common rescue jobs we take on. It
-                is usually a matching-rule problem rather than a broken connection.</p>
+              <p>Yes. Duplicate customers and doubled-up invoices are among the most common rescue jobs we take on —
+                usually a matching-rule problem rather than a broken connection.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Can you fix QuickBooks books that are already out of sync
               with Shopify?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. We can review historical transactions, identify where payouts and invoices diverged, and correct
-                the mapping going forward.</p>
+              <p>Yes. Reconciliation cleanup is a common request — we can review historical transactions, identify
+                where payouts and invoices diverged, and correct the mapping going forward.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">How much does a Shopify + QuickBooks integration cost?<i
+            <button class="sap-faq__q" aria-expanded="false">How much does a Shopify to QuickBooks integration cost?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>It depends on your QuickBooks edition, order volume, and whether payout reconciliation is in scope.
-                We quote a fixed price after reviewing your Chart of Accounts. See <a href="#cost">what affects the
-                cost</a>.</p>
+              <p>It typically costs $1,500 to $12,000 to set up correctly. See the Shopify to QuickBooks cost table
+                above for a full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How much does a QuickBooks to Shopify integration cost?<i
+              class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Most projects run $2,500 to $12,000 depending on edition, volume, and whether payout reconciliation
+                is in scope. See the cost table above for a full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How is pricing structured?<i class="fas
+              fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>We quote a fixed price after reviewing your Chart of Accounts and order volume — see the cost table
+                above for typical ranges.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1406,7 +1469,8 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Popular Pairings</div>
           <h2 class="section-title">Related <em>Integrations</em></h2>
-          <p class="sap-lead">Other ways to connect your store, your payments and your books.</p>
+          <p class="sap-lead">Explore other ways to connect Shopify and QuickBooks with your payments, POS, ERP and
+            online stores.</p>
         </div>
         <div class="sap-popular__grid">
           <a href="woocommerce-quickbooks-integration" class="sap-popular__card reveal">
@@ -1487,16 +1551,64 @@
       </div>
     </section>
 
+    <!-- ───────── CASE STUDIES ───────── -->
+    <section class="sap-section sap-section--alt sap-popular">
+      <div class="container">
+        <div class="sap-section__head reveal">
+          <div class="section-label">Our Work</div>
+          <h2 class="section-title">Related <em>Case Studies</em></h2>
+          <p class="sap-lead">Real-world solutions we've delivered — from enterprise platforms to innovative web
+            experiences.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-software-finance.jpeg" alt="Accounting Integration for a Healthcare Company" loading="lazy" />
+              <span class="cs-card__tag">IT Consulting · Healthcare</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Automating Accounting Workflows for a Healthcare Company</h3>
+              <p class="cs-card__desc">How we integrated two accounting platforms for a healthcare company, automating reconciliation and unifying financial reporting.</p>
+              <a href="healthcare-accounting-integration" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-ecommerce.jpeg" alt="Shopify Store Build for a Skincare &amp; Beauty Brand" loading="lazy" />
+              <span class="cs-card__tag">eCommerce Development · Beauty &amp; Skincare</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Building a Shopify Storefront for a Skincare &amp; Beauty Brand</h3>
+              <p class="cs-card__desc">How we built a Shopify store with guided skin-type product discovery and routine-based bundling to boost first-time conversion.</p>
+              <a href="skincare-beauty-shopify-store" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-ecommerce.jpeg" alt="Shopify Storefront for a Wellness &amp; Lifestyle Brand" loading="lazy" />
+              <span class="cs-card__tag">eCommerce Development · Wellness &amp; Lifestyle</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Building a Shopify Storefront for a Wellness &amp; Lifestyle Brand</h3>
+              <p class="cs-card__desc">How we built a brand-forward, subscription-ready Shopify store designed to grow with a wellness brand's customer base.</p>
+              <a href="wellness-lifestyle-shopify-store" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ───────── FINAL CTA ───────── -->
     <section class="sap-finalcta">
       <div class="container">
-        <h2>Ready to Connect Shopify to QuickBooks?</h2>
-        <p>Every month your payouts don't reconcile cleanly costs your bookkeeper hours and delays your close. A
-          scoped <strong>Shopify-QuickBooks integration</strong> takes that work off the team, from sales into the
-          books to stock updates back to the store, and you'll know the exact cost before we start.</p>
+        <h2>Ready to Connect Shopify and QuickBooks?</h2>
+        <p>Every month your payouts don't reconcile cleanly costs your bookkeeper hours and delays your close. Every
+          order exported to a spreadsheet and every payout reconciled by hand is time your finance team shouldn't be
+          spending. A scoped <strong>Shopify-QuickBooks integration</strong>, in either direction or both, removes
+          that work permanently — and you'll know the exact cost before we start.</p>
         <div class="sap-finalcta__btns">
           <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-          <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+          <a href="#cost" class="btn btn--outline btn--lg">See Our Integration Pricing</a>
         </div>
       </div>
     </section>

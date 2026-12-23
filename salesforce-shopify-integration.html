@@ -10,12 +10,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Salesforce + Shopify Integration: Two-Way Sync | RethinkingWeb</title>
   <meta name="description"
-    content="Connect Salesforce and Shopify both ways: customers, orders, returns, lifetime value and carts in your CRM, with segments shared back to the store." />
+    content="Connect Salesforce to Shopify and Shopify to Salesforce: customers, orders, returns, segments, lifetime value, carts. See prices and timelines." />
   <link rel="canonical" href="https://www.rethinkingweb.com/salesforce-shopify-integration" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/sap-business-one-integration.css" />
   <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/case-cards.css" />
   <base href="/">
   
 
@@ -63,7 +64,7 @@
     "serviceType": "Ecommerce and CRM Integration",
     "provider": { "@type": "Organization", "name": "RethinkingWeb", "url": "https://www.rethinkingweb.com/" },
     "areaServed": "Global",
-    "description": "Two-way integration between Salesforce and Shopify: customers, orders, returns, lifetime value and abandoned carts into Salesforce, with segments and agreed product or customer updates back to Shopify.",
+    "description": "Two-way integration between Salesforce and Shopify: customers, orders, returns, lifetime value and abandoned carts into Salesforce, with segments, products and support case context connected back to Shopify.",
     "url": "https://www.rethinkingweb.com/salesforce-shopify-integration"
   }
   </script>
@@ -108,7 +109,7 @@
   <meta property="og:site_name" content="RethinkingWeb">
   <meta property="og:title" content="Salesforce + Shopify Integration: Two-Way Sync | RethinkingWeb">
   <meta property="og:description"
-    content="Connect Salesforce and Shopify both ways: customers, orders, returns, lifetime value and carts in your CRM, with segments shared back to the store.">
+    content="Connect Salesforce to Shopify and Shopify to Salesforce: customers, orders, returns, segments, lifetime value, carts. See prices and timelines.">
   <meta property="og:url" content="https://www.rethinkingweb.com/salesforce-shopify-integration">
   <meta property="og:image" content="https://www.rethinkingweb.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -117,7 +118,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Salesforce + Shopify Integration: Two-Way Sync | RethinkingWeb">
   <meta name="twitter:description"
-    content="Connect Salesforce and Shopify both ways: customers, orders, returns, lifetime value and carts in your CRM, with segments shared back to the store.">
+    content="Connect Salesforce to Shopify and Shopify to Salesforce: customers, orders, returns, segments, lifetime value, carts. See prices and timelines.">
   <meta name="twitter:image" content="https://www.rethinkingweb.com/images/og-image.png">
  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -713,14 +714,16 @@
             </nav>
             <div class="sap-badge"><span class="badge__dot"></span> Ecommerce ↔ CRM Integration</div>
             <h1 class="sap-hero__title">Salesforce <em>+ Shopify</em> Integration</h1>
-            <p class="sap-hero__sub">Connect <strong data-platform="salesforce">Salesforce</strong> and <span
-              data-platform="shopify">Shopify</span> in both directions. Every buyer becomes a known customer, with
-              orders, returns, lifetime value and cart activity on one record, so nobody switches tabs to answer
-              “where is my order?” Segments and agreed customer or product updates can flow back to the store. We're
-              not a Salesforce reseller, so we recommend whichever path fits how your revenue team actually works.</p>
+            <p class="sap-hero__sub">We connect <strong data-platform="salesforce">Salesforce</strong> and <span
+              data-platform="shopify">Shopify</span> in both directions: Salesforce to Shopify and Shopify to
+              Salesforce. Every buyer becomes a known customer, and your sales and support teams get a live view of
+              order history, lifetime value, and cart activity on the account record, without exporting a CSV or
+              switching tabs to answer “where is my order?” We're not a Salesforce reseller, so we recommend whichever
+              path — Salesforce's own commerce tools, a middleware layer, or a lightweight sync app — fits how your
+              revenue team actually works.</p>
             <div class="sap-hero__cta">
               <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-              <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+              <a href="#cost" class="btn btn--outline btn--lg">See Integration Pricing</a>
             </div>
           </div>
 
@@ -732,7 +735,7 @@
               <div class="sap-hub__node sap-hub__node--2"><i class="fas fa-cart-shopping"></i> Orders</div>
               <div class="sap-hub__node sap-hub__node--3"><i class="fas fa-crown"></i> Lifetime Value</div>
               <div class="sap-hub__node sap-hub__node--4"><i class="fas fa-layer-group"></i> Segments</div>
-              <div class="sap-hub__node sap-hub__node--5"><i class="fas fa-rotate-left"></i> Returns</div>
+              <div class="sap-hub__node sap-hub__node--5"><i class="fas fa-ticket"></i> Support Cases</div>
               <div class="sap-hub__node sap-hub__node--6"><i class="fas fa-cart-arrow-down"></i> Abandoned Carts</div>
             </div>
           </div>
@@ -768,19 +771,33 @@
           <h2 class="section-title">What Is Salesforce <em>+ Shopify</em> Integration?</h2>
         </div>
         <div class="sap-body reveal">
-          <p>Salesforce-Shopify integration is the automated exchange of customer, order, and engagement data between
-            your Shopify store and Salesforce CRM. A sales rep opening an account sees that customer's full order
-            history and lifetime value, and a support agent handling a case sees the exact order in question, its
-            fulfillment status, and any prior returns.</p>
-          <p>Shopify holds the transactional truth: what was bought, when, and for how much. Salesforce holds the
-            relationship truth: who the customer is to your business, what they've been told, and what deals, cases or
-            campaigns are open. Without a link, service agents open Shopify in another tab to answer basic questions,
-            marketing segments on data that's weeks out of date, and B2B or high-touch DTC teams make decisions on
-            incomplete information.</p>
-          <p>The integration works in two directions. <strong>Shopify to Salesforce</strong> brings store activity
-            into the CRM. <strong>Salesforce to Shopify</strong> sends back what your sales and marketing teams
-            decide, such as segments. Most data flows in the first direction, and we scope the second to what your
-            team will really use.</p>
+          <p>Shopify-Salesforce integration is the automated exchange of customer, order, and engagement data between
+            your Shopify store and Salesforce CRM. It means a sales rep opening a Salesforce account record sees that
+            customer's full Shopify order history and lifetime value without switching tabs, and a support agent
+            handling a case can see the exact order in question, its fulfillment status, and any prior returns.</p>
+          <p>A storefront and a CRM see different halves of the same customer. Shopify knows what they bought;
+            Salesforce knows the conversations, cases, and campaigns. Without a link, service agents open Shopify in
+            another tab to answer basic questions, and marketing segments on data that's weeks out of date.</p>
+          <p>Shopify holds the transactional truth — what was bought, when, and for how much. Salesforce holds the
+            relationship truth — who the customer is to your business, what they've been told, and what deals or cases
+            are open. Without integration, those two pictures live apart, and B2B or high-touch DTC teams end up
+            making decisions on incomplete information or asking the customer to repeat themselves.</p>
+          <p>This integration creates or matches every Shopify buyer as a Salesforce contact or account, writes order
+            history against that record, keeps fulfillment and return status current, and surfaces lifetime value so
+            sales and service work from one view of the customer.</p>
+        </div>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">Shopify to Salesforce</h3>
+            <p>Customers, orders, fulfillment status, returns, lifetime value and abandoned carts reach your sales,
+              service and marketing teams. <a href="#cost" class="font-semibold" style="color:var(--orange)">See
+              pricing</a></p>
+          </div>
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">Salesforce to Shopify</h3>
+            <p>Customer segments and tags, product data and support case context connect your CRM back to the store.
+              <a href="#cost" class="font-semibold" style="color:var(--orange)">See pricing</a></p>
+          </div>
         </div>
       </div>
     </section>
@@ -791,93 +808,94 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Data Flow</div>
           <h2 class="section-title">What Data Syncs Between <em>Shopify &amp; Salesforce</em>?</h2>
-          <p class="sap-lead">Most projects sync the same core objects. Transactions move from the store into the CRM;
-            segments, product data and selected customer fields can move the other way.</p>
+          <p class="sap-lead">We build both directions, with data primarily flowing from Shopify's transactional layer
+            into Salesforce's relationship layer. Whether orders land as standard Salesforce Orders or a custom object
+            is the first thing we settle.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to Salesforce: customers, orders and activity</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to Salesforce</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Customers</strong></td>
-                <td>One-way by default</td>
-                <td>Buyers matched to existing Contacts or Accounts, or created cleanly without duplicates</td>
+                <td>Shopify → Salesforce</td>
+                <td>Buyers created or matched as Salesforce Contacts or Accounts, no duplicates</td>
               </tr>
               <tr>
                 <td><strong>Orders</strong></td>
-                <td>One-way</td>
-                <td>Order records with line items, totals, and discounts attached to the customer, visible to sales
-                  and support</td>
+                <td>Shopify → Salesforce</td>
+                <td>Order records with line items, totals, and discounts attached to the customer record, visible to
+                  sales and support</td>
               </tr>
               <tr>
                 <td><strong>Fulfillment status</strong></td>
-                <td>One-way</td>
+                <td>Shopify → Salesforce</td>
                 <td>Ship dates and tracking numbers visible to sales and service</td>
               </tr>
               <tr>
                 <td><strong>Returns &amp; refunds</strong></td>
-                <td>One-way</td>
+                <td>Shopify → Salesforce</td>
                 <td>Refunds recorded so lifetime value and cases stay accurate</td>
               </tr>
               <tr>
                 <td><strong>Lifetime value</strong></td>
-                <td>One-way, calculated</td>
-                <td>Total spend, order count and order frequency for segmentation, scoring and account
-                  prioritization</td>
+                <td>Shopify → Salesforce</td>
+                <td>Calculated LTV, aggregated spend, order count and order frequency surfaced for segmentation,
+                  scoring and account prioritization</td>
               </tr>
               <tr>
                 <td><strong>Abandoned carts</strong></td>
-                <td>One-way, optional</td>
-                <td>Cart activity surfaced for sales follow-up on high-value B2B or wholesale carts. Shopify controls
-                  which apps can read this customer data</td>
+                <td>Shopify → Salesforce</td>
+                <td>Cart activity surfaced for sales follow-up on high-value B2B or wholesale carts</td>
+              </tr>
+              <tr>
+                <td><strong>Segments &amp; tags</strong></td>
+                <td>Shopify ↔ Salesforce</td>
+                <td>Customer segments shared both ways to align marketing and sales targeting</td>
+              </tr>
+              <tr>
+                <td><strong>Products</strong></td>
+                <td>Both directions</td>
+                <td>Catalog aligned so Salesforce reporting groups by real SKUs</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Salesforce to Shopify: segments, products and customer updates</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Salesforce to Shopify</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Segments &amp; tags</strong></td>
-                <td>Two-way, configurable</td>
-                <td>Customer segments shared both ways to align marketing and sales targeting, usually as customer
-                  tags in Shopify</td>
+                <td>Shopify ↔ Salesforce</td>
+                <td>Customer segments shared both ways to align marketing and sales targeting</td>
               </tr>
               <tr>
                 <td><strong>Products</strong></td>
-                <td>Configurable, either way</td>
-                <td>Catalog aligned so Salesforce reporting groups by real SKUs. One system should own each product
-                  field</td>
+                <td>Both directions</td>
+                <td>Catalog aligned so Salesforce reporting groups by real SKUs</td>
               </tr>
               <tr>
-                <td><strong>Customer details</strong></td>
-                <td>Conditional</td>
-                <td>Agreed fields corrected in Salesforce can update the Shopify customer, if you want the CRM to own
-                  them</td>
+                <td><strong>Support cases</strong></td>
+                <td>Salesforce → Shopify context</td>
+                <td>Cases linked to the relevant order for faster, more informed resolution</td>
               </tr>
             </tbody>
           </table>
-        </div>
-        <div class="sap-callout reveal">
-          <i class="fas fa-circle-check"></i>
-          <p><strong>What doesn't flow back:</strong> orders, refunds and lifetime value start in Shopify and are read
-            in Salesforce. Cases stay in Salesforce, linked to the Shopify order they are about. For anything two-way
-            we agree which system wins when both have changed.</p>
         </div>
       </div>
     </section>
@@ -894,22 +912,22 @@
             <div class="sap-card__icon"><i class="fas fa-handshake"></i></div>
             <h3>Sales</h3>
             <p class="sap-card__systems">Sales Cloud</p>
-            <p class="sap-card__flows">See order history and lifetime value on the account, and follow up on abandoned
-              or high-value carts directly</p>
+            <p class="sap-card__flows">See order history and lifetime value on the account, and follow up directly on
+              abandoned or high-value carts</p>
           </div>
           <div class="sap-card reveal">
             <div class="sap-card__icon"><i class="fas fa-headset"></i></div>
             <h3>Service</h3>
             <p class="sap-card__systems">Service Cloud</p>
-            <p class="sap-card__flows">Link cases to the relevant order, with tracking and returns in view, for faster
-              and better-informed resolution</p>
+            <p class="sap-card__flows">Cases linked to the relevant order for faster, more informed resolution, with
+              fulfillment status and prior returns in view</p>
           </div>
           <div class="sap-card reveal">
             <div class="sap-card__icon"><i class="fas fa-bullhorn"></i></div>
             <h3>Marketing</h3>
             <p class="sap-card__systems">Segments and scoring</p>
-            <p class="sap-card__flows">Build segments on current spend and order frequency, and share them with the
-              store</p>
+            <p class="sap-card__flows">Segment and score on aggregated spend and order count, with customer segments
+              shared both ways</p>
           </div>
         </div>
       </div>
@@ -920,11 +938,11 @@
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Methods</div>
-          <h2 class="section-title">How Do You Connect <em>Shopify to Salesforce</em>?</h2>
-          <p class="sap-lead">The right path depends on which Salesforce products you use (Sales Cloud, Service Cloud,
-            or Commerce Cloud), your order volume, and how real-time your sales team needs the data to be.</p>
+          <h2 class="section-title">How Do You Connect <em>Shopify to Salesforce</em> and Salesforce to Shopify?</h2>
+          <p class="sap-lead">The right integration path depends heavily on whether you're on Salesforce Sales Cloud,
+            Service Cloud, or Commerce Cloud, and how real-time your sales team needs the data to be.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">AppExchange, iPaaS, custom or Salesforce's own tools</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Choosing an approach</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
@@ -937,47 +955,47 @@
             </thead>
             <tbody>
               <tr>
+                <td><strong>Salesforce Commerce Cloud connectors</strong></td>
+                <td>Native tooling when Salesforce itself powers commerce features</td>
+                <td>Teams already invested in the Salesforce commerce ecosystem</td>
+                <td>Overkill if you just need CRM visibility, not a storefront</td>
+              </tr>
+              <tr>
                 <td><strong>AppExchange sync app</strong></td>
-                <td>Pre-built packages syncing Shopify orders into Sales or Service Cloud</td>
+                <td>Pre-built packages syncing Shopify orders into Sales/Service Cloud</td>
                 <td>Standard customer-and-order visibility, fast go-live</td>
-                <td>Recurring subscription; limited to the package's object mapping</td>
+                <td>Recurring subscription; limited to package's object mapping</td>
               </tr>
               <tr>
-                <td><strong>iPaaS and middleware (Celigo, Workato, Make, n8n)</strong></td>
-                <td>Templates or custom workflows between Shopify, Salesforce and other systems</td>
-                <td>Standard flows going live fast, or multi-system flows such as Shopify + Salesforce + ERP</td>
-                <td>Ongoing subscription; more moving parts to monitor after go-live</td>
-              </tr>
-              <tr>
-                <td><strong>Custom build (REST/Bulk API, Apex, webhooks)</strong></td>
-                <td>Integration using both platforms' APIs directly</td>
+                <td><strong>Salesforce REST/Bulk API + Shopify webhooks</strong></td>
+                <td>Custom integration using both platforms' APIs directly</td>
                 <td>Custom objects, complex territory or approval logic</td>
-                <td>Needs ongoing Apex and Salesforce admin support</td>
+                <td>Needs ongoing Apex/Salesforce admin support</td>
               </tr>
               <tr>
-                <td><strong>Salesforce's own commerce and data tools</strong></td>
-                <td>Commerce Cloud is Salesforce's own storefront platform. Data 360 (formerly Data Cloud) has a
-                  Shopify connector</td>
-                <td>Teams already invested in the wider Salesforce ecosystem</td>
-                <td>Overkill if you just need CRM visibility. The connector loads into Data 360, and Salesforce's
-                  documentation labels it beta, so check its current status</td>
+                <td><strong>Middleware (Make, n8n, custom)</strong></td>
+                <td>Orchestration layer combining Shopify with Salesforce and other systems</td>
+                <td>Multi-system flows — e.g. Shopify + Salesforce + ERP</td>
+                <td>More moving parts to monitor after go-live</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
-          <p><strong>The truth most vendors won't tell you:</strong> if you just need order history and lifetime value
-            visible on the Contact record, an AppExchange sync app is usually faster and cheaper than custom Apex.
-            We'll say so even when it means less build work for us.</p>
+          <p><strong>The truth most vendors won't tell you:</strong> if you just need order history and LTV visible on
+            the Contact record, an AppExchange sync app is usually faster and cheaper than custom Apex — we'll say so
+            even when it means less build work for us.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">REST or Bulk API: planning for limits</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">How we build it: REST, Bulk API and webhooks</h3>
+        <p class="sap-lead">Shopify pushes events over webhooks; Salesforce takes them through REST or Bulk depending
+          on volume. High-traffic stores need the batching decision made early.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Interface</th>
-                <th>What it does</th>
+                <th>Approach</th>
+                <th>What it is</th>
                 <th>Best for</th>
                 <th>Watch out for</th>
               </tr>
@@ -985,9 +1003,9 @@
             <tbody>
               <tr>
                 <td><strong>Shopify Admin API &amp; webhooks</strong></td>
-                <td>GraphQL Admin API access plus real-time order events</td>
-                <td>Syncing orders and customers as they happen</td>
-                <td>Webhook delivery needs retry handling and a check for missed events</td>
+                <td>GraphQL/REST access plus real-time order events</td>
+                <td>Syncing orders and customers the moment they happen</td>
+                <td>Webhook delivery needs retry handling on your side</td>
               </tr>
               <tr>
                 <td><strong>Salesforce REST API</strong></td>
@@ -1001,27 +1019,20 @@
                 <td>Historical backfills and high-volume daily syncs</td>
                 <td>Not real-time; jobs queue and process asynchronously</td>
               </tr>
+              <tr>
+                <td><strong>iPaaS connectors</strong></td>
+                <td>Pre-built templates on Celigo, Workato, or Make</td>
+                <td>Standard customer and order flows going live fast</td>
+                <td>Subscription cost forever; templates bend only so far</td>
+              </tr>
             </tbody>
           </table>
         </div>
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
           <p><strong>The decision that shapes everything:</strong> per-order sync or daily batch. A store doing
-            thousands of orders a day can exhaust Salesforce API limits on per-record REST calls, so we size that
+            thousands of orders a day will exhaust Salesforce API limits on per-record REST calls, so we size that
             against your edition's allocation before choosing an approach.</p>
-        </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Standard orders or a custom object</h3>
-        <div class="sap-body reveal">
-          <p>Whether orders land as standard Salesforce Orders or a custom object is the first thing we settle. It
-            depends on whether you use Salesforce CPQ or Order Management. Standard objects give you native reporting;
-            a custom object gives more freedom.</p>
-        </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Access and customer data</h3>
-        <div class="sap-body reveal">
-          <p>Salesforce recommends a dedicated integration user for each integration, with API-only access and only
-            the permissions it needs. On the Shopify side, an app only receives the access scopes you approve, and
-            customer details need extra approval from Shopify. Because segments and contact details are personal data,
-            decide early which system holds marketing consent, so an opt-out in one is respected in the other.</p>
         </div>
       </div>
     </section>
@@ -1032,43 +1043,81 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Pricing</div>
           <h2 class="section-title">How Much Does Salesforce <em>+ Shopify</em> Integration Cost?</h2>
-          <p class="sap-lead">The cost depends on order volume, object design, and direction. We quote a fixed price
-            after a scoping call and a review of your Salesforce org, so you know the cost before we write a line of
-            code.</p>
+          <p class="sap-lead">Implementation prices and ongoing fees for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to Salesforce: pricing</h3>
+        <p class="sap-lead">A Shopify-Salesforce integration typically costs <strong>$3,500 to $22,000</strong> to
+          implement. AppExchange sync apps sit at the low end plus a monthly subscription; custom Apex-based builds
+          sit at the high end.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
                 <th>Approach</th>
-                <th>What the project covers</th>
-                <th>Ongoing cost</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>AppExchange sync app setup</strong></td>
-                <td>Package configuration, matching rules, order history and lifetime value</td>
-                <td>Package subscription</td>
+                <td><strong>$3,500 – $8,000</strong></td>
+                <td>$50 – $400/month package subscription</td>
               </tr>
               <tr>
-                <td><strong>iPaaS or middleware</strong></td>
-                <td>Customers, orders, fulfillment and returns, plus other systems if needed</td>
-                <td>Platform subscription plus support retainer</td>
+                <td><strong>Middleware orchestration (Make/n8n)</strong></td>
+                <td><strong>$5,000 – $12,000</strong></td>
+                <td>$50 – $250/month platform + support retainer</td>
               </tr>
               <tr>
                 <td><strong>Custom Apex / API build</strong></td>
-                <td>Custom objects, several stores, high volume, or Sales and Service Cloud together</td>
+                <td><strong>$9,000 – $22,000+</strong></td>
                 <td>Support retainer only, no platform fee</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div class="sap-body reveal">
-          <p>The number moves most on <strong>order volume</strong> (which decides REST or Bulk API), whether orders
+          <p>Custom Salesforce objects, complex territory or approval rules, and syncing to both Sales and Service
+            Cloud are what typically push a project toward the custom end. We quote fixed prices after reviewing your
+            Salesforce org.</p>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Salesforce to Shopify: pricing</h3>
+        <p class="sap-lead">A Salesforce + Shopify integration typically costs between <strong>$4,000 and
+          $18,000</strong> to implement, depending on volume, object design, and direction.</p>
+        <div class="sap-table-wrap reveal">
+          <table class="sap-table">
+            <thead>
+              <tr>
+                <th>Approach</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Customers and orders into Salesforce</strong></td>
+                <td><strong>$4,000 &ndash; $8,000</strong></td>
+                <td>$100 &ndash; $500/month if an iPaaS is used</td>
+              </tr>
+              <tr>
+                <td><strong>Full flow with fulfillment, returns &amp; LTV</strong></td>
+                <td><strong>$8,000 &ndash; $13,000</strong></td>
+                <td>Platform subscription plus support retainer</td>
+              </tr>
+              <tr>
+                <td><strong>Multi-store, high volume or custom objects</strong></td>
+                <td><strong>$12,000 &ndash; $18,000+</strong></td>
+                <td>Support retainer only, no platform fee</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sap-body reveal">
+          <p>The number moves most on <strong>order volume</strong> (which decides REST vs Bulk API), whether orders
             land on <strong>standard or custom objects</strong>, and whether you run <strong>multiple
-            storefronts</strong>. Complex territory or approval rules, and syncing to both Sales and Service Cloud,
-            also push a project toward the custom end.</p>
+            storefronts</strong>. We quote a fixed price after a scoping call, so you know the cost before we write a
+            line of code.</p>
         </div>
       </div>
     </section>
@@ -1079,21 +1128,36 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Timeline</div>
           <h2 class="section-title">How Long Does It <em>Take</em>?</h2>
-          <p class="sap-lead">Duplicate contacts are the usual bottleneck. The same person often exists several times
-            in Salesforce under different emails, so we run a data-quality review and agree matching rules before
-            anything loads. You get a schedule with your fixed quote.</p>
+          <p class="sap-lead">Delivery timelines for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to Salesforce: timeline</h3>
+        <p class="sap-lead">The biggest schedule risk is duplicate or inconsistent customer records already sitting in
+          Salesforce, which is why we run a data-quality review before mapping the sync.</p>
         <div class="sap-timeline reveal">
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Shorter</div>
-            <h4>Single store on a pre-built app</h4>
-            <p>Standard Contact and Account mapping with order history, lifetime value and fulfillment status.</p>
+            <div class="sap-timeline__weeks">2–4 weeks</div>
+            <h4>AppExchange sync apps</h4>
+            <p>Standard Contact/Account mapping with order history and LTV on a pre-built package.</p>
           </div>
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Longer</div>
-            <h4>Multi-store, high volume or custom Apex</h4>
-            <p>Several storefronts, Bulk API batching, custom objects, territory logic, historical backfill, or Sales
-              and Service Cloud together.</p>
+            <div class="sap-timeline__weeks">6–12 weeks</div>
+            <h4>Custom Apex builds</h4>
+            <p>Custom objects, territory logic, or multi-cloud (Sales + Service) integration.</p>
+          </div>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Salesforce to Shopify: timeline</h3>
+        <p class="sap-lead">Duplicate contacts are the usual bottleneck — the same person often exists several times
+          in Salesforce under different emails, and matching rules must be agreed before anything loads.</p>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">3–4 weeks</div>
+            <h4>Standard single store</h4>
+            <p>Customers and orders into Salesforce with fulfillment status.</p>
+          </div>
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">6–8 weeks</div>
+            <h4>Multi-store or high volume</h4>
+            <p>Several storefronts, Bulk API batching, custom objects, and historical backfill.</p>
           </div>
         </div>
       </div>
@@ -1105,29 +1169,33 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Our Process</div>
           <h2 class="section-title">What Does Our Integration Process <em>Look Like</em>?</h2>
-          <p class="sap-lead">Every engagement follows the same five stages. You get a fixed-price scope and a mapping
-            sheet you sign off before we build.</p>
+          <p class="sap-lead">Every engagement follows the same five stages — you get a fixed-price scope and a
+            mapping sheet you sign off before we build.</p>
         </div>
         <div class="sap-steps">
           <div class="sap-step reveal">
             <div class="sap-step__num">1</div>
             <h4>Discover</h4>
-            <p>We review your storefronts, order volume, Salesforce edition, and API allocation.</p>
+            <p>We map your systems, entities, volumes, and the business outcome you need, and review your storefronts,
+              order volume, Salesforce edition, and API allocation.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">2</div>
             <h4>Map</h4>
-            <p>We document every field, object, direction, matching rule, and error case before building.</p>
+            <p>We document every field, object, direction, transformation, matching rule, and error case before
+              building.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">3</div>
             <h4>Build</h4>
-            <p>We implement against a Salesforce sandbox and a Shopify development store.</p>
+            <p>We implement on the chosen platform or codebase, against a Salesforce sandbox and a Shopify development
+              store.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">4</div>
             <h4>Test</h4>
-            <p>We run real order scenarios: partial refunds, duplicates, retries, and limit handling.</p>
+            <p>We run real order scenarios end to end — partial refunds, failure cases, retries, duplicate handling,
+              and limit handling.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">5</div>
@@ -1188,23 +1256,50 @@
       </div>
     </section>
 
-    <!-- ───────── WHY RTW ───────── -->
+    <!-- ───────── WHY RTW (dark band) ───────── -->
+    <section class="sap-why">
+      <div class="container">
+        <div class="sap-why__inner">
+          <div class="sap-why__text reveal">
+            <div class="section-label">Why RethinkingWeb</div>
+            <h2 class="section-title">The Team on <em>Both Sides</em> of the Sync</h2>
+            <p>We build and run Shopify-Salesforce integrations for companies across the US, UK, Australia, and India —
+              see our <a href="salesforce.html">Salesforce integration</a> page for the CRM side of the practice,
+              spanning Sales Cloud, Service Cloud, and custom Apex work.</p>
+            <p>Because we don't resell a Salesforce package, we start from how your sales and support teams actually
+              work and pick the integration approach that fits — an AppExchange app, custom Apex, or an orchestrated
+              middleware layer.</p>
+            <div class="sap-midcta">
+              <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
+            </div>
+          </div>
+          <div class="sap-why__aside reveal">
+            <div class="sap-why__check"><i class="fas fa-check"></i> Platform-agnostic — we recommend, not resell</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Fixed pricing before we build</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> We understand both Shopify and Salesforce's data
+              model</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Rescue &amp; take-over of broken integrations</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> AI automation on the Claude API</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── TRUST FACTORS ───────── -->
     <section class="sap-section">
       <div class="container">
         <div class="sap-section__head reveal">
-          <div class="section-label">Why RethinkingWeb</div>
+          <div class="section-label">Why Trust Us</div>
           <h2 class="section-title">Why Integrate with <em>RethinkingWeb</em></h2>
-          <p class="sap-lead">Integration only pays off if sales and support actually trust the data. We work on both
-            sides of the sync: see our <a href="salesforce">Salesforce integration</a> page for the CRM side, spanning
-            Sales Cloud, Service Cloud, and custom Apex work, and our <a href="shopify">Shopify integration</a> page
-            for the store side.</p>
+          <p class="sap-lead">Integration only pays off if sales and support actually trust the data. These are the
+            reasons Shopify merchants hand us the connection between their store and Salesforce.</p>
         </div>
         <div class="sap-trust">
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-scale-balanced"></i></div>
             <h3>Vendor-Neutral by Design</h3>
-            <p>We don't sell a Salesforce package, so we have no reason to push one. We recommend the approach that
-              fits how your team actually sells and supports.</p>
+            <p>We don't sell a Salesforce package, so we have no reason to push one. We recommend the approach that fits
+              how your team actually sells and supports.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-file-signature"></i></div>
@@ -1221,25 +1316,25 @@
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-cloud"></i></div>
             <h3>We Know Salesforce's Data Model</h3>
-            <p>Contacts, Accounts, custom objects and territory rules aren't a black box to us. We scope against how
+            <p>Contacts, Accounts, custom objects and territory rules aren't a black box to us — we scope against how
               your org is actually configured.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fab fa-shopify"></i></div>
             <h3>Ecommerce Development Agency</h3>
-            <p>We're a working WordPress/WooCommerce and Shopify-adjacent agency, so the storefront side of the sync
-              is home turf, not guesswork.</p>
+            <p>We're a working WordPress/WooCommerce and Shopify-adjacent agency, so the storefront side of the sync is
+              home turf, not guesswork.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-globe"></i></div>
             <h3>Proven Across Four Countries</h3>
-            <p>We build and run integrations for businesses in the US, UK, Australia, and India, spanning DTC, B2B,
-              and wholesale sales motions.</p>
+            <p>We build and run integrations for businesses in the US, UK, Australia, and India, spanning DTC, B2B, and
+              wholesale sales motions.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-robot"></i></div>
             <h3>AI Automation on the Claude API</h3>
-            <p>Beyond moving data, we build AI agents on the Claude API that act on your Shopify and Salesforce data:
+            <p>Beyond moving data, we build AI agents on the Claude API that act on your Shopify and Salesforce data —
               natural-language reporting and lead routing.</p>
           </div>
           <div class="sap-trust__card reveal">
@@ -1248,9 +1343,6 @@
             <p>Every integration ships with logging, alerting, and retry handling, so a failed sync surfaces to us
               before your reps notice stale data.</p>
           </div>
-        </div>
-        <div class="sap-midcta">
-          <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
         </div>
       </div>
     </section>
@@ -1264,20 +1356,21 @@
         </div>
         <div class="sap-faq">
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Does Shopify integrate natively with Salesforce?<i
-              class="fas fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Do you integrate both Salesforce to Shopify and Shopify
+              to Salesforce?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>No single connector covers every case. There are proven AppExchange packages for Sales and Service
-                Cloud, a Shopify connector for Salesforce Data 360, and custom Apex or API options for bespoke
-                requirements. Commerce Cloud is Salesforce's own storefront platform, not a Shopify connector.</p>
+              <p>Yes. Shopify to Salesforce covers customers, orders, fulfillment, returns, lifetime value and
+                abandoned carts. Salesforce to Shopify covers segments and tags, products, and support case context.
+                Segments and products sync in both directions.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Is the Salesforce and Shopify sync two-way?<i class="fas
-              fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Does Shopify integrate natively with Salesforce?<i
+              class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>It can be. Customers, orders, returns and carts go from Shopify to Salesforce. Segments, product data
-                and agreed customer fields can go from Salesforce to Shopify. We set the direction field by field.</p>
+              <p>There's no single official Shopify-Salesforce connector, but there are proven AppExchange packages
+                and Salesforce's own Commerce Cloud tooling for teams already invested in that ecosystem, plus custom
+                Apex/API options for bespoke requirements.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1285,15 +1378,15 @@
               fa-plus"></i></button>
             <div class="sap-faq__a">
               <p>A Shopify webhook fires on order creation, and the payload is transformed and written through the
-                Salesforce REST API, or queued into a Bulk API job when volumes are high.</p>
+                Salesforce REST API — or queued into a Bulk API job when volumes are high.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Can you sync Shopify order history onto the Salesforce
               Contact record?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. This is the most common request: order history, order count, and lifetime value visible directly
-                on the Contact or Account page for sales and support teams.</p>
+              <p>Yes. This is the most common request — order history, order count, and lifetime value visible
+                directly on the Contact or Account page for sales and support teams.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1338,20 +1431,36 @@
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">How much does a Salesforce + Shopify integration cost?<i
-              class="fas fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Can you fix or take over a broken Shopify-Salesforce
+              integration?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>It depends on volume, object design, and store count. We quote a fixed price after reviewing your
-                Salesforce org. See <a href="#cost">what affects the cost</a>.</p>
+              <p>Yes. Rescue work is a large share of our practice: abandoned Apex customizations, misconfigured
+                AppExchange packages, stalled connectors, duplicate Contact records, syncs broken after a Salesforce
+                API version retirement, and syncs that silently stopped after hitting API limits.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Can you take over a broken Shopify to Salesforce sync?<i
+            <button class="sap-faq__q" aria-expanded="false">How much does a Shopify to Salesforce integration cost?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. Rescue work is a large share of our practice: abandoned Apex customizations, misconfigured
-                AppExchange packages, duplicate Contact records, syncs broken by a Salesforce API version retirement,
-                and syncs that silently stopped after hitting API limits.</p>
+              <p>It typically costs $3,500 to $22,000 to implement. See the Shopify to Salesforce cost table above for
+                a full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How much does a Salesforce to Shopify integration cost?<i
+              class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Most projects run $4,000 to $18,000 depending on volume, object design, and store count. See the cost
+                table above for a full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How is pricing structured?<i class="fas
+              fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>We quote a fixed price after reviewing your Salesforce org and requirement — see the cost table above
+                for typical ranges.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1372,7 +1481,8 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Popular Pairings</div>
           <h2 class="section-title">Related <em>Integrations</em></h2>
-          <p class="sap-lead">Other ways to connect your store, your CRM and your back office.</p>
+          <p class="sap-lead">Explore other ways to connect Salesforce and Shopify with your ERP and ecommerce
+            platforms.</p>
         </div>
         <div class="sap-popular__grid">
           <a href="salesforce-netsuite-integration" class="sap-popular__card reveal">
@@ -1471,16 +1581,64 @@
       </div>
     </section>
 
+    <!-- ───────── CASE STUDIES ───────── -->
+    <section class="sap-section sap-section--alt sap-popular">
+      <div class="container">
+        <div class="sap-section__head reveal">
+          <div class="section-label">Our Work</div>
+          <h2 class="section-title">Related <em>Case Studies</em></h2>
+          <p class="sap-lead">Real-world solutions we've delivered — from enterprise platforms to innovative web
+            experiences.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-web-education.jpeg" alt="Salesforce – Zuper Integration" loading="lazy" />
+              <span class="cs-card__tag">Integration Development · CRM &amp; Field Service</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Salesforce – Zuper Integration</h3>
+              <p class="cs-card__desc">How we connected Salesforce and Zuper to streamline customer, job and field service data, reducing manual updates and improving operational efficiency.</p>
+              <a href="salesforce-zuper-integration" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-ecommerce.jpeg" alt="Shopify Store Build for a Skincare &amp; Beauty Brand" loading="lazy" />
+              <span class="cs-card__tag">eCommerce Development · Beauty &amp; Skincare</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Building a Shopify Storefront for a Skincare &amp; Beauty Brand</h3>
+              <p class="cs-card__desc">How we built a Shopify store with guided skin-type product discovery and routine-based bundling to boost first-time conversion.</p>
+              <a href="skincare-beauty-shopify-store" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-ecommerce.jpeg" alt="Shopify Storefront for a Wellness &amp; Lifestyle Brand" loading="lazy" />
+              <span class="cs-card__tag">eCommerce Development · Wellness &amp; Lifestyle</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Building a Shopify Storefront for a Wellness &amp; Lifestyle Brand</h3>
+              <p class="cs-card__desc">How we built a brand-forward, subscription-ready Shopify store designed to grow with a wellness brand's customer base.</p>
+              <a href="wellness-lifestyle-shopify-store" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ───────── FINAL CTA ───────── -->
     <section class="sap-finalcta">
       <div class="container">
-        <h2>Ready to Connect Shopify to Salesforce?</h2>
+        <h2>Ready to Connect Salesforce and Shopify?</h2>
         <p>Every week your sales and support teams work from a partial picture, deals move slower and cases take
-          longer to resolve. A scoped <strong>Salesforce-Shopify integration</strong> closes that gap in both
-          directions, and you'll know the exact cost before we start.</p>
+          longer to resolve. Every tab your service team opens to check an order is time the CRM should have saved
+          them. A scoped <strong>Salesforce-Shopify integration</strong>, in either direction or both, removes that
+          gap permanently — and you'll know the exact cost before we start.</p>
         <div class="sap-finalcta__btns">
           <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-          <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+          <a href="#cost" class="btn btn--outline btn--lg">See Our Integration Pricing</a>
         </div>
       </div>
     </section>

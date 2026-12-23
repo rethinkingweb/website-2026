@@ -10,12 +10,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shopify + NetSuite Integration: Two-Way Sync | RethinkingWeb</title>
   <meta name="description"
-    content="Connect Shopify and NetSuite in both directions: orders, customers and refunds in; stock, pricing and tracking back. Kits and multi-store supported." />
+    content="Connect Shopify to NetSuite and NetSuite to Shopify: orders, customers, refunds, inventory, pricing and tracking. See prices and timelines for both." />
   <link rel="canonical" href="https://www.rethinkingweb.com/shopify-netsuite-integration" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/sap-business-one-integration.css" />
   <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/case-cards.css" />
   <base href="/">
   
 
@@ -108,7 +109,7 @@
   <meta property="og:site_name" content="RethinkingWeb">
   <meta property="og:title" content="Shopify + NetSuite Integration: Two-Way Sync | RethinkingWeb">
   <meta property="og:description"
-    content="Connect Shopify and NetSuite in both directions: orders, customers and refunds in; stock, pricing and tracking back. Kits and multi-store supported.">
+    content="Connect Shopify to NetSuite and NetSuite to Shopify: orders, customers, refunds, inventory, pricing and tracking. See prices and timelines for both.">
   <meta property="og:url" content="https://www.rethinkingweb.com/shopify-netsuite-integration">
   <meta property="og:image" content="https://www.rethinkingweb.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -117,7 +118,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shopify + NetSuite Integration: Two-Way Sync | RethinkingWeb">
   <meta name="twitter:description"
-    content="Connect Shopify and NetSuite in both directions: orders, customers and refunds in; stock, pricing and tracking back. Kits and multi-store supported.">
+    content="Connect Shopify to NetSuite and NetSuite to Shopify: orders, customers, refunds, inventory, pricing and tracking. See prices and timelines for both.">
   <meta name="twitter:image" content="https://www.rethinkingweb.com/images/og-image.png">
  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -712,15 +713,16 @@
             </nav>
             <div class="sap-badge"><span class="badge__dot"></span> Ecommerce ↔ ERP Integration</div>
             <h1 class="sap-hero__title">Shopify <em>+ NetSuite</em> Integration</h1>
-            <p class="sap-hero__sub">Connect <strong data-platform="shopify">Shopify</strong> and <span
-              data-platform="netsuite">NetSuite</span> in both directions. Orders, customers and refunds post to your
-              ERP, while stock, pricing and tracking numbers flow back to the store, so finance closes the books
-              without re-keying a line. We're an independent consultancy, so the route we recommend, whether that's
-              Oracle's NetSuite Connector, an iPaaS template or a custom SuiteScript build, is the one that fits your
-              order volume and business rules.</p>
+            <p class="sap-hero__sub">We connect <strong data-platform="shopify">Shopify</strong> and <span
+              data-platform="netsuite">NetSuite</span> in both directions: Shopify to NetSuite and NetSuite to
+              Shopify. Every storefront order becomes a NetSuite sales order automatically, stock levels stay accurate
+              across channels, tracking numbers reach the customer without anyone touching a spreadsheet, and finance
+              closes the books without re-keying a single line. We build it as an independent consultancy, so the
+              connector we recommend — NetSuite's own SuiteCommerce Connector, Celigo, or a custom SuiteScript/API
+              build — is whichever one actually fits your order volume and business rules.</p>
             <div class="sap-hero__cta">
               <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-              <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+              <a href="#cost" class="btn btn--outline btn--lg">See Integration Pricing</a>
             </div>
           </div>
 
@@ -772,14 +774,29 @@
             storefront drifts from stock in the warehouse, and someone spends every morning pasting tracking numbers
             into fulfillment records.</p>
           <p>Shopify-NetSuite integration is the automated exchange of orders, inventory, items, customers, and
-            fulfillment data between your storefront and your ERP. It runs in two directions: <strong>Shopify to
-            NetSuite</strong> carries what customers bought, paid and returned; <strong>NetSuite to Shopify</strong>
-            carries what you can sell, at what price, and what has shipped.</p>
+            fulfillment data between your Shopify storefront and NetSuite's ERP. Instead of your team exporting CSVs
+            or manually creating sales orders in NetSuite every time a Shopify order comes in, the integration does it
+            the moment checkout completes — pulling stock levels, tax, and shipping details along with it.</p>
           <p>NetSuite is usually the system of record once a merchant outgrows spreadsheets or a smaller accounting
             package: it holds the general ledger, the item master, and often warehouse and multi-entity operations.
-            Shopify is the system of record for the buying experience. The integration keeps both truthful, so
-            invoices match what the customer actually paid and finance isn't reconciling two versions of the same
-            order at month end.</p>
+            Shopify is the system of record for the buying experience. The integration is the bridge that keeps both
+            truthful — inventory doesn't oversell, invoices match what the customer actually paid, and finance isn't
+            reconciling two versions of the same order at month end.</p>
+          <p>This integration posts Shopify orders into NetSuite as sales orders the moment they are placed, pushes
+            available inventory and pricing back to the storefront on a schedule, and returns fulfillment and tracking
+            data to Shopify so the customer gets their shipping email automatically.</p>
+        </div>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">Shopify to NetSuite</h3>
+            <p>Orders, customers, payments, refunds and returns post from your storefront into your ERP. <a
+              href="#cost" class="font-semibold" style="color:var(--orange)">See pricing</a></p>
+          </div>
+          <div class="sap-timeline__card">
+            <h3 class="mb-2 text-xl font-bold">NetSuite to Shopify</h3>
+            <p>Inventory, items, pricing, fulfillment and tracking flow from your ERP back to the storefront. <a
+              href="#cost" class="font-semibold" style="color:var(--orange)">See pricing</a></p>
+          </div>
         </div>
       </div>
     </section>
@@ -790,92 +807,88 @@
         <div class="sap-section__head reveal">
           <div class="section-label">Data Flow</div>
           <h2 class="section-title">What Data Syncs Between <em>Shopify &amp; NetSuite</em>?</h2>
-          <p class="sap-lead">Most projects sync the same core entities. Direction depends on which system owns each
-            piece of data. Multi-location stock and multi-currency stores add a layer we scope up front.</p>
+          <p class="sap-lead">We build both directions, and most projects sync the same core entities. Direction and
+            frequency depend on which system owns each piece of data. Multi-location stock and multi-currency stores
+            add a layer we scope up front.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to NetSuite: orders, customers and refunds</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to NetSuite</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Orders</strong></td>
-                <td>One-way</td>
-                <td>New orders become NetSuite sales orders with line items, taxes, discounts, shipping, and payment
+                <td>Shopify → NetSuite</td>
+                <td>New orders become NetSuite sales orders with line items, taxes, shipping, discounts, and payment
                   method mapped</td>
               </tr>
               <tr>
                 <td><strong>Customers</strong></td>
-                <td>One-way</td>
-                <td>Buyers matched to existing customers or created cleanly, avoiding duplicate customer entries</td>
+                <td>Shopify → NetSuite</td>
+                <td>New buyers matched to existing customers or created cleanly, avoiding duplicate customer
+                  entries</td>
               </tr>
               <tr>
                 <td><strong>Payments &amp; invoices</strong></td>
-                <td>One-way</td>
+                <td>Shopify → NetSuite</td>
                 <td>Payouts and refunds reconciled against NetSuite invoices for accurate financials</td>
               </tr>
               <tr>
-                <td><strong>Refunds</strong></td>
-                <td>One direction, your choice</td>
-                <td>Refunds made in Shopify create credit memos in NetSuite. If your team refunds from NetSuite, the
-                  flow can run the other way instead</td>
+                <td><strong>Refunds &amp; returns</strong></td>
+                <td>Shopify → NetSuite</td>
+                <td>Refunds create credit memos; returns feed the RMA process</td>
               </tr>
               <tr>
-                <td><strong>Returns</strong></td>
-                <td>Configurable</td>
-                <td>Return details feed the NetSuite RMA process, mapped to how your warehouse receives goods</td>
+                <td><strong>Items / products</strong></td>
+                <td>NetSuite ↔ Shopify</td>
+                <td>SKU, price, and item attributes kept aligned; new items can flow either direction depending on
+                  your process</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">NetSuite to Shopify: stock, pricing and fulfillment</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">NetSuite to Shopify</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Data</th>
-                <th>Sync type</th>
+                <th>Entity</th>
+                <th>Direction</th>
                 <th>What moves</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Inventory levels</strong></td>
-                <td>One-way</td>
-                <td>Available-to-sell quantity per SKU and location, so the storefront reflects real stock</td>
+                <td>NetSuite → Shopify</td>
+                <td>Available-to-sell quantity per SKU/location, updated in near real time so the storefront stops
+                  overselling</td>
               </tr>
               <tr>
-                <td><strong>Pricing</strong></td>
-                <td>One-way</td>
-                <td>Price levels, including customer-specific pricing where your Shopify plan and connection method
-                  support it</td>
+                <td><strong>Items &amp; pricing</strong></td>
+                <td>NetSuite → Shopify</td>
+                <td>Product data, variants, and price levels including customer-specific pricing</td>
               </tr>
               <tr>
                 <td><strong>Fulfillment &amp; tracking</strong></td>
-                <td>One-way</td>
-                <td>Item fulfillments post back with carrier and tracking number, so Shopify can email the
-                  customer</td>
+                <td>NetSuite → Shopify</td>
+                <td>Item fulfillments and ship confirmations post back with carrier and tracking number, so Shopify
+                  can email the customer</td>
               </tr>
               <tr>
                 <td><strong>Items / products</strong></td>
-                <td>Configurable, either way</td>
-                <td>SKUs, variants and item attributes kept aligned. NetSuite usually owns item data, but new items
-                  can start in either system</td>
+                <td>NetSuite ↔ Shopify</td>
+                <td>SKU, price, and item attributes kept aligned; new items can flow either direction depending on
+                  your process</td>
               </tr>
             </tbody>
           </table>
-        </div>
-        <div class="sap-callout reveal">
-          <i class="fas fa-circle-check"></i>
-          <p><strong>One-way, two-way or configurable:</strong> the integration as a whole is two-way, but most
-            individual flows are not. We agree one owner for each field, so a price or stock change in one system
-            never fights a change in the other.</p>
         </div>
       </div>
     </section>
@@ -885,11 +898,12 @@
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Methods</div>
-          <h2 class="section-title">How Do You Connect <em>Shopify to NetSuite</em>?</h2>
-          <p class="sap-lead">There are several credible paths, and the right one depends on order volume, how many
-            NetSuite entities (subsidiaries, locations) you run, and how standard your fulfillment flow is.</p>
+          <h2 class="section-title">How Do You Connect <em>Shopify to NetSuite</em> and NetSuite to Shopify?</h2>
+          <p class="sap-lead">There isn't one official Shopify-NetSuite connector — there are several credible paths,
+            and the right one depends on order volume, how many NetSuite entities (subsidiaries, locations) you run,
+            and how standard your fulfillment flow is.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">NetSuite Connector, iPaaS, SuiteScript or middleware</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Choosing an approach</h3>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
@@ -902,23 +916,22 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>NetSuite Connector</strong></td>
-                <td>Oracle's own connector product, with connectors for Shopify B2C, B2B and POS</td>
+                <td><strong>NetSuite SuiteCommerce Connector</strong></td>
+                <td>NetSuite's own bundle for connecting external storefronts</td>
                 <td>NetSuite-centric teams wanting first-party support</td>
-                <td>Licensing cost; refunds sync in one direction per account; less flexible for unusual business
-                  rules</td>
+                <td>Licensing cost; less flexible for Shopify-specific logic</td>
               </tr>
               <tr>
-                <td><strong>iPaaS connector (Celigo, Boomi, Alumio)</strong></td>
+                <td><strong>iPaaS connector (Celigo, Alumio)</strong></td>
                 <td>Pre-built template mapping Shopify to NetSuite records</td>
                 <td>Standard order-to-cash flows, fast go-live</td>
-                <td>Recurring subscription; templates bend only so far</td>
+                <td>Recurring subscription; customization has limits</td>
               </tr>
               <tr>
                 <td><strong>SuiteScript / RESTlet + Shopify API</strong></td>
-                <td>Custom code on both sides, with NetSuite endpoints for bundled logic</td>
-                <td>Multi-subsidiary, multi-currency, high order volumes, or complex item and pricing rules</td>
-                <td>Custom code lives in NetSuite and needs a partner who can maintain it</td>
+                <td>Custom code on both sides, orchestrated by middleware</td>
+                <td>Multi-subsidiary, multi-currency, or unusual business rules</td>
+                <td>Needs a partner who can maintain SuiteScript long-term</td>
               </tr>
               <tr>
                 <td><strong>Middleware (Make, n8n, custom)</strong></td>
@@ -932,16 +945,18 @@
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
           <p><strong>The truth most vendors won't tell you:</strong> if your order volume is standard and your
-            NetSuite setup is a single subsidiary, an iPaaS template is often the fastest, cheapest path. We'll say so
-            even though it means less build work for us.</p>
+            NetSuite setup is a single subsidiary, an iPaaS template is often the fastest, cheapest path — and we'll
+            say so even though it means less build work for us.</p>
         </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">APIs and webhooks</h3>
+        <h3 class="mt-10 mb-3 text-xl font-bold">How we build it: APIs, webhooks and connectors</h3>
+        <p class="sap-lead">Shopify pushes events over webhooks and exposes a GraphQL Admin API. The decision is what
+          sits between those events and NetSuite.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
-                <th>Interface</th>
-                <th>What it does</th>
+                <th>Approach</th>
+                <th>What it is</th>
                 <th>Best for</th>
                 <th>Watch out for</th>
               </tr>
@@ -949,41 +964,30 @@
             <tbody>
               <tr>
                 <td><strong>Shopify Admin API &amp; webhooks</strong></td>
-                <td>GraphQL Admin API access plus real-time order events</td>
-                <td>Posting orders as they happen, reading fulfillment state, updating stock</td>
-                <td>Shopify retries a failed webhook for a limited time only, so you need your own retry handling and
-                  a check for missed orders</td>
+                <td>GraphQL/REST access plus real-time order events</td>
+                <td>Posting orders instantly, reading fulfillment state</td>
+                <td>Webhook delivery needs retry handling on your side</td>
               </tr>
               <tr>
                 <td><strong>NetSuite SuiteTalk REST</strong></td>
                 <td>REST access to sales orders, items, and inventory</td>
                 <td>Standard order and inventory flows</td>
-                <td>Governance and concurrency limits during large catalog syncs</td>
+                <td>Governance limits during large catalog syncs</td>
               </tr>
               <tr>
                 <td><strong>RESTlets / SuiteScript</strong></td>
-                <td>Custom NetSuite endpoints</td>
-                <td>Several record changes handled in one call</td>
-                <td>Shares the account limits with REST calls</td>
+                <td>Custom NetSuite endpoints for bundled logic</td>
+                <td>High order volumes, complex item or pricing rules</td>
+                <td>Custom code lives in NetSuite and needs maintaining</td>
+              </tr>
+              <tr>
+                <td><strong>iPaaS connectors</strong></td>
+                <td>Pre-built templates on Celigo, Boomi, or Alumio</td>
+                <td>Standard storefront-to-ERP flows going live fast</td>
+                <td>Subscription cost forever; templates bend only so far</td>
               </tr>
             </tbody>
           </table>
-        </div>
-        <h3 class="mt-10 mb-3 text-xl font-bold">Authentication and access</h3>
-        <div class="sap-body reveal">
-          <p>SuiteTalk REST and RESTlets support OAuth 2.0, which Oracle recommends for new integrations. The
-            connection should run under its own NetSuite role, limited to the records the sync uses, rather than under
-            a person's login. On the Shopify side, an app only receives the access scopes you approve.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ───────── TEMPLATES ───────── -->
-    <section class="sap-section sap-section--alt">
-      <div class="container">
-        <div class="sap-section__head reveal">
-          <div class="section-label">Complex Cases</div>
-          <h2 class="section-title">Where <em>Templates Fall Short</em></h2>
         </div>
         <div class="sap-callout reveal">
           <i class="fas fa-circle-check"></i>
@@ -991,134 +995,150 @@
             inventory, bundles and kits, customer-specific pricing, and partial fulfillments are where templated
             connectors stop and real mapping work starts.</p>
         </div>
-        <div class="sap-table-wrap reveal">
-          <table class="sap-table">
-            <thead>
-              <tr>
-                <th>Case</th>
-                <th>How we map it</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Kits, bundles and matrix items</strong></td>
-                <td>A Shopify variant maps to a NetSuite matrix item. A bundle can post either as a kit item or as
-                  exploded component lines, depending on how you want inventory relieved</td>
-              </tr>
-              <tr>
-                <td><strong>Multiple stores and locations</strong></td>
-                <td>Each storefront maps to its own subsidiary, location, or class in NetSuite, and stock can be
-                  limited to specific locations</td>
-              </tr>
-              <tr>
-                <td><strong>Subsidiaries and currencies</strong></td>
-                <td>Orders route to the right entity and currency. This is one of the main reasons merchants move from
-                  a template to a custom build</td>
-              </tr>
-              <tr>
-                <td><strong>Price levels</strong></td>
-                <td>NetSuite price levels are mapped to the storefront, with customer-specific pricing handled
-                  separately</td>
-              </tr>
-              <tr>
-                <td><strong>Partial fulfillment and refunds</strong></td>
-                <td>Split shipments and part refunds are matched back to the original order lines, not only the order
-                  total</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
       </div>
     </section>
 
     <!-- ───────── COST ───────── -->
-    <section class="sap-section" id="cost">
+    <section class="sap-section sap-section--alt" id="cost">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Pricing</div>
           <h2 class="section-title">How Much Does Shopify <em>+ NetSuite</em> Integration Cost?</h2>
-          <p class="sap-lead">The cost depends on catalog complexity, how many stock locations and subsidiaries you
-            run, and the connection method. We quote a fixed price after a scoping call against your actual NetSuite
-            configuration, so you know the cost before we write a line of code.</p>
+          <p class="sap-lead">Implementation prices and ongoing fees for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to NetSuite: pricing</h3>
+        <p class="sap-lead">A Shopify-NetSuite integration typically costs <strong>$4,000 to $30,000</strong> to
+          implement. iPaaS templates sit at the low end plus a monthly subscription; multi-subsidiary or
+          multi-currency SuiteScript builds sit at the high end with no platform fee.</p>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
             <thead>
               <tr>
                 <th>Approach</th>
-                <th>What the project covers</th>
-                <th>Ongoing cost</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Connector or iPaaS template</strong></td>
-                <td>Setup, field mapping, testing and go-live on a pre-built template</td>
-                <td>Connector or platform subscription</td>
+                <td><strong>iPaaS connector (Celigo/Alumio)</strong></td>
+                <td><strong>$4,000 – $10,000</strong></td>
+                <td>$400 – $1,200/month platform subscription</td>
               </tr>
               <tr>
-                <td><strong>Middleware orchestration (Make, n8n)</strong></td>
-                <td>Workflow build across Shopify, NetSuite and any other systems</td>
-                <td>Platform subscription plus support retainer</td>
+                <td><strong>Middleware orchestration (Make/n8n)</strong></td>
+                <td><strong>$5,000 – $14,000</strong></td>
+                <td>$50 – $300/month platform + support retainer</td>
               </tr>
               <tr>
                 <td><strong>Custom SuiteScript / RESTlet build</strong></td>
-                <td>Bespoke code for multi-subsidiary, multi-currency, or kit and bundle logic</td>
+                <td><strong>$10,000 – $30,000+</strong></td>
                 <td>Support retainer only, no platform fee</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div class="sap-body reveal">
-          <p>The number moves most on <strong>catalog complexity</strong> (variants, kits, bundles), the
-            <strong>number of stock locations</strong>, and whether you run <strong>multiple storefronts or
-            currencies</strong>. Multi-subsidiary accounts, multi-currency orders, and bundled or kitted items are the
-            three things that most often push a project toward the custom end.</p>
+          <p>Multi-subsidiary NetSuite accounts, multi-currency orders, and bundled/kitted items are the three things
+            that most often push a Shopify-NetSuite project toward the custom end. We quote fixed prices after a
+            scoping call against your actual NetSuite configuration.</p>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">NetSuite to Shopify: pricing</h3>
+        <p class="sap-lead">A NetSuite + Shopify integration typically costs between <strong>$4,000 and
+          $20,000</strong> to implement, depending on catalog complexity and how many locations you ship from.</p>
+        <div class="sap-table-wrap reveal">
+          <table class="sap-table">
+            <thead>
+              <tr>
+                <th>Approach</th>
+                <th>Implementation</th>
+                <th>Ongoing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Orders and inventory, single location</strong></td>
+                <td><strong>$4,000 &ndash; $9,000</strong></td>
+                <td>$99 &ndash; $600/month if an iPaaS is used</td>
+              </tr>
+              <tr>
+                <td><strong>Full order-to-cash with fulfillment &amp; refunds</strong></td>
+                <td><strong>$9,000 &ndash; $15,000</strong></td>
+                <td>Platform subscription plus support retainer</td>
+              </tr>
+              <tr>
+                <td><strong>Multi-location, multi-currency, kits &amp; bundles</strong></td>
+                <td><strong>$14,000 &ndash; $20,000+</strong></td>
+                <td>Support retainer only, no platform fee</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sap-body reveal">
+          <p>The number moves most on <strong>catalog complexity</strong> (variants, kits, bundles), <strong>number of
+            stock locations</strong>, and whether you run <strong>multiple storefronts or currencies</strong>. We
+            quote a fixed price after a scoping call, so you know the cost before we write a line of code.</p>
         </div>
       </div>
     </section>
 
     <!-- ───────── TIMELINE ───────── -->
-    <section class="sap-section sap-section--alt">
+    <section class="sap-section">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Timeline</div>
           <h2 class="section-title">How Long Does It <em>Take</em>?</h2>
-          <p class="sap-lead">The biggest schedule risk is item data: Shopify SKUs and NetSuite item records that
-            don't line up, or units of measure that differ. We reconcile the item list before any mapping work starts,
-            and you get a schedule with your fixed quote.</p>
+          <p class="sap-lead">Delivery timelines for each direction.</p>
         </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">Shopify to NetSuite: timeline</h3>
+        <p class="sap-lead">The biggest schedule risk is item master mismatches between Shopify and NetSuite — SKUs
+          that don't line up, or units of measure that differ — which is why we reconcile the item list before any
+          mapping work starts.</p>
         <div class="sap-timeline reveal">
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Shorter</div>
-            <h4>Standard store on a template</h4>
-            <p>Orders in, inventory and tracking out, with one location, one currency and a single NetSuite
-              subsidiary.</p>
+            <div class="sap-timeline__weeks">2–5 weeks</div>
+            <h4>Templated integrations</h4>
+            <p>Single-subsidiary NetSuite, standard order-to-cash flow, on an iPaaS connector.</p>
           </div>
           <div class="sap-timeline__card">
-            <div class="sap-timeline__weeks">Longer</div>
-            <h4>Multi-location, multi-store or custom SuiteScript</h4>
-            <p>Several storefronts, subsidiaries or currencies, plus kits, bundles and customer-specific pricing that
-              need bespoke code on both sides.</p>
+            <div class="sap-timeline__weeks">8–14 weeks</div>
+            <h4>Custom SuiteScript builds</h4>
+            <p>Multi-subsidiary, multi-currency, or bundled-item logic requiring bespoke code on both sides.</p>
+          </div>
+        </div>
+        <h3 class="mt-10 mb-3 text-xl font-bold">NetSuite to Shopify: timeline</h3>
+        <p class="sap-lead">Item and SKU data is the usual bottleneck — if Shopify SKUs and NetSuite item records
+          don't line up, that cleanup happens before anything syncs.</p>
+        <div class="sap-timeline reveal">
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">3–4 weeks</div>
+            <h4>Standard store</h4>
+            <p>Orders in, inventory and tracking out, single location and currency.</p>
+          </div>
+          <div class="sap-timeline__card">
+            <div class="sap-timeline__weeks">6–8 weeks</div>
+            <h4>Multi-location / multi-store</h4>
+            <p>Several storefronts, locations, currencies, kits, and customer-specific pricing.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ───────── PROCESS ───────── -->
-    <section class="sap-section">
+    <section class="sap-section sap-section--alt">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Our Process</div>
           <h2 class="section-title">What Does Our Integration Process <em>Look Like</em>?</h2>
-          <p class="sap-lead">Every engagement follows the same five stages. You get a fixed-price scope and a mapping
-            sheet you sign off before we build.</p>
+          <p class="sap-lead">Every engagement follows the same five stages — you get a fixed-price scope and a
+            mapping sheet you sign off before we build.</p>
         </div>
         <div class="sap-steps">
           <div class="sap-step reveal">
             <div class="sap-step__num">1</div>
             <h4>Discover</h4>
-            <p>We review your storefronts, SKUs, stock locations, and tax and shipping setup.</p>
+            <p>We map your systems, entities, volumes, and the business outcome you need, and review your storefronts,
+              SKUs, stock locations, and tax and shipping setup.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">2</div>
@@ -1128,13 +1148,14 @@
           <div class="sap-step reveal">
             <div class="sap-step__num">3</div>
             <h4>Build</h4>
-            <p>We implement against a NetSuite sandbox and a Shopify development store.</p>
+            <p>We implement on the chosen platform or codebase, against a NetSuite sandbox and a Shopify development
+              store.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">4</div>
             <h4>Test</h4>
-            <p>We run real order scenarios end to end: partial fulfillments, refunds, failures, retries, and
-              duplicates.</p>
+            <p>We run real order scenarios end to end — partial fulfillments, refunds, failure cases, retries,
+              duplicate handling.</p>
           </div>
           <div class="sap-step reveal">
             <div class="sap-step__num">5</div>
@@ -1146,13 +1167,13 @@
     </section>
 
     <!-- ───────── CONSULTANT VS OFF-THE-SHELF ───────── -->
-    <section class="sap-section sap-section--alt">
+    <section class="sap-section">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Why a Consultant</div>
           <h2 class="section-title">Consultant vs. <em>Buying a Connector</em></h2>
           <p class="sap-lead">A connector vendor sells you their template and stops there. We start from how your
-            NetSuite instance is actually configured (subsidiaries, item types, tax schedules) and build to that.</p>
+            NetSuite instance is actually configured — subsidiaries, item types, tax schedules — and build to that.</p>
         </div>
         <div class="sap-table-wrap reveal">
           <table class="sap-table">
@@ -1195,24 +1216,51 @@
       </div>
     </section>
 
-    <!-- ───────── WHY RTW ───────── -->
-    <section class="sap-section">
+    <!-- ───────── WHY RTW (dark band) ───────── -->
+    <section class="sap-why">
+      <div class="container">
+        <div class="sap-why__inner">
+          <div class="sap-why__text reveal">
+            <div class="section-label">Why RethinkingWeb</div>
+            <h2 class="section-title">The Team on <em>Both Sides</em> of the Sync</h2>
+            <p>We build and run Shopify-NetSuite integrations for companies across the US, UK, Australia, and India. We
+              work on both sides of the sync — the Shopify storefront and the <a href="netsuite.html">NetSuite</a> back
+              office — rather than treating NetSuite as a black box we push data into.</p>
+            <p>Because we don't resell a connector, we start from your NetSuite configuration — subsidiaries, item
+              types, tax schedules — and pick the integration approach that fits it, whether that's an iPaaS template,
+              SuiteScript, or an orchestrated middleware layer.</p>
+            <div class="sap-midcta">
+              <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
+            </div>
+          </div>
+          <div class="sap-why__aside reveal">
+            <div class="sap-why__check"><i class="fas fa-check"></i> Platform-agnostic — we recommend, not resell</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Fixed pricing before we build</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> We understand both Shopify and NetSuite data models
+            </div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> Rescue &amp; take-over of broken integrations</div>
+            <div class="sap-why__check"><i class="fas fa-check"></i> AI automation on the Claude API</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── TRUST FACTORS ───────── -->
+    <section class="sap-section sap-section--alt">
       <div class="container">
         <div class="sap-section__head reveal">
-          <div class="section-label">Why RethinkingWeb</div>
+          <div class="section-label">Why Trust Us</div>
           <h2 class="section-title">Why Integrate with <em>RethinkingWeb</em></h2>
-          <p class="sap-lead">Integration only pays off if it keeps running after go-live. We work on both sides of
-            the sync, the <a href="shopify">Shopify</a> storefront and the <a href="netsuite">NetSuite</a> back
-            office, rather than treating NetSuite as a black box we push data into. For an example of our NetSuite
-            work, see how we <a href="zuper-netsuite-invoice-sync">synced field service invoices into
-            NetSuite</a>.</p>
+          <p class="sap-lead">Integration only pays off if it keeps running after go-live. These are the reasons
+            Shopify-NetSuite merchants hand us the connection between their store and their ERP — and keep us on to look
+            after it.</p>
         </div>
         <div class="sap-trust">
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-scale-balanced"></i></div>
             <h3>Vendor-Neutral by Design</h3>
-            <p>We don't sell a NetSuite connector, so we have no reason to push one. We recommend the approach that
-              fits your subsidiary structure and order volume.</p>
+            <p>We don't sell a NetSuite connector, so we have no reason to push one. We recommend the approach that fits
+              your subsidiary structure and order volume.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-file-signature"></i></div>
@@ -1223,31 +1271,31 @@
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-user-gear"></i></div>
             <h3>A Named Engineer, Not a Queue</h3>
-            <p>The person who built your integration is the person who answers when NetSuite pushes a release or
-              Shopify deprecates an API version.</p>
+            <p>The person who built your integration is the person who answers when NetSuite pushes a release or Shopify
+              deprecates an API version.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-building"></i></div>
             <h3>We Know NetSuite's Data Model</h3>
-            <p>Subsidiaries, item types, tax schedules, and fulfillment records aren't a black box to us. We scope
+            <p>Subsidiaries, item types, tax schedules, and fulfillment records aren't a black box to us — we scope
               against how your instance is actually configured.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fab fa-shopify"></i></div>
             <h3>Ecommerce Development Agency</h3>
-            <p>We're a working WordPress/WooCommerce and Shopify-adjacent agency, so the storefront side of the sync
-              is home turf, not guesswork.</p>
+            <p>We're a working WordPress/WooCommerce and Shopify-adjacent agency, so the storefront side of the sync is
+              home turf, not guesswork.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-globe"></i></div>
             <h3>Proven Across Four Countries</h3>
-            <p>We build and run integrations for businesses in the US, UK, Australia, and India, spanning DTC
-              ecommerce, multi-channel retail, and B2B distribution.</p>
+            <p>We build and run integrations for businesses in the US, UK, Australia, and India, spanning DTC ecommerce,
+              multi-channel retail, and B2B distribution.</p>
           </div>
           <div class="sap-trust__card reveal">
             <div class="sap-trust__icon"><i class="fas fa-robot"></i></div>
             <h3>AI Automation on the Claude API</h3>
-            <p>Beyond moving data, we build AI agents on the Claude API that act on your NetSuite and Shopify data:
+            <p>Beyond moving data, we build AI agents on the Claude API that act on your NetSuite and Shopify data —
               natural-language reporting and automated order handling.</p>
           </div>
           <div class="sap-trust__card reveal">
@@ -1257,14 +1305,11 @@
               before it becomes a month-end problem.</p>
           </div>
         </div>
-        <div class="sap-midcta">
-          <a href="#form" class="btn btn--primary btn--lg">Get a Fixed-Price Integration Quote</a>
-        </div>
       </div>
     </section>
 
     <!-- ───────── FAQ ───────── -->
-    <section class="sap-section sap-section--alt">
+    <section class="sap-section">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">FAQ</div>
@@ -1272,21 +1317,21 @@
         </div>
         <div class="sap-faq">
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Does NetSuite have a native Shopify connector?<i
-              class="fas fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Do you integrate both Shopify to NetSuite and NetSuite to
+              Shopify?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. Oracle offers NetSuite Connector, which includes connectors for Shopify B2C, B2B and POS. iPaaS
-                platforms like Celigo and Alumio also ship pre-built Shopify-NetSuite templates. Which fits depends on
-                your subsidiary structure and order volume.</p>
+              <p>Yes. Shopify to NetSuite covers orders, customers, payments, refunds and returns. NetSuite to Shopify
+                covers inventory, items, price levels, fulfillment and tracking. New items can flow either direction
+                depending on your process.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Is the Shopify and NetSuite sync two-way?<i class="fas
-              fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Does NetSuite have a native Shopify connector?<i
+              class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>The integration is two-way, but each flow has a direction. Orders, customers and payments go from
-                Shopify to NetSuite. Stock, prices and tracking go from NetSuite to Shopify. Items and refunds can be
-                set up in the direction that suits how you work.</p>
+              <p>NetSuite offers the SuiteCommerce Connector for linking external storefronts, and several third-party
+                iPaaS platforms like Celigo and Alumio also ship pre-built Shopify-NetSuite templates. Which is the
+                right fit depends on your subsidiary structure and order volume.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1299,27 +1344,36 @@
             </div>
           </div>
           <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">Will inventory stay accurate across both systems?<i
+              class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Yes. NetSuite is typically the source of truth for available-to-sell quantity, and we sync that back
+                to Shopify in near real time so the storefront never oversells.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Can inventory sync stop the store overselling?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>It greatly reduces the risk. NetSuite is typically the source of truth for available-to-sell
-                quantity, and we push that to Shopify on a schedule you choose, more frequently for fast-moving SKUs.
-                It can also be restricted to specific stock locations.</p>
+              <p>Yes. Available quantities are pushed from NetSuite to Shopify on a schedule you choose — more
+                frequently for fast-moving SKUs — and can be restricted to specific stock locations.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Does it handle kits, bundles, and matrix items?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes, though they need explicit mapping, since Shopify and NetSuite model bundles differently. A
-                variant maps to a matrix item, and a bundle can post as a kit item or as exploded component lines.</p>
+              <p>Yes, though bundle and kit logic is one of the areas that most often needs custom mapping rather than
+                a stock template, since Shopify and NetSuite model bundles differently. They need explicit mapping. A
+                Shopify variant maps to a NetSuite matrix item, and a bundle can post either as a kit item or as
+                exploded component lines, depending on how you want inventory relieved.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
             <button class="sap-faq__q" aria-expanded="false">Can you support multiple Shopify stores on one NetSuite
               account?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. Each storefront maps to its own subsidiary, location, or class in NetSuite, so revenue and stock
+              <p>Yes. Each storefront maps to its own subsidiary, location, or class in NetSuite so revenue and stock
                 stay separated correctly.</p>
             </div>
           </div>
@@ -1333,20 +1387,36 @@
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">How much does a Shopify + NetSuite integration cost?<i
-              class="fas fa-plus"></i></button>
+            <button class="sap-faq__q" aria-expanded="false">Can you fix or take over a broken Shopify-NetSuite
+              integration?<i class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>It depends on catalog complexity, locations, subsidiaries, and currencies. We quote a fixed price
-                after a scoping call. See <a href="#cost">what affects the cost</a>.</p>
+              <p>Yes. Rescue work is a large share of our practice: abandoned SuiteScript customizations,
+                misconfigured iPaaS mappings, stalled connectors, duplicate sales orders, inventory that quietly
+                drifted out of sync, and syncs broken by a NetSuite or Shopify API upgrade.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
-            <button class="sap-faq__q" aria-expanded="false">Can you fix a broken Shopify-NetSuite integration?<i
+            <button class="sap-faq__q" aria-expanded="false">How much does a Shopify to NetSuite integration cost?<i
               class="fas fa-plus"></i></button>
             <div class="sap-faq__a">
-              <p>Yes. Rescue work is a large share of our practice: abandoned SuiteScript customizations, stalled or
-                misconfigured connectors, duplicate sales orders, inventory that quietly drifted out of sync, and
-                syncs broken by a NetSuite or Shopify API upgrade.</p>
+              <p>It typically costs $4,000 to $30,000 to implement. See the Shopify to NetSuite cost table above for a
+                full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How much does a NetSuite to Shopify integration cost?<i
+              class="fas fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>Most projects run $4,000 to $20,000 depending on catalog complexity, locations, and currencies. See
+                the cost table above for a full breakdown.</p>
+            </div>
+          </div>
+          <div class="sap-faq__item reveal">
+            <button class="sap-faq__q" aria-expanded="false">How is pricing structured?<i class="fas
+              fa-plus"></i></button>
+            <div class="sap-faq__a">
+              <p>We quote a fixed price after a scoping call based on your entity count, subsidiary structure, and
+                transformation logic — see the cost table above for typical ranges.</p>
             </div>
           </div>
           <div class="sap-faq__item reveal">
@@ -1362,12 +1432,13 @@
     </section>
 
     <!-- ───────── RELATED INTEGRATIONS ───────── -->
-    <section class="sap-section sap-popular">
+    <section class="sap-section sap-section--alt sap-popular">
       <div class="container">
         <div class="sap-section__head reveal">
           <div class="section-label">Popular Pairings</div>
           <h2 class="section-title">Related <em>Integrations</em></h2>
-          <p class="sap-lead">Other ways to connect your store, your warehouse and your ERP.</p>
+          <p class="sap-lead">Explore other ways to connect Shopify and NetSuite with your warehouse, tax and
+            ecommerce platforms.</p>
         </div>
         <div class="sap-popular__grid">
           <a href="shopify-sap-integration" class="sap-popular__card reveal">
@@ -1454,16 +1525,64 @@
       </div>
     </section>
 
+    <!-- ───────── CASE STUDIES ───────── -->
+    <section class="sap-section sap-popular">
+      <div class="container">
+        <div class="sap-section__head reveal">
+          <div class="section-label">Our Work</div>
+          <h2 class="section-title">Related <em>Case Studies</em></h2>
+          <p class="sap-lead">Real-world solutions we've delivered — from enterprise platforms to innovative web
+            experiences.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-software-finance.jpeg" alt="Zuper to NetSuite Invoice Sync Integration" loading="lazy" />
+              <span class="cs-card__tag">Integration Development · Field Service &amp; Finance</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Automating Invoice Sync Between Zuper and NetSuite for a Parking Technology Company</h3>
+              <p class="cs-card__desc">How we built a scheduled, duplicate-safe integration that transfers approved Zuper invoices into NetSuite automatically, applying the correct subsidiary, posting period and line-level detail without manual entry.</p>
+              <a href="zuper-netsuite-invoice-sync" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-web-education.jpeg" alt="Zuper – NetSuite Integration" loading="lazy" />
+              <span class="cs-card__tag">Integration Development · Field Service &amp; Finance</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Zuper – NetSuite Integration</h3>
+              <p class="cs-card__desc">How we integrated Zuper with NetSuite to streamline invoicing, customer data and financial workflows, reducing manual entry and improving operational efficiency.</p>
+              <a href="zuper-netsuite-integration" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+          <article class="cs-card">
+            <div class="cs-card__image">
+              <img src="images/case-ecommerce.jpeg" alt="Shopify Store Build for a Skincare &amp; Beauty Brand" loading="lazy" />
+              <span class="cs-card__tag">eCommerce Development · Beauty &amp; Skincare</span>
+            </div>
+            <div class="cs-card__body">
+              <h3 class="cs-card__title">Building a Shopify Storefront for a Skincare &amp; Beauty Brand</h3>
+              <p class="cs-card__desc">How we built a Shopify store with guided skin-type product discovery and routine-based bundling to boost first-time conversion.</p>
+              <a href="skincare-beauty-shopify-store" class="cs-card__link">Learn more <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ───────── FINAL CTA ───────── -->
     <section class="sap-finalcta">
       <div class="container">
-        <h2>Ready to Connect Shopify to NetSuite?</h2>
-        <p>Every week your storefront and ERP disagree, your team re-keys sales orders, reconciles stock by hand, and
-          risks an oversell or a delayed shipment. A scoped <strong>Shopify-NetSuite integration</strong> connects
-          both directions, and you'll know the exact cost before we start.</p>
+        <h2>Ready to Connect Shopify and NetSuite?</h2>
+        <p>Every week your storefront and ERP stay disconnected, your team re-keys sales orders and reconciles stock
+          by hand. Every hour the store and the ERP disagree is an oversell, a delayed shipment, or a refund. A scoped
+          <strong>Shopify-NetSuite integration</strong>, in either direction or both, removes that work permanently —
+          and you'll know the exact cost before we start.</p>
         <div class="sap-finalcta__btns">
           <a href="#form" class="btn btn--primary btn--lg">Book a Scoping Call</a>
-          <a href="#cost" class="btn btn--outline btn--lg">See What Affects Cost</a>
+          <a href="#cost" class="btn btn--outline btn--lg">See Our Integration Pricing</a>
         </div>
       </div>
     </section>

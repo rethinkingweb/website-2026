@@ -1,0 +1,49 @@
+/* Case study cards (.cs-card), copied from case.css, for pages that only need the cards.
+   case.css also styles the whole page (background, form) and adds sideways overflow. */
+
+/* Standard card */
+.cs-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: box-shadow var(--trans), border-color var(--trans), transform var(--trans);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  cursor: pointer;
+}
+.cs-card:hover { border-color: rgba(231,92,35,.3); transform: translateY(-5px); box-shadow: var(--shadow-orange); }
+.cs-card .cs-card__image { position: relative; overflow: hidden; flex-shrink: 0; }
+.cs-card .cs-card__image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.cs-card:hover .cs-card__image img { transform: scale(1.05); }
+.cs-card .cs-card__body { padding: 1.75rem; display: flex; flex-direction: column; gap: .9rem; flex: 1; }
+
+/* Tag */
+.cs-card__tag {
+  color: #fff;
+  font-size: .68rem; font-weight: 700; letter-spacing: .05em;
+  border-radius: 50px; text-transform: uppercase; z-index: 2;
+  backdrop-filter: blur(6px);
+}
+
+/* Card content */
+.cs-card__title { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; color: var(--charcoal); line-height: 1.35; transition: color var(--trans); }
+.cs-card:hover .cs-card__title { color: var(--orange); }
+.cs-card__desc { font-size: .875rem; color: var(--text-muted); line-height: 1.75; flex: 1; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.cs-card__link { display: inline-flex; align-items: center; gap: .35rem; font-size: .875rem; font-weight: 700; color: var(--orange); margin-top: auto; transition: gap var(--trans), letter-spacing var(--trans); }
+.cs-card__link:hover,
+.cs-card:hover .cs-card__link { gap: .6rem; letter-spacing: .02em; }
+.cs-card__link span { display: inline-block; transition: transform var(--trans); }
+.cs-card__link:hover span,
+.cs-card:hover .cs-card__link span { transform: translateX(4px); }
+
+/* Stretched link — the "Learn more" link covers the whole card */
+.cs-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+.cs-card:focus-within { outline: 2px solid var(--orange); outline-offset: 2px; }
