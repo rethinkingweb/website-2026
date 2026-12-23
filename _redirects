@@ -13,6 +13,23 @@
 /quickbooks-woocommerce-integration/                   /woocommerce-quickbooks-integration  301
 /integrations/quickbooks-woocommerce-integration.html  /woocommerce-quickbooks-integration  301
 /integrations/quickbooks-woocommerce-integration       /woocommerce-quickbooks-integration  301
+/quickbooks-shopify-integration                        /shopify-quickbooks-integration      301
+/quickbooks-shopify-integration.html                   /shopify-quickbooks-integration      301
+/quickbooks-shopify-integration/                       /shopify-quickbooks-integration      301
+/integrations/quickbooks-shopify-integration.html      /shopify-quickbooks-integration      301
+/integrations/quickbooks-shopify-integration           /shopify-quickbooks-integration      301
+/integrations/shopify-quickbooks-integration.html      /shopify-quickbooks-integration      301
+/netsuite-shopify-integration                          /shopify-netsuite-integration        301
+/netsuite-shopify-integration.html                     /shopify-netsuite-integration        301
+/netsuite-shopify-integration/                         /shopify-netsuite-integration        301
+/integrations/netsuite-shopify-integration.html        /shopify-netsuite-integration        301
+/integrations/netsuite-shopify-integration             /shopify-netsuite-integration        301
+/integrations/shopify-netsuite-integration.html        /shopify-netsuite-integration        301
+/shopify-salesforce-integration                        /salesforce-shopify-integration      301
+/shopify-salesforce-integration.html                   /salesforce-shopify-integration      301
+/shopify-salesforce-integration/                       /salesforce-shopify-integration      301
+/integrations/shopify-salesforce-integration.html      /salesforce-shopify-integration      301
+/integrations/shopify-salesforce-integration           /salesforce-shopify-integration      301
 
 # --- /integrations/ pages -> flat top-level slug ---
 /integrations/sap-business-one.html                    /sap-business-one                    301
