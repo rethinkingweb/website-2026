@@ -109,7 +109,7 @@
       acceptedAnswer: { '@type': 'Answer', text: d.querySelector('p').textContent.trim() }
     };
   });
-  if (qa.length) {
+  if (qa.length && !document.getElementById('faqSchema')) {
     var ld = document.createElement('script');
     ld.type = 'application/ld+json';
     ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa });

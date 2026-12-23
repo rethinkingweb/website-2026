@@ -68,24 +68,87 @@
     }
   </style>
 
-  <!-- FAQ structured data (matches the visible FAQ on the page) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.rethinkingweb.com/email-and-document-agents#service",
+    "name": "AI Email & Document Agent Development",
+    "serviceType": "AI Email and Document Agent Development",
+    "category": "AI Agents",
+    "description": "Agents that read emails and documents, pull out the data, reply within your rules and update your systems, so nothing waits in a queue.",
+    "url": "https://www.rethinkingweb.com/email-and-document-agents",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    }
+  }
+  </script>
+  <!-- FAQ structured data (matches the visible FAQ on the page) -->
+  <script type="application/ld+json" id="edFaqSchema">
+  {
+    "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/email-and-document-agents#faq",
     "mainEntity": [
-      {"@type": "Question","name": "What is an AI agent, and how is it different from a chatbot or basic automation?","acceptedAnswer": {"@type": "Answer","text": "An AI agent takes a goal, reads context from your systems, decides the next step within rules you set, and acts across your tools. A chatbot mostly answers questions, and basic automation follows fixed if-then paths. An agent can handle variation in the work and knows when to hand a case to a person."}},
-      {"@type": "Question","name": "Do we need to replace our CRM, ERP or helpdesk?","acceptedAnswer": {"@type": "Answer","text": "No. Agents work inside the systems you already run and connect to them through their existing interfaces. There is no new platform for your team to log in to or manage."}},
-      {"@type": "Question","name": "How do you keep agents under control?","acceptedAnswer": {"@type": "Answer","text": "You define the rules, permissions and approval steps. Each agent only has access to the tools it needs, and every action is recorded with what the agent saw, decided and changed. Read more about Agent Governance."}},
-      {"@type": "Question","name": "Which workflow should we start with?","acceptedAnswer": {"@type": "Answer","text": "Start with a repetitive, high-volume workflow that has clear rules and a measurable outcome, such as inbound requests, scheduling, or overdue invoice follow-up. An AI Workflow Audit helps rank your candidates by value and feasibility."}},
-      {"@type": "Question","name": "Which systems can agents connect to?","acceptedAnswer": {"@type": "Answer","text": "We work with Salesforce, NetSuite, SAP Business One, Shopify, QuickBooks, WooCommerce, Zoho, Zuper, Attio and Twenty, among others. If you run something else, tell us and we will scope the connection."}},
-      {"@type": "Question","name": "What happens when an agent is not sure what to do?","acceptedAnswer": {"@type": "Answer","text": "It escalates to a person with the full context instead of guessing. You set the thresholds that decide when an agent acts on its own and when it asks for approval."}},
-      {"@type": "Question","name": "What are AI agent development services?","acceptedAnswer": {"@type": "Answer","text": "AI agent development services cover the strategy, design, build, integration and ongoing management of AI agents that complete tasks on their own inside your business systems. That includes choosing the workflow, selecting the language model, connecting your tools, adding guardrails and approvals, testing, deployment and monitoring."}},
-      {"@type": "Question","name": "How much do AI agent development services cost?","acceptedAnswer": {"@type": "Answer","text": "Cost depends on the number of workflows, how many systems the agent connects to, the quality of your data, and the level of ongoing support. A focused single-workflow agent costs much less than a multi-agent system across several departments. After a short discovery call we give you a scoped proposal with a realistic range."}},
-      {"@type": "Question","name": "How long does it take to build an AI agent?","acceptedAnswer": {"@type": "Answer","text": "A focused agent for one workflow can often go through audit, design and pilot in a matter of weeks. Multi-agent systems with several integrations take longer. We start with one workflow, prove it with your team reviewing results, and then extend to the next."}},
-      {"@type": "Question","name": "What is a multi-agent system?","acceptedAnswer": {"@type": "Answer","text": "A multi-agent system is a set of AI agents that each own a specific role and pass work to each other. For example, one agent reads an incoming invoice, another matches it to the purchase order, and a third updates the schedule. An orchestration layer coordinates the handoffs and keeps a record of every step."}},
-      {"@type": "Question","name": "What is RAG, and do AI agents need it?","acceptedAnswer": {"@type": "Answer","text": "RAG (retrieval-augmented generation) lets an agent search your documents, policies and records before it responds. Most business agents need it, because it keeps answers based on your own information instead of the model's general knowledge, and it reduces made-up answers."}},
-      {"@type": "Question","name": "How do you reduce AI hallucinations in agents?","acceptedAnswer": {"@type": "Answer","text": "We combine several controls: retrieval from your approved data, tightly written instructions, output validation, confidence thresholds, limited tool permissions and human approval for sensitive actions. Every run is logged, so errors can be found and fixed quickly."}}
+      {
+        "@type": "Question",
+        "name": "What is an AI email and document agent, and how is it different from email rules or OCR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Email rules move messages using fixed conditions, and OCR only turns an image into text. An AI email and document agent understands what a message or file means, extracts the right fields, decides the next step within your rules, and updates your systems. It can also handle variation, such as a new invoice layout, and knows when to send an item to a person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which types of documents can the agent read?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Agents typically handle emails, PDFs, scans, images, spreadsheets and Word files, including invoices, purchase orders, contracts, forms and claims. We test with samples of your real documents before launch, so you know how each type performs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the agent reply to emails automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, within the limits you set. Some teams start with draft-only replies that a person approves, then allow automatic sending for routine, low-risk messages. Sensitive topics such as complaints or refunds can always go to a person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which inboxes and systems does it connect to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Agents work with shared mailboxes such as Microsoft 365 and Google Workspace, and connect to your CRM, ERP, accounting and helpdesk tools. See our integration services, and tell us if you run something else so we can scope the connection."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate is data extraction, and what happens to low-confidence items?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Accuracy depends on document quality and layout, which is why we measure it on your own samples. Each extraction carries a confidence score. Items below the threshold you set go to a review queue with the agent's work attached, so a person only confirms or corrects."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you keep sensitive email and document data secure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We limit each agent to the mailboxes, folders and fields in scope, log every action, and can mask sensitive fields where needed. Data handling follows your policies, and your security team should review the setup for your requirements."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can it handle handwritten forms and poor-quality scans?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Modern models read many handwritten and low-quality documents, but results vary. We test with your real samples, and anything the agent cannot read reliably is routed to a person instead of guessed."
+        }
+      }
     ]
   }
   </script>
@@ -93,6 +156,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",

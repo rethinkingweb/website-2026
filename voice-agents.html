@@ -67,24 +67,87 @@
     }
   </style>
 
-  <!-- FAQ structured data (matches the visible FAQ on the page) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.rethinkingweb.com/voice-agents#service",
+    "name": "AI Voice Agent Development Services",
+    "serviceType": "AI Voice Agent Development",
+    "category": "AI Agents",
+    "description": "Natural-sounding voice agents that answer, qualify, book and follow up by phone, connected to the CRM, calendar and helpdesk you already run.",
+    "url": "https://www.rethinkingweb.com/voice-agents",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    }
+  }
+  </script>
+  <!-- FAQ structured data (matches the visible FAQ on the page) -->
+  <script type="application/ld+json" id="faqSchema">
+  {
+    "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/voice-agents#faq",
     "mainEntity": [
-      {"@type": "Question","name": "What is an AI agent, and how is it different from a chatbot or basic automation?","acceptedAnswer": {"@type": "Answer","text": "An AI agent takes a goal, reads context from your systems, decides the next step within rules you set, and acts across your tools. A chatbot mostly answers questions, and basic automation follows fixed if-then paths. An agent can handle variation in the work and knows when to hand a case to a person."}},
-      {"@type": "Question","name": "Do we need to replace our CRM, ERP or helpdesk?","acceptedAnswer": {"@type": "Answer","text": "No. Agents work inside the systems you already run and connect to them through their existing interfaces. There is no new platform for your team to log in to or manage."}},
-      {"@type": "Question","name": "How do you keep agents under control?","acceptedAnswer": {"@type": "Answer","text": "You define the rules, permissions and approval steps. Each agent only has access to the tools it needs, and every action is recorded with what the agent saw, decided and changed. Read more about Agent Governance."}},
-      {"@type": "Question","name": "Which workflow should we start with?","acceptedAnswer": {"@type": "Answer","text": "Start with a repetitive, high-volume workflow that has clear rules and a measurable outcome, such as inbound requests, scheduling, or overdue invoice follow-up. An AI Workflow Audit helps rank your candidates by value and feasibility."}},
-      {"@type": "Question","name": "Which systems can agents connect to?","acceptedAnswer": {"@type": "Answer","text": "We work with Salesforce, NetSuite, SAP Business One, Shopify, QuickBooks, WooCommerce, Zoho, Zuper, Attio and Twenty, among others. If you run something else, tell us and we will scope the connection."}},
-      {"@type": "Question","name": "What happens when an agent is not sure what to do?","acceptedAnswer": {"@type": "Answer","text": "It escalates to a person with the full context instead of guessing. You set the thresholds that decide when an agent acts on its own and when it asks for approval."}},
-      {"@type": "Question","name": "What are AI agent development services?","acceptedAnswer": {"@type": "Answer","text": "AI agent development services cover the strategy, design, build, integration and ongoing management of AI agents that complete tasks on their own inside your business systems. That includes choosing the workflow, selecting the language model, connecting your tools, adding guardrails and approvals, testing, deployment and monitoring."}},
-      {"@type": "Question","name": "How much do AI agent development services cost?","acceptedAnswer": {"@type": "Answer","text": "Cost depends on the number of workflows, how many systems the agent connects to, the quality of your data, and the level of ongoing support. A focused single-workflow agent costs much less than a multi-agent system across several departments. After a short discovery call we give you a scoped proposal with a realistic range."}},
-      {"@type": "Question","name": "How long does it take to build an AI agent?","acceptedAnswer": {"@type": "Answer","text": "A focused agent for one workflow can often go through audit, design and pilot in a matter of weeks. Multi-agent systems with several integrations take longer. We start with one workflow, prove it with your team reviewing results, and then extend to the next."}},
-      {"@type": "Question","name": "What is a multi-agent system?","acceptedAnswer": {"@type": "Answer","text": "A multi-agent system is a set of AI agents that each own a specific role and pass work to each other. For example, one agent reads an incoming invoice, another matches it to the purchase order, and a third updates the schedule. An orchestration layer coordinates the handoffs and keeps a record of every step."}},
-      {"@type": "Question","name": "What is RAG, and do AI agents need it?","acceptedAnswer": {"@type": "Answer","text": "RAG (retrieval-augmented generation) lets an agent search your documents, policies and records before it responds. Most business agents need it, because it keeps answers based on your own information instead of the model's general knowledge, and it reduces made-up answers."}},
-      {"@type": "Question","name": "How do you reduce AI hallucinations in agents?","acceptedAnswer": {"@type": "Answer","text": "We combine several controls: retrieval from your approved data, tightly written instructions, output validation, confidence thresholds, limited tool permissions and human approval for sensitive actions. Every run is logged, so errors can be found and fixed quickly."}}
+      {
+        "@type": "Question",
+        "name": "What is an AI voice agent, and how is it different from an IVR or phone tree?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An AI voice agent holds a real spoken conversation, understands what the caller wants, and completes the task in your systems. A phone tree only offers fixed menu options such as “press 1”. A voice agent can handle varied requests in natural language and knows when to transfer to a person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can it handle both inbound and outbound calls?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Inbound agents answer, qualify, book and resolve. Outbound agents make reminder, follow-up and callback calls on the schedule and volume you set, within your calling rules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which systems can a voice agent connect to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We connect voice agents to your CRM, calendar, helpdesk, ERP and accounting tools, including Salesforce, NetSuite, SAP Business One, Zoho, QuickBooks and more. If you run something else, tell us and we will scope the connection."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens when the agent can't help the caller?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It transfers the call to a person with a summary of what was said and what was already done, so the caller does not repeat themselves. You set the triggers, such as unhappy callers, sensitive topics or low confidence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you handle call recording, consent and privacy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We build disclosure and consent steps into the call script, apply the recording rules for the regions you call, and limit the agent's access to only the data it needs. Every call is logged with a transcript for review. Your legal team should confirm requirements for your markets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can voice agents speak multiple languages and understand accents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Modern speech models cover many languages and accents. We confirm coverage for your callers and test with real call samples before launch, then tune vocabulary such as product names and place names."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you stop a voice agent from giving wrong answers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The agent answers from your approved data using retrieval, follows tightly written instructions, and can only take actions it has permission for. Confidence thresholds trigger a handoff instead of a guess, and every call is logged so errors can be found and fixed."
+        }
+      }
     ]
   }
   </script>
@@ -92,6 +155,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",

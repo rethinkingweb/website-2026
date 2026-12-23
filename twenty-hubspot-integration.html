@@ -60,22 +60,62 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "SAP Business One Integration Services",
-    "serviceType": "ERP Integration",
-    "provider": { "@type": "Organization", "name": "RethinkingWeb", "url": "https://www.rethinkingweb.com/" },
-    "areaServed": "Global",
-    "description": "Independent SAP Business One integration consultancy connecting SAP B1 to ecommerce, CRM, field service, payments and EDI.",
-    "url": "https://www.rethinkingweb.com/sap-business-one.html"
+    "@id": "https://www.rethinkingweb.com/twenty-hubspot-integration#service",
+    "name": "Twenty + HubSpot Integration",
+    "serviceType": "CRM Integration",
+    "category": "Integrations",
+    "description": "Twenty + HubSpot integration puts lead source, campaign engagement, and pipeline stage directly on your Company and People records, so sales stops chasing marketing for context on every lead.",
+    "url": "https://www.rethinkingweb.com/twenty-hubspot-integration",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "United States"
+      },
+      {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      {
+        "@type": "Country",
+        "name": "Australia"
+      },
+      {
+        "@type": "Country",
+        "name": "India"
+      }
+    ]
   }
   </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": "https://www.rethinkingweb.com/twenty-hubspot-integration#breadcrumb",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rethinkingweb.com/index.html" },
-      { "@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://www.rethinkingweb.com/integration-services.html" },
-      { "@type": "ListItem", "position": 3, "name": "SAP Business One", "item": "https://www.rethinkingweb.com/sap-business-one.html" }
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.rethinkingweb.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Twenty",
+        "item": "https://www.rethinkingweb.com/twenty"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Twenty + HubSpot Integration",
+        "item": "https://www.rethinkingweb.com/twenty-hubspot-integration"
+      }
     ]
   }
   </script>
@@ -83,6 +123,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",

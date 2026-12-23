@@ -58,46 +58,132 @@
   </style>
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Integration Services",
-      "serviceType": "System Integration Consulting",
-      "provider": {
-        "@type": "ProfessionalService",
-        "name": "RethinkingWeb",
-        "url": "https://rethinkingweb.com/",
-        "areaServed": ["US", "GB", "AU", "IN"]
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.rethinkingweb.com/integration-services#service",
+    "name": "Integration Services",
+    "serviceType": "System Integration Consulting",
+    "category": "Integrations",
+    "description": "System integration connects the applications your business already runs — ERP, CRM, PIM, HRIS, ecommerce, no-code tools, and analytics platforms — so data moves automatically instead of by hand.",
+    "url": "https://www.rethinkingweb.com/integration-services",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "United States"
       },
-      "description": "Independent, platform-agnostic integration consulting connecting ERP, CRM, ecommerce, no-code, and analytics platforms.",
-      "url": "https://rethinkingweb.com/integration-services.html"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rethinkingweb.com/index.html" },
-        { "@type": "ListItem", "position": 2, "name": "Integration Services" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "What is a system integration?", "acceptedAnswer": { "@type": "Answer", "text": "A system integration is an automated data exchange between two or more applications, so records like customers, orders, and invoices stay consistent without manual re-entry." } },
-        { "@type": "Question", "name": "Which platforms can you integrate?", "acceptedAnswer": { "@type": "Answer", "text": "Any platform that exposes an API, a webhook, or a scheduled export. We regularly work with ERP, CRM, PIM, HRIS, no-code, and analytics tools including Sage, Cegid, Workday, Pipedrive, Monday.com, Akeneo, Frepple, Bubble, Xano, n8n, and Google Workspace." } },
-        { "@type": "Question", "name": "How much does an integration cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most projects run $2,500 to $25,000 depending on approach, entity count, and whether the flow is one-way or bi-directional. We quote a fixed price after a scoping call." } },
-        { "@type": "Question", "name": "How long does an integration take to build?", "acceptedAnswer": { "@type": "Answer", "text": "Templated integrations typically go live in 2 to 4 weeks. Custom, multi-system builds usually take 6 to 12 weeks depending on complexity and testing depth." } },
-        { "@type": "Question", "name": "Can you take over or fix an existing integration?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Rescuing broken connectors and abandoned custom builds is a regular part of our practice." } }
-      ]
-    }
-  ]
-}
+      {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      {
+        "@type": "Country",
+        "name": "Australia"
+      },
+      {
+        "@type": "Country",
+        "name": "India"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://www.rethinkingweb.com/integration-services#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.rethinkingweb.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Integration Services",
+        "item": "https://www.rethinkingweb.com/integration-services"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/integration-services#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a system integration?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A system integration is an automated data exchange between two or more applications, so records like customers, orders, and invoices stay consistent without manual re-entry."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which platforms can you integrate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any platform that exposes an API, a webhook, or a scheduled export. We regularly work with ERP, CRM, PIM, HRIS, no-code, and analytics tools including Sage, Cegid, Workday, Pipedrive, Monday.com, Akeneo, Frepple, Bubble, Xano, n8n, and Google Workspace."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you only work with named platforms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The list above reflects our current active work, not a fixed catalogue. If your system has an API or exports data, it's almost certainly integrable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is real-time integration possible?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, using webhooks or event triggers where the connected systems support them. Some flows, like large master-data syncs, run better on a schedule instead."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does an integration take to build?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Templated integrations typically go live in 2 to 4 weeks. Custom, multi-system builds usually take 6 to 12 weeks depending on complexity and testing depth."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you fix or take over an existing integration?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Rescue work is a large share of our practice: broken connectors, abandoned custom builds, and integrations that no longer match the business process."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you build AI automation into integrations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We build AI agents on the Claude API that query and act on synced data: natural-language reporting, automated order handling, and intelligent routing."
+        }
+      }
+    ]
+  }
   </script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",

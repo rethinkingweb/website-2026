@@ -59,46 +59,114 @@
   </style>
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Twenty + Outlook Integration",
-      "serviceType": "CRM Email Integration Consulting",
-      "provider": {
-        "@type": "ProfessionalService",
-        "name": "RethinkingWeb",
-        "url": "https://rethinkingweb.com/",
-        "areaServed": ["US", "GB", "AU", "IN"]
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.rethinkingweb.com/twenty-outlook-integration#service",
+    "name": "Twenty + Outlook Integration",
+    "serviceType": "CRM Integration",
+    "category": "Integrations",
+    "description": "Twenty + Outlook integration logs emails, meetings, and calendar activity against your People and Company records automatically — no manual forwarding, no BCC habit to enforce.",
+    "url": "https://www.rethinkingweb.com/twenty-outlook-integration",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "United States"
       },
-      "description": "Connect Outlook to Twenty CRM so emails, meetings, and calendar activity log automatically against People and Company records, using Twenty's REST/GraphQL APIs and webhooks alongside Microsoft Graph.",
-      "url": "https://rethinkingweb.com/twenty-outlook-integration.html"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rethinkingweb.com/index.html" },
-        { "@type": "ListItem", "position": 2, "name": "Twenty", "item": "https://rethinkingweb.com/twenty.html" },
-        { "@type": "ListItem", "position": 3, "name": "Outlook" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Does the Twenty + Outlook integration log emails automatically?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Once connected, inbound and outbound emails with a matching contact are logged to that person's Twenty record automatically, with no manual forwarding or BCC step needed." } },
-        { "@type": "Question", "name": "Is this Twenty's native Outlook sync or a custom build?", "acceptedAnswer": { "@type": "Answer", "text": "Twenty ships native Outlook and Microsoft Calendar sync out of the box via Microsoft Graph. We configure and tune that native sync for most teams, and only build custom middleware on top of the Microsoft Graph API and Twenty's REST/GraphQL API when the matching, filtering, or field-mapping rules go beyond what native sync supports." } },
-        { "@type": "Question", "name": "Can Outlook Calendar events sync too?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Alongside email, we sync Outlook Calendar events and meeting attendees onto the relevant Twenty People and Company records so meeting history sits next to the email thread." } },
-        { "@type": "Question", "name": "How much does a Twenty + Outlook integration cost?", "acceptedAnswer": { "@type": "Answer", "text": "Configuring native Outlook sync typically costs $900 to $2,500. Custom email-matching logic, shared-mailbox routing, or bi-directional activity sync runs $3,000 to $8,000. We quote a fixed price after scoping." } }
-      ]
-    }
-  ]
-}
+      {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      {
+        "@type": "Country",
+        "name": "Australia"
+      },
+      {
+        "@type": "Country",
+        "name": "India"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://www.rethinkingweb.com/twenty-outlook-integration#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.rethinkingweb.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Twenty",
+        "item": "https://www.rethinkingweb.com/twenty"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Twenty + Outlook Integration",
+        "item": "https://www.rethinkingweb.com/twenty-outlook-integration"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/twenty-outlook-integration#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does the Twenty + Outlook integration log emails automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Once connected, inbound and outbound emails with a matching contact are logged to that person's Twenty record automatically, with no manual forwarding or BCC step needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this Twenty's native Outlook sync or a custom build?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Twenty ships native Outlook and Microsoft Calendar sync out of the box via Microsoft Graph. We configure and tune that native sync for most teams, and only build custom middleware on top of Microsoft Graph and Twenty's REST/GraphQL API when the matching, filtering, or field-mapping rules go beyond what native sync supports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Outlook Calendar events sync too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Alongside email, we sync Outlook Calendar events and meeting attendees onto the relevant Twenty People and Company records so meeting history sits next to the email thread."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you route a shared team mailbox instead of a personal one?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Shared mailboxes need custom matching logic on Microsoft Graph since native sync is built around a single connected account — we scope this separately."
+        }
+      }
+    ]
+  }
   </script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",

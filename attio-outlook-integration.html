@@ -59,49 +59,104 @@
   </style>
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Attio + Outlook Integration",
-      "serviceType": "CRM Integration Consulting",
-      "provider": {
-        "@type": "ProfessionalService",
-        "name": "RethinkingWeb",
-        "url": "https://rethinkingweb.com/",
-        "areaServed": ["US", "GB", "AU", "IN"]
-      },
-      "description": "Sync Outlook and Microsoft 365 mail and calendar with Attio so activity logs itself against the right record. Fixed-price integration consulting.",
-      "url": "https://rethinkingweb.com/attio-outlook-integration.html"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rethinkingweb.com/index.html" },
-        { "@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://rethinkingweb.com/" },
-        { "@type": "ListItem", "position": 3, "name": "Attio", "item": "https://rethinkingweb.com/attio.html" },
-        { "@type": "ListItem", "position": 4, "name": "Outlook" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-                {{ "@type": "Question", "name": "How does Outlook connect to Attio?", "acceptedAnswer": {{ "@type": "Answer", "text": "A Microsoft Graph webhook subscription pushes mail and calendar change notifications to a listener, which logs the activity against the matching Attio record over the Attio REST API." }} }},
-        {{ "@type": "Question", "name": "Does this work with on-premises Exchange, not just Microsoft 365?", "acceptedAnswer": {{ "@type": "Answer", "text": "It works best with Microsoft 365 / Exchange Online, since Graph is the cloud API. On-prem Exchange can be supported with EWS, though it's a different build." }} }},
-        {{ "@type": "Question", "name": "What happens if the sender isn't already in Attio?", "acceptedAnswer": {{ "@type": "Answer", "text": "That's configurable. New senders can be ignored, flagged for review, or automatically create a new person record depending on the rule you choose." }} }},
-        {{ "@type": "Question", "name": "Can this cover a whole Microsoft 365 tenant, not just one inbox?", "acceptedAnswer": {{ "@type": "Answer", "text": "Yes. An Azure AD app with admin consent can watch every mailbox in the tenant without each person granting access individually." }} }},
-        {{ "@type": "Question", "name": "How much does an Attio + Outlook integration cost?", "acceptedAnswer": {{ "@type": "Answer", "text": "Most projects run $2,000 to $7,000 depending on tenant size and scope. See the cost table above for a full breakdown." }} }},
-        {{ "@type": "Question", "name": "Can you fix an Outlook sync that keeps duplicating records?", "acceptedAnswer": {{ "@type": "Answer", "text": "Yes. Loose email-matching rules across shared mailboxes and delegates are the most common cause of duplicate records, and cleaning that up is a regular job for us." }} }}
-      ]
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.rethinkingweb.com/attio-outlook-integration#service",
+    "name": "Attio + Outlook Integration",
+    "serviceType": "Email Integration",
+    "category": "Integrations",
+    "description": "Connect Outlook or Microsoft 365 to Attio so email threads and calendar meetings log themselves against the matching record, without anyone forwarding a thread by hand.",
+    "url": "https://www.rethinkingweb.com/attio-outlook-integration",
+    "image": "https://www.rethinkingweb.com/images/og-image.png",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
     }
-  ]
-}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://www.rethinkingweb.com/attio-outlook-integration#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.rethinkingweb.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Attio",
+        "item": "https://www.rethinkingweb.com/attio"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Attio + Outlook Integration",
+        "item": "https://www.rethinkingweb.com/attio-outlook-integration"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/attio-outlook-integration#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does Outlook connect to Attio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A Microsoft Graph webhook subscription pushes mail and calendar change notifications to a listener, which logs the activity against the matching Attio record over the Attio REST API."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this work with on-premises Exchange, not just Microsoft 365?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It works best with Microsoft 365 / Exchange Online, since Graph is the cloud API. On-prem Exchange can be supported with EWS, though it's a different build."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if the sender isn't already in Attio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That's configurable. New senders can be ignored, flagged for review, or automatically create a new person record depending on the rule you choose."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can this cover a whole Microsoft 365 tenant, not just one inbox?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. An Azure AD app with admin consent can watch every mailbox in the tenant without each person granting access individually."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you fix an Outlook sync that keeps duplicating records?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Loose email-matching rules across shared mailboxes and delegates are the most common cause of duplicate records, and cleaning that up is a regular job for us."
+        }
+      }
+    ]
+  }
   </script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
   "name": "RethinkingWeb",
   "alternateName": "RTW",
   "url": "https://www.rethinkingweb.com",
