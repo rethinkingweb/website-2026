@@ -30,6 +30,28 @@
 /shopify-salesforce-integration/                       /salesforce-shopify-integration      301
 /integrations/shopify-salesforce-integration.html      /salesforce-shopify-integration      301
 /integrations/shopify-salesforce-integration           /salesforce-shopify-integration      301
+/sap-shopify-integration                               /shopify-sap-integration            301
+/sap-shopify-integration.html                          /shopify-sap-integration            301
+/sap-shopify-integration/                              /shopify-sap-integration            301
+/integrations/sap-shopify-integration.html             /shopify-sap-integration            301
+/integrations/sap-shopify-integration                  /shopify-sap-integration            301
+/sap-business-one-shopify-integration                  /shopify-sap-integration            301
+/sap-business-one-shopify-integration.html             /shopify-sap-integration            301
+/sap-business-one-shopify-integration/                 /shopify-sap-integration            301
+/integrations/sap-business-one-shopify-integration.html /shopify-sap-integration            301
+/integrations/sap-business-one-shopify-integration     /shopify-sap-integration            301
+/integrations/shopify-sap-integration.html             /shopify-sap-integration            301
+/sap-salesforce-integration                            /salesforce-sap-integration         301
+/sap-salesforce-integration.html                       /salesforce-sap-integration         301
+/sap-salesforce-integration/                           /salesforce-sap-integration         301
+/integrations/sap-salesforce-integration.html          /salesforce-sap-integration         301
+/integrations/sap-salesforce-integration               /salesforce-sap-integration         301
+/sap-business-one-salesforce-integration               /salesforce-sap-integration         301
+/sap-business-one-salesforce-integration.html          /salesforce-sap-integration         301
+/sap-business-one-salesforce-integration/              /salesforce-sap-integration         301
+/integrations/sap-business-one-salesforce-integration.html /salesforce-sap-integration         301
+/integrations/sap-business-one-salesforce-integration  /salesforce-sap-integration         301
+/integrations/salesforce-sap-integration.html          /salesforce-sap-integration         301
 
 # --- /integrations/ pages -> flat top-level slug ---
 /integrations/sap-business-one.html                    /sap-business-one                    301
