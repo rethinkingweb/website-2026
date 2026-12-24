@@ -564,3 +564,19 @@ input, select, textarea, button { font-family: inherit; }
 .indh-card__cta { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 700; color: var(--orange-light); display: inline-flex; align-items: center; gap: 0.4rem; }
 @media (max-width: 1024px) { .indh-hero__grid { grid-template-columns: 1fr; gap: 2.5rem; } .indh-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .indh-grid { grid-template-columns: 1fr; } .indh-hero__cta { flex-direction: column; align-items: stretch; } }
+
+/* ── Hero panel alignment polish ── */
+.indh-hero__grid { column-gap: 4rem; row-gap: 2.5rem; align-items: center; }
+.indh-hero__main { max-width: 640px; }
+.indh-hero__panel { align-self: center; justify-self: end; width: 100%; max-width: 400px; margin-left: auto; padding: 1.5rem; }
+.indh-hero__panel-title { margin-bottom: 0.75rem; }
+.indh-hero__jump { line-height: 1.25; }
+.indh-hero__jump i { flex: 0 0 auto; }
+.indh-hero__cta { justify-content: flex-start; }
+
+/* ── Industry card icon polish (logos) ── */
+.indh-card img { z-index: 0; }
+.indh-card__overlay { z-index: 1; }
+.indh-card__icon { z-index: 2; width: 48px; height: 48px; border-radius: 12px; background: var(--orange); color: var(--white); font-size: 1.15rem; line-height: 1; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.35); box-shadow: 0 6px 18px rgba(26,26,26,0.35); }
+.indh-card__icon i { display: inline-block; }
+.indh-card__body { z-index: 2; padding: 1.5rem; }
