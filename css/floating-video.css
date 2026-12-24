@@ -1,37 +1,49 @@
 /* ═══════════════════════════════════════════════════════════
    RETHINKINGWEB — Global Floating Video Player
-   Fixed bottom-right, portrait aspect ratio preserved.
-   Class convention: .fvp-* (floating video player)
+   Fixed bottom-right, portrait 9:16, white rounded border.
+   New: .fvp--expanded state for user resize toggle.
 ═══════════════════════════════════════════════════════════ */
 
-/* ── Container ── */
+/* ── Wrapper ── */
 #fvp-wrapper {
   position: fixed;
   bottom: 1.5rem;
-  right: 1.5rem;
+  right:  1.5rem;
   z-index: 9000;
   width: 180px;
-  border-radius: 16px;
-  overflow: hidden;
-  /* Thin orange border matches the brand's primary colour */
-  border: 2px solid #E75C23;
-  box-shadow: 0 12px 48px rgba(0,0,0,0.42), 0 2px 8px rgba(0,0,0,0.22),
-              0 0 0 1px rgba(231,92,35,0.25);
-  background: #0f172a;
-  transition: opacity 0.35s ease, transform 0.35s ease;
-  /* portrait: 9:16 ratio */
   aspect-ratio: 9 / 16;
+  border-radius: 18px;              /* rounded corners */
+  overflow: hidden;
+  border: 2px solid rgba(255,255,255,0.80);
+  box-shadow: 0 12px 48px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.25);
+  background: #0f172a;
+  transition: opacity 0.35s ease, transform 0.35s ease,
+              width 0.4s ease, height 0.4s ease,
+              bottom 0.4s ease, right 0.4s ease,
+              border-radius 0.4s ease;
 }
 
+/* hidden state */
 #fvp-wrapper.fvp--hidden {
   opacity: 0;
   pointer-events: none;
   transform: translateY(20px) scale(0.92);
 }
 
+/* ── Expanded / full-screen-ish state ── */
+#fvp-wrapper.fvp--expanded {
+  width: min(360px, 90vw);
+  bottom: 1.5rem;
+  right:  1.5rem;
+  border-radius: 20px;
+  /* aspect-ratio still 9/16 — browser recomputes height automatically */
+}
+
 /* ── Video element ── */
 #fvp-video {
   display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -39,49 +51,61 @@
   background: #0f172a;
 }
 
-/* ── Overlay (for controls) ── */
+/* ── Overlay (controls layer) ── */
 #fvp-overlay {
   position: absolute;
   inset: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  /* gradient darkens top (close btn) and bottom (duration) */
   background: linear-gradient(
     180deg,
-    rgba(0,0,0,0.55) 0%,
-    rgba(0,0,0,0)    30%,
-    rgba(0,0,0,0)    65%,
+    rgba(0,0,0,0.55)  0%,
+    rgba(0,0,0,0)     30%,
+    rgba(0,0,0,0)     65%,
     rgba(0,0,0,0.60) 100%
   );
+  border-radius: inherit;
 }
 
-/* ── Top row: close button ── */
+/* ── Top row: close + resize ── */
 #fvp-top-row {
   display: flex;
-  justify-content: flex-end;
-  padding: 0.4rem 0.4rem 0;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.45rem 0.45rem 0;
+  gap: 0.3rem;
 }
 
-#fvp-close {
+/* shared style for close & resize buttons */
+#fvp-close,
+#fvp-resize {
   width: 24px;
   height: 24px;
   border-radius: 50%;
   background: rgba(255,255,255,0.18);
   border: 1px solid rgba(255,255,255,0.35);
   color: #fff;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s ease;
+  transition: background 0.2s;
   line-height: 1;
   backdrop-filter: blur(4px);
+  flex-shrink: 0;
 }
-#fvp-close:hover { background: rgba(255,255,255,0.35); }
+#fvp-close:hover,
+#fvp-resize:hover { background: rgba(255,255,255,0.38); }
 
-/* ── Centre: play/pause button ── */
+/* resize icon states */
+#fvp-resize i.fa-compress { display: none; }
+#fvp-resize i.fa-expand   { display: inline-block; }
+#fvp-wrapper.fvp--expanded #fvp-resize i.fa-expand   { display: none; }
+#fvp-wrapper.fvp--expanded #fvp-resize i.fa-compress { display: inline-block; }
+
+/* ── Centre: play / pause / replay ── */
 #fvp-centre {
   display: flex;
   align-items: center;
@@ -94,7 +118,7 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(231, 92, 35, 0.92);
+  background: rgba(231,92,35,0.92);
   border: 2px solid rgba(255,255,255,0.75);
   color: #fff;
   font-size: 1rem;
@@ -102,30 +126,33 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: transform 0.2s ease, background 0.2s ease;
+  transition: transform 0.2s, background 0.2s;
   box-shadow: 0 4px 18px rgba(0,0,0,0.5);
-  /* hide play icon when playing, show pause */
+  /* icon visibility controlled below */
 }
 #fvp-play-btn:hover { transform: scale(1.12); background: rgba(231,92,35,1); }
 #fvp-play-btn i { pointer-events: none; }
 
-/* When video is playing, the play button becomes a pause button */
-#fvp-wrapper.fvp--playing #fvp-play-btn i.fa-play { display: none; }
-#fvp-wrapper.fvp--playing #fvp-play-btn i.fa-pause { display: inline-block; }
-#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-play { display: inline-block; }
-#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-pause { display: none; }
-
-/* After ended, show replay icon */
+/* playing: show pause */
+#fvp-wrapper.fvp--playing  #fvp-play-btn i.fa-play         { display: none; }
+#fvp-wrapper.fvp--playing  #fvp-play-btn i.fa-pause        { display: inline-block; }
+#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-play    { display: inline-block; }
+#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-pause   { display: none; }
+/* ended: show replay */
 #fvp-wrapper.fvp--ended #fvp-play-btn i.fa-play,
-#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-pause { display: none; }
-#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right { display: inline-block !important; }
-#fvp-play-btn i.fa-rotate-right { display: none; }
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-pause           { display: none; }
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right    { display: inline-block !important; }
+#fvp-play-btn i.fa-rotate-right                            { display: none; }
 
-/* ── Bottom row: duration badge ── */
+/* hide play button while auto-playing (shows on hover / pause) */
+#fvp-wrapper.fvp--playing:not(:hover) #fvp-centre { opacity: 0; transition: opacity 0.4s; }
+#fvp-wrapper.fvp--playing:hover #fvp-centre        { opacity: 1; transition: opacity 0.2s; }
+
+/* ── Bottom row: duration ── */
 #fvp-bottom-row {
   display: flex;
   justify-content: flex-end;
-  padding: 0 0.45rem 0.4rem;
+  padding: 0 0.45rem 0.45rem;
 }
 
 #fvp-duration {
@@ -142,7 +169,7 @@
   text-align: center;
 }
 
-/* ── Fallback message ── */
+/* ── Fallback ── */
 #fvp-fallback {
   position: absolute;
   inset: 0;
@@ -157,32 +184,24 @@
   pointer-events: none;
 }
 #fvp-wrapper.fvp--error #fvp-fallback { display: flex; }
-#fvp-wrapper.fvp--error #fvp-video { opacity: 0.2; }
+#fvp-wrapper.fvp--error #fvp-video    { opacity: 0.2; }
 
 /* ── Responsive ── */
 @media (max-width: 1024px) {
-  #fvp-wrapper {
-    width: 150px;
-    bottom: 1.25rem;
-    right: 1.25rem;
-    border-radius: 12px;
-  }
+  #fvp-wrapper { width: 150px; bottom: 1.25rem; right: 1.25rem; border-radius: 14px; }
+  #fvp-wrapper.fvp--expanded { width: min(300px, 90vw); }
   #fvp-play-btn { width: 40px; height: 40px; font-size: 0.9rem; }
 }
 
 @media (max-width: 640px) {
-  #fvp-wrapper {
-    width: 110px;
-    bottom: 5rem;        /* clear mobile nav / fixed CTAs */
-    right: 0.75rem;
-    border-radius: 10px;
-  }
+  #fvp-wrapper { width: 110px; bottom: 5rem; right: 0.75rem; border-radius: 12px; }
+  #fvp-wrapper.fvp--expanded { width: min(240px, 90vw); bottom: 5rem; right: 0.5rem; }
   #fvp-play-btn { width: 34px; height: 34px; font-size: 0.8rem; }
-  #fvp-close    { width: 20px; height: 20px; font-size: 0.65rem; }
+  #fvp-close, #fvp-resize { width: 20px; height: 20px; font-size: 0.62rem; }
   #fvp-duration { font-size: 0.58rem; }
 }
 
-/* ── Safe area insets for notched devices ── */
+/* ── Safe-area insets (notched devices) ── */
 @supports (bottom: env(safe-area-inset-bottom)) {
   #fvp-wrapper {
     bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));

@@ -760,425 +760,247 @@
  
   <div class="nav-overlay" id="navOverlay"></div>
 
-
-  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <!-- ═══════════════════════════════
+       HERO
+  ═══════════════════════════════ -->
   <section class="ind-hero">
-    <div class="container" style="position:relative;z-index:1;">
+    <div class="container ind-hero__inner">
 
-      <div class="ind-hero__eyebrow">Who we work with</div>
-
+      <p class="ind-hero__eyebrow">Who we work with</p>
       <h1 class="ind-hero__title">Industries we <em>build for</em></h1>
+      <p class="ind-hero__sub">A hospital, a stock broker and an online jewelry store don&rsquo;t need the same IT. See what we&rsquo;ve already delivered in your sector.</p>
 
-      <p class="ind-hero__sub">
-        Different industries run on different systems, compliance rules and customer expectations.
-        We build the technology — integrations, apps, AI agents and managed IT — that fits
-        how your sector actually works.
-      </p>
-
-      <div class="page-hero__cta">
+      <div class="ind-hero__ctas">
         <a href="contact" class="btn btn--primary btn--lg">Schedule Free Consultation</a>
         <a href="case"    class="btn btn--outline btn--lg">See All Case Studies</a>
       </div>
 
-      <!-- Industry category chips -->
       <div class="ind-hero__chips">
-        <a class="ind-chip" href="#ind-healthcare">
-          <i class="fas fa-heart-pulse" aria-hidden="true"></i>Healthcare
-        </a>
-        <a class="ind-chip" href="#ind-finance">
-          <i class="fas fa-building-columns" aria-hidden="true"></i>Finance &amp; Insurance
-        </a>
-        <a class="ind-chip" href="#ind-retail">
-          <i class="fas fa-bag-shopping" aria-hidden="true"></i>Retail &amp; E-commerce
-        </a>
-        <a class="ind-chip" href="#ind-education">
-          <i class="fas fa-graduation-cap" aria-hidden="true"></i>Education
-        </a>
-        <a class="ind-chip" href="#ind-field">
-          <i class="fas fa-wrench" aria-hidden="true"></i>Field Services
-        </a>
-        <a class="ind-chip" href="#ind-saas">
-          <i class="fas fa-laptop-code" aria-hidden="true"></i>SaaS
-        </a>
-        <a class="ind-chip" href="#ind-mfg">
-          <i class="fas fa-industry" aria-hidden="true"></i>Wholesale &amp; Manufacturing
-        </a>
-        <a class="ind-chip" href="#ind-realestate">
-          <i class="fas fa-building" aria-hidden="true"></i>Real Estate &amp; Engineering
-        </a>
-        <a class="ind-chip" href="#ind-travel">
-          <i class="fas fa-plane" aria-hidden="true"></i>Travel, Events &amp; Delivery
-        </a>
+        <a class="ind-chip" href="#ind-healthcare">Healthcare</a>
+        <a class="ind-chip" href="#ind-finance">Finance &amp; Insurance</a>
+        <a class="ind-chip" href="#ind-retail">Retail &amp; E-commerce</a>
+        <a class="ind-chip" href="#ind-education">Education</a>
+        <a class="ind-chip" href="#ind-field">Field Services</a>
+        <a class="ind-chip" href="#ind-saas">SaaS</a>
+        <a class="ind-chip" href="#ind-mfg">Wholesale &amp; Manufacturing</a>
+        <a class="ind-chip" href="#ind-realestate">Real Estate &amp; Engineering</a>
+        <a class="ind-chip" href="#ind-travel">Travel, Events &amp; Delivery</a>
       </div>
 
     </div>
   </section>
 
-  <!-- ═══════════════════ INDUSTRIES OVERVIEW ═══════════════════ -->
+  <!-- ═══════════════════════════════
+       FIND YOUR SECTOR
+  ═══════════════════════════════ -->
   <section class="ind-overview">
     <div class="container">
 
       <div class="ind-overview__head">
-        <div>
-          <div class="section-label" style="color:var(--orange)">
-            <span style="display:inline-block;width:24px;height:2px;background:var(--orange);border-radius:2px;margin-right:0.6rem;"></span>
-            Industries
-          </div>
-          <h2 class="ind-overview__head h2" style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;line-height:1.15;color:var(--charcoal);">
-            Find your <em style="font-style:normal;background:linear-gradient(135deg,var(--orange),var(--orange-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">sector</em>
-          </h2>
+        <div class="ind-overview__head-left">
+          <div class="section-label">Industries</div>
+          <h2 class="ind-overview__title">Find your <em>sector</em></h2>
         </div>
-        <p style="color:var(--text-muted);font-size:1rem;line-height:1.72;padding-top:0.5rem;">
-          We've shipped across nine primary verticals. Each card below links to real
-          projects we've delivered — no invented case studies, just verified work.
-        </p>
+        <p class="ind-overview__lead">Every link below opens a project we&rsquo;ve completed, so you can judge the fit before you talk to us.</p>
       </div>
 
+      <!-- Row 1 -->
       <div class="ind-cards-grid">
 
-        <!-- 1. Healthcare -->
         <div class="ind-card" id="ind-healthcare">
           <div class="ind-card__icon"><i class="fas fa-heart-pulse" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Healthcare</div>
-          <p class="ind-card__desc">
-            Booking platforms, EHR integrations, HIPAA-compliant security, telemedicine portals
-            and accounting automation for healthcare providers and networks.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="healthcare-provider-booking-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Healthcare Provider Booking Platform (iOS/Android)
-            </a>
-            <a class="ind-card__proj-link" href="hospital-web-performance-optimization">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Web Performance Optimization for a Hospital Network
-            </a>
-            <a class="ind-card__proj-link" href="healthcare-accounting-integration">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Accounting Integration for a Healthcare Company
-            </a>
-          </div>
+          <h3 class="ind-card__name">Healthcare</h3>
+          <p class="ind-card__desc">Booking, billing and patient-facing sites that stay quick and easy to use.</p>
+          <ul class="ind-card__links">
+            <li><a href="healthcare-provider-booking-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>Provider booking platform</a></li>
+            <li><a href="hospital-web-performance-optimization" class="ind-card__link"><i class="fas fa-arrow-right"></i>Faster website for a hospital network</a></li>
+            <li><a href="healthcare-accounting-integration" class="ind-card__link"><i class="fas fa-arrow-right"></i>Accounting workflow automation</a></li>
+          </ul>
         </div>
 
-        <!-- 2. Financial Services & Insurance -->
         <div class="ind-card" id="ind-finance">
           <div class="ind-card__icon"><i class="fas fa-building-columns" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Financial Services &amp; Insurance</div>
-          <p class="ind-card__desc">
-            CRM integration across trading platforms, user access management, DLP implementation,
-            page speed for finance portals and marketing analytics for fintech clients.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="crm-integration-stock-broking-firm">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              CRM Integration for a Stock Broking Firm
-            </a>
-            <a class="ind-card__proj-link" href="insurance-access-management">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              User Access Management for a Leading Insurance Company
-            </a>
-            <a class="ind-card__proj-link" href="data-loss-prevention-insurance-company">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Data Loss Prevention for an Insurance Company
-            </a>
-          </div>
+          <h3 class="ind-card__name">Financial Services &amp; Insurance</h3>
+          <p class="ind-card__desc">Controlled access, protected data and one clear view of each client.</p>
+          <ul class="ind-card__links">
+            <li><a href="data-loss-prevention-insurance-company" class="ind-card__link"><i class="fas fa-arrow-right"></i>Data loss prevention for an insurer</a></li>
+            <li><a href="crm-integration-stock-broking-firm" class="ind-card__link"><i class="fas fa-arrow-right"></i>CRM integration for a stock broker</a></li>
+            <li><a href="insurance-access-management" class="ind-card__link"><i class="fas fa-arrow-right"></i>User access management</a></li>
+          </ul>
         </div>
 
-        <!-- 3. Retail & E-commerce -->
         <div class="ind-card" id="ind-retail">
           <div class="ind-card__icon"><i class="fas fa-bag-shopping" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Retail &amp; E-commerce</div>
-          <p class="ind-card__desc">
-            Shopify storefronts, WooCommerce builds, platform migrations, D2C logistics
-            integrations, Magento shipping automation and fashion/beauty brand stores.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="fashion-ecommerce">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              E-Commerce Platform for a Fashion &amp; Beauty Brand
-            </a>
-            <a class="ind-card__proj-link" href="skincare-beauty-shopify-store">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Shopify Store for a Skincare &amp; Beauty Brand
-            </a>
-            <a class="ind-card__proj-link" href="d2c-logistics-integration-ecommerce">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              D2C Logistics Integration for an eCommerce Brand
-            </a>
-          </div>
+          <h3 class="ind-card__name">Retail &amp; E-commerce</h3>
+          <p class="ind-card__desc">Shopify, WooCommerce and Magento stores connected to shipping carriers and fast search.</p>
+          <ul class="ind-card__links">
+            <li><a href="custom-signage-ecommerce-woocommerce" class="ind-card__link"><i class="fas fa-arrow-right"></i>WooCommerce move for a signage retailer</a></li>
+            <li><a href="ecommerce-shipping-integration" class="ind-card__link"><i class="fas fa-arrow-right"></i>UPS and USPS inside Magento</a></li>
+            <li><a href="skincare-beauty-shopify-store" class="ind-card__link"><i class="fas fa-arrow-right"></i>Shopify store for a skincare brand</a></li>
+          </ul>
         </div>
 
-        <!-- 4. Education & EdTech -->
         <div class="ind-card" id="ind-education">
           <div class="ind-card__icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Education &amp; EdTech</div>
-          <p class="ind-card__desc">
-            AI language testing platforms, LMS roleplay agents, accessibility compliance,
-            exam prep mobile apps, university digital transformation and language institute sites.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="ai-language-testing-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              AI-Powered Language Testing Platform
-            </a>
-            <a class="ind-card__proj-link" href="university-transformation">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Digital Transformation for a Leading Private University
-            </a>
-            <a class="ind-card__proj-link" href="naati-exam-prep-mobile-app">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Mobile Exam Prep App for NAATI Certification Candidates
-            </a>
-          </div>
+          <h3 class="ind-card__name">Education &amp; EdTech</h3>
+          <p class="ind-card__desc">Admissions sites, exam practice and accessible learning platforms.</p>
+          <ul class="ind-card__links">
+            <li><a href="ai-language-testing-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>AI-scored language testing</a></li>
+            <li><a href="university-transformation" class="ind-card__link"><i class="fas fa-arrow-right"></i>Website revamp for a university</a></li>
+            <li><a href="accessibility-compliance-testing-edtech" class="ind-card__link"><i class="fas fa-arrow-right"></i>Section 508 audit and VPAT</a></li>
+          </ul>
         </div>
 
-        <!-- 5. Field Services -->
         <div class="ind-card" id="ind-field">
           <div class="ind-card__icon"><i class="fas fa-wrench" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Field Services</div>
-          <p class="ind-card__desc">
-            FSM platforms, mobile field-ops apps, scheduling and accounting integrations,
-            WordPress migrations for field service SaaS and security workforce management.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="field-service-management-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              React-Based Field Service Management Platform
-            </a>
-            <a class="ind-card__proj-link" href="field-operations-mobile-app">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Field Operations Mobile App
-            </a>
-            <a class="ind-card__proj-link" href="accounting-scheduling-software-integration">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Accounting &amp; Scheduling Software Integration
-            </a>
-          </div>
+          <h3 class="ind-card__name">Field Services</h3>
+          <p class="ind-card__desc">Crews, jobs and invoices kept in step between the field and the back office.</p>
+          <ul class="ind-card__links">
+            <li><a href="field-operations-mobile-app" class="ind-card__link"><i class="fas fa-arrow-right"></i>Android app for field operations</a></li>
+            <li><a href="salesforce-zuper-integration" class="ind-card__link"><i class="fas fa-arrow-right"></i>Salesforce and Zuper, connected</a></li>
+            <li><a href="zuper-netsuite-invoice-sync" class="ind-card__link"><i class="fas fa-arrow-right"></i>Zuper to NetSuite invoice sync</a></li>
+          </ul>
         </div>
 
-        <!-- 6. SaaS & Technology -->
         <div class="ind-card" id="ind-saas">
           <div class="ind-card__icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
-          <div class="ind-card__name">SaaS &amp; Technology</div>
-          <p class="ind-card__desc">
-            Survey and analytics platforms, case management systems, government tender
-            portals, WhatsApp AI agents, accounting migrations and community portals on AWS.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="survey-analytics-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Custom Survey &amp; Analytics Platform (AWS)
-            </a>
-            <a class="ind-card__proj-link" href="workplace-investigations-management-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Case Management Platform for a Workplace Investigations Firm
-            </a>
-            <a class="ind-card__proj-link" href="government-tenders-bidding-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Tenders &amp; Bidding Discovery Platform (AngularJS)
-            </a>
-          </div>
+          <h3 class="ind-card__name">SaaS &amp; Technology</h3>
+          <p class="ind-card__desc">Product rebuilds and marketing sites your own team can take forward.</p>
+          <ul class="ind-card__links">
+            <li><a href="field-service-management-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>Platform rebuild on React and AWS</a></li>
+            <li><a href="survey-analytics-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>Survey and analytics platform</a></li>
+            <li><a href="saas-website-migration-wordpress" class="ind-card__link"><i class="fas fa-arrow-right"></i>Marketing site rebuild</a></li>
+          </ul>
         </div>
 
-        <!-- 7. Wholesale & Manufacturing -->
         <div class="ind-card" id="ind-mfg">
           <div class="ind-card__icon"><i class="fas fa-industry" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Wholesale &amp; Manufacturing</div>
-          <p class="ind-card__desc">
-            B2B wholesale buyer chatbots, wholesale natural-products ecommerce builds
-            and ERP/ecommerce integration work for mid-market manufacturers.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="b2b-wholesale-buyer-chatbot">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Wholesale Buyer Support Chatbot (B2B Store)
-            </a>
-            <a class="ind-card__proj-link" href="natural-products-ecommerce">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              E-Commerce Platform for a Wholesale Natural Products Supplier
-            </a>
-            <a class="ind-card__proj-link" href="industry">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Manufacturing IT Services (managed IT hub)
-            </a>
-          </div>
+          <h3 class="ind-card__name">Wholesale &amp; Manufacturing</h3>
+          <p class="ind-card__desc">Configurable products, trade ordering and instant answers for buyers.</p>
+          <ul class="ind-card__links">
+            <li><a href="custom-signage-ecommerce-woocommerce" class="ind-card__link"><i class="fas fa-arrow-right"></i>Storefront for a signage printer</a></li>
+            <li><a href="b2b-wholesale-buyer-chatbot" class="ind-card__link"><i class="fas fa-arrow-right"></i>Wholesale buyer support chatbot</a></li>
+            <li><a href="natural-products-ecommerce" class="ind-card__link"><i class="fas fa-arrow-right"></i>Retail and wholesale ordering</a></li>
+          </ul>
         </div>
 
-        <!-- 8. Real Estate & Engineering -->
         <div class="ind-card" id="ind-realestate">
           <div class="ind-card__icon"><i class="fas fa-building" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Real Estate &amp; Engineering</div>
-          <p class="ind-card__desc">
-            Custom real estate agent platforms on GCP, document intelligence chatbots for
-            structural engineering firms and environmental impact tracking systems.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="real-estate-agent-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Custom Real Estate Agent Platform (PHP/APIs, GCP)
-            </a>
-            <a class="ind-card__proj-link" href="structural-engineering-pdf-chatbot">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Document Intelligence Chatbot for a Structural Engineering Firm
-            </a>
-            <a class="ind-card__proj-link" href="environmental-impact-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Environmental Impact Tracking Platform (GCP)
-            </a>
-          </div>
+          <h3 class="ind-card__name">Real Estate &amp; Engineering</h3>
+          <p class="ind-card__desc">Listings and leads in one portal, and project documents that answer questions.</p>
+          <ul class="ind-card__links">
+            <li><a href="real-estate-agent-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>Real estate agent platform</a></li>
+            <li><a href="structural-engineering-pdf-chatbot" class="ind-card__link"><i class="fas fa-arrow-right"></i>Document chatbot for engineers</a></li>
+          </ul>
         </div>
 
-        <!-- 9. Travel, Events & Delivery -->
         <div class="ind-card" id="ind-travel">
           <div class="ind-card__icon"><i class="fas fa-plane" aria-hidden="true"></i></div>
-          <div class="ind-card__name">Travel, Events &amp; Delivery</div>
-          <p class="ind-card__desc">
-            AI travel assistants, event booking and ticketing platforms, food delivery
-            commerce apps, dance studio class management and lifestyle mobile apps.
-          </p>
-          <div class="ind-card__projects">
-            <div class="ind-card__proj-label">Completed projects</div>
-            <a class="ind-card__proj-link" href="ai-travel-assistant">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              AI Travel Assistant
-            </a>
-            <a class="ind-card__proj-link" href="event-booking-ticketing-platform">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              Custom Event Booking &amp; Ticketing Platform (Laravel)
-            </a>
-            <a class="ind-card__proj-link" href="food-delivery-commerce-app">
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              On-Demand Food Delivery Commerce App
-            </a>
-          </div>
+          <h3 class="ind-card__name">Travel, Events &amp; Delivery</h3>
+          <p class="ind-card__desc">Trip planning, live seat availability and ordering for customers on the move.</p>
+          <ul class="ind-card__links">
+            <li><a href="ai-travel-assistant" class="ind-card__link"><i class="fas fa-arrow-right"></i>AI trip planning assistant</a></li>
+            <li><a href="event-booking-ticketing-platform" class="ind-card__link"><i class="fas fa-arrow-right"></i>Event booking and ticketing</a></li>
+            <li><a href="food-delivery-commerce-app" class="ind-card__link"><i class="fas fa-arrow-right"></i>On-demand food delivery app</a></li>
+          </ul>
         </div>
 
       </div><!-- /.ind-cards-grid -->
     </div>
   </section>
 
-  <!-- ═══════════════════ WE'VE ALSO WORKED IN ═══════════════════ -->
+  <!-- ═══════════════════════════════
+       WE'VE ALSO WORKED IN
+  ═══════════════════════════════ -->
   <section class="ind-also">
     <div class="container">
-      <div class="ind-also__inner">
-        <div class="ind-also__label">We've also worked in</div>
-        <div class="ind-also__tags">
-          <span class="ind-also__tag">Recruitment</span>
-          <span class="ind-also__tag">Community &amp; Nonprofit</span>
-          <span class="ind-also__tag">GovTech</span>
-          <span class="ind-also__tag">Culture &amp; Heritage</span>
-          <span class="ind-also__tag">HR &amp; Compliance</span>
-          <span class="ind-also__tag">Professional Services</span>
-          <span class="ind-also__tag">Publishing</span>
-          <span class="ind-also__tag">Sustainability</span>
-        </div>
+      <h3 class="ind-also__title">We&rsquo;ve also worked in</h3>
+      <div class="ind-also__tags">
+        <span class="ind-also__tag">Recruitment</span>
+        <span class="ind-also__tag">Community &amp; Nonprofit</span>
+        <span class="ind-also__tag">GovTech</span>
+        <span class="ind-also__tag">Culture &amp; Heritage</span>
+        <span class="ind-also__tag">HR &amp; Compliance</span>
+        <span class="ind-also__tag">Professional Services</span>
+        <span class="ind-also__tag">Publishing</span>
+        <span class="ind-also__tag">Sustainability</span>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════ RESULTS BAND ═══════════════════ -->
+  <!-- ═══════════════════════════════
+       RESULTS
+  ═══════════════════════════════ -->
   <section class="ind-results">
-    <div class="container" style="position:relative;z-index:1;">
+    <div class="container">
 
       <div class="ind-results__head">
-        <div class="ind-results__eyebrow">Results</div>
+        <div class="section-label">Results</div>
         <h2 class="ind-results__title">Different sectors, <em>same delivery</em></h2>
       </div>
 
       <div class="ind-results__grid">
 
         <div class="ind-result-col">
-          <div class="ind-result-col__stat">698<em>+</em></div>
-          <p class="ind-result-col__text">
-            Projects delivered across nine primary industry verticals —
-            from manufacturing shop floors to AI-powered EdTech platforms
-            and healthcare booking systems.
-          </p>
-          <a class="ind-result-col__link" href="case">
-            View all case studies <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
+          <div class="ind-result-col__stat">1 <em>month</em></div>
+          <p class="ind-result-col__text">to launch a job portal, a food delivery app and a tenders platform, each as its own project.</p>
+          <a href="job-portal-platform-australia" class="ind-result-col__link">Read the job portal story <i class="fas fa-arrow-right"></i></a>
         </div>
 
         <div class="ind-result-col">
-          <div class="ind-result-col__stat">98<em>%</em></div>
-          <p class="ind-result-col__text">
-            Customer satisfaction score across all industry verticals —
-            measured consistently through every project, from retail
-            ecommerce builds to field service ERP integrations.
-          </p>
-          <a class="ind-result-col__link" href="testimonials">
-            Read client testimonials <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
+          <div class="ind-result-col__stat">15 <em>days</em></div>
+          <p class="ind-result-col__text">to move a firm&rsquo;s full financial history to Zoho Books, with zero data loss.</p>
+          <a href="accounting-platform-migration-zoho-books" class="ind-result-col__link">Read the migration story <i class="fas fa-arrow-right"></i></a>
         </div>
 
         <div class="ind-result-col">
-          <div class="ind-result-col__stat">15<em>+</em></div>
-          <p class="ind-result-col__text">
-            Years of proven track record across diverse industries.
-            Every project is delivered on time, on budget and
-            with full post-launch support across all sectors we serve.
-          </p>
-          <a class="ind-result-col__link" href="about">
-            About RethinkingWeb <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
+          <div class="ind-result-col__stat">Zero <em>downtime</em></div>
+          <p class="ind-result-col__text">while a jewelry retailer changed store platforms and kept its search rankings.</p>
+          <a href="fashion-ecommerce" class="ind-result-col__link">Read the retail story <i class="fas fa-arrow-right"></i></a>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════ CONTACT CTA ═══════════════════ -->
+  <!-- ═══════════════════════════════
+       CONTACT CTA
+  ═══════════════════════════════ -->
   <section class="ind-contact" id="ind-contact">
     <div class="container">
       <div class="ind-contact__grid">
 
         <div class="ind-contact__left">
-          <div class="section-label" style="color:var(--orange);">
-            <span style="display:inline-block;width:24px;height:2px;background:var(--orange);border-radius:2px;"></span>
-            Contact us
-          </div>
+          <div class="section-label">Contact us</div>
           <h2 class="ind-contact__title">Don&rsquo;t see your industry?</h2>
-          <p class="ind-contact__sub">
-            We've built for more sectors than those listed here. Tell us what you do
-            and what technology challenge you're facing — we'll tell you honestly
-            if we can help and what it would take.
-          </p>
-          <a href="contact" class="btn btn--primary btn--lg ind-contact__cta">Get Free Consultation</a>
-          <a href="tel:+919920996021" class="ind-contact__phone">
-            <i class="fas fa-phone" aria-hidden="true"></i> +91-99209-96021
-          </a>
+          <p class="ind-contact__sub">Tell us how your business runs and what slows it down. We&rsquo;ll recommend the services that fit, or tell you if we&rsquo;re not the right team.</p>
+          <a href="contact" class="btn btn--primary btn--lg" style="margin-bottom:1rem;">Get Free Consultation</a><br>
+          <a href="tel:+919920996021" class="ind-contact__phone"><i class="fas fa-phone" aria-hidden="true"></i>+91-99209-96021</a>
         </div>
 
         <div class="ind-contact__right">
           <div class="ind-next-panel">
-            <h3>What happens next?</h3>
-            <div class="ind-step">
-              <div class="ind-step__num">1</div>
-              <p class="ind-step__text">We schedule a call at your convenience</p>
-            </div>
-            <div class="ind-step">
-              <div class="ind-step__num">2</div>
-              <p class="ind-step__text">We do a discovery and consulting meeting</p>
-            </div>
-            <div class="ind-step">
-              <div class="ind-step__num">3</div>
-              <p class="ind-step__text">We prepare a proposal tailored to your industry</p>
-            </div>
+            <h3 class="ind-next-panel__title">What happens next?</h3>
+            <ol class="ind-next-panel__list">
+              <li class="ind-step">
+                <span class="ind-step__num">1</span>
+                <p class="ind-step__text">We schedule a call at your convenience</p>
+              </li>
+              <li class="ind-step">
+                <span class="ind-step__num">2</span>
+                <p class="ind-step__text">We do a discovery and consulting meeting</p>
+              </li>
+              <li class="ind-step">
+                <span class="ind-step__num">3</span>
+                <p class="ind-step__text">We prepare a proposal</p>
+              </li>
+            </ol>
           </div>
         </div>
 
       </div>
     </div>
   </section>
-
 
 <footer class="bg-[#0f172a] text-white pt-16 pb-8">
     <div class="container">
