@@ -534,6 +534,6 @@ input, select, textarea, button { font-family: inherit; }
 }
 }
 
-/* ── Hero eyebrow: centered, no leading dash ── */
+/* ── Hero eyebrow: centred, dash visible (matches site-wide label pattern) ── */
 .page-hero .section-label { justify-content: center; }
 .page-hero .section-label::before { display: inline-block; }
