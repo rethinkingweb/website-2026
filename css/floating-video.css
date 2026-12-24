@@ -1,0 +1,197 @@
+/* ═══════════════════════════════════════════════════════════
+   RETHINKINGWEB — Global Floating Video Player
+   Fixed bottom-right, portrait aspect ratio preserved.
+   Class convention: .fvp-* (floating video player)
+═══════════════════════════════════════════════════════════ */
+
+/* ── Container ── */
+#fvp-wrapper {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 9000;
+  width: 180px;
+  border-radius: 16px;
+  overflow: hidden;
+  /* Thin orange border matches the brand's primary colour */
+  border: 2px solid #E75C23;
+  box-shadow: 0 12px 48px rgba(0,0,0,0.42), 0 2px 8px rgba(0,0,0,0.22),
+              0 0 0 1px rgba(231,92,35,0.25);
+  background: #0f172a;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  /* portrait: 9:16 ratio */
+  aspect-ratio: 9 / 16;
+}
+
+#fvp-wrapper.fvp--hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px) scale(0.92);
+}
+
+/* ── Video element ── */
+#fvp-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  background: #0f172a;
+}
+
+/* ── Overlay (for controls) ── */
+#fvp-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* gradient darkens top (close btn) and bottom (duration) */
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,0.55) 0%,
+    rgba(0,0,0,0)    30%,
+    rgba(0,0,0,0)    65%,
+    rgba(0,0,0,0.60) 100%
+  );
+}
+
+/* ── Top row: close button ── */
+#fvp-top-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.4rem 0.4rem 0;
+}
+
+#fvp-close {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #fff;
+  font-size: 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+  line-height: 1;
+  backdrop-filter: blur(4px);
+}
+#fvp-close:hover { background: rgba(255,255,255,0.35); }
+
+/* ── Centre: play/pause button ── */
+#fvp-centre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  cursor: pointer;
+}
+
+#fvp-play-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(231, 92, 35, 0.92);
+  border: 2px solid rgba(255,255,255,0.75);
+  color: #fff;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.5);
+  /* hide play icon when playing, show pause */
+}
+#fvp-play-btn:hover { transform: scale(1.12); background: rgba(231,92,35,1); }
+#fvp-play-btn i { pointer-events: none; }
+
+/* When video is playing, the play button becomes a pause button */
+#fvp-wrapper.fvp--playing #fvp-play-btn i.fa-play { display: none; }
+#fvp-wrapper.fvp--playing #fvp-play-btn i.fa-pause { display: inline-block; }
+#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-play { display: inline-block; }
+#fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-pause { display: none; }
+
+/* After ended, show replay icon */
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-play,
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-pause { display: none; }
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right { display: inline-block !important; }
+#fvp-play-btn i.fa-rotate-right { display: none; }
+
+/* ── Bottom row: duration badge ── */
+#fvp-bottom-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 0.45rem 0.4rem;
+}
+
+#fvp-duration {
+  font-family: var(--font-display, "Inter Tight", sans-serif);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+  background: rgba(0,0,0,0.5);
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(4px);
+  min-width: 32px;
+  text-align: center;
+}
+
+/* ── Fallback message ── */
+#fvp-fallback {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display, sans-serif);
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.65);
+  text-align: center;
+  padding: 1rem;
+  pointer-events: none;
+}
+#fvp-wrapper.fvp--error #fvp-fallback { display: flex; }
+#fvp-wrapper.fvp--error #fvp-video { opacity: 0.2; }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  #fvp-wrapper {
+    width: 150px;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    border-radius: 12px;
+  }
+  #fvp-play-btn { width: 40px; height: 40px; font-size: 0.9rem; }
+}
+
+@media (max-width: 640px) {
+  #fvp-wrapper {
+    width: 110px;
+    bottom: 5rem;        /* clear mobile nav / fixed CTAs */
+    right: 0.75rem;
+    border-radius: 10px;
+  }
+  #fvp-play-btn { width: 34px; height: 34px; font-size: 0.8rem; }
+  #fvp-close    { width: 20px; height: 20px; font-size: 0.65rem; }
+  #fvp-duration { font-size: 0.58rem; }
+}
+
+/* ── Safe area insets for notched devices ── */
+@supports (bottom: env(safe-area-inset-bottom)) {
+  #fvp-wrapper {
+    bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+    right:  calc(1.5rem + env(safe-area-inset-right,  0px));
+  }
+  @media (max-width: 640px) {
+    #fvp-wrapper {
+      bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+      right:  calc(0.75rem + env(safe-area-inset-right, 0px));
+    }
+  }
+}

@@ -9,6 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>404 — Page Not Found | RethinkingWeb</title>
   <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="/css/floating-video.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
@@ -532,6 +533,8 @@
   });
   document.addEventListener('click', e => { if (!e.target.closest('.nav__dropdown')) document.querySelectorAll('.nav__dropdown').forEach(dd => dd.classList.remove('active')); });
 </script>
+
+  <script src="/js/floating-video.js"></script>
 </body>
 </html>
 
