@@ -1,0 +1,8 @@
+/* Related Case Studies section (.rcases) for service and platform-hub pages.
+   Cards reuse .cs-card from case-cards.css. */
+.rcases { padding: 3rem 0 4rem; background: var(--bg2); }
+.rcases__head { max-width: 640px; margin-bottom: 2rem; }
+.rcases__lead { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.75rem; }
+.rcases__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 1024px) { .rcases__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .rcases__grid { grid-template-columns: 1fr; } }

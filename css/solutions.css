@@ -533,3 +533,7 @@ input, select, textarea, button { font-family: inherit; }
     transition: transform .6s ease;
 }
 }
+
+/* ── Hero eyebrow: centered, no leading dash ── */
+.page-hero .section-label { justify-content: center; }
+.page-hero .section-label::before { display: none; }

@@ -756,21 +756,101 @@
 
 
   
-  <section class="page-hero">
-    <div class="grid-overlay"></div>
-    <div class="orb orb--1"></div>
-    <div class="orb orb--2"></div>
-    <div class="container hero-container">
-      <div class="section-label center-label">Who We Serve</div>
-      <h1 class="page-hero__title">Industries <em>We Serve</em></h1>
-      <p class="page-hero__sub">
-        RethinkingWeb builds technology around the way your industry already works — from ERP and IoT
-        on the manufacturing shop floor to HIPAA-compliant healthcare systems and secure banking
-        platforms. Explore the industries we serve and the IT solutions we deliver inside them.
-      </p>
-      <div class="page-hero__cta">
-        <a href="contact" class="btn btn--primary btn--lg">Schedule Free Consultation</a>
-        <a href="solutions" class="btn btn--outline btn--lg">Explore Our Solutions</a>
+  <section class="indh-hero">
+    <div class="container">
+      <div class="indh-hero__grid">
+        <div class="indh-hero__main">
+          <div class="indh-hero__label">Who We Serve</div>
+          <h1 class="indh-hero__title">Industries <em>We Serve</em></h1>
+          <p class="indh-hero__sub">
+            RethinkingWeb builds technology around the way your industry already works — from ERP and IoT
+            on the manufacturing shop floor to HIPAA-compliant healthcare systems and secure banking
+            platforms. Explore the sectors we serve and the IT solutions we deliver inside them.
+          </p>
+          <div class="indh-hero__cta">
+            <a href="contact" class="btn btn--primary btn--lg">Schedule Free Consultation</a>
+            <a href="solutions" class="btn btn--outline btn--lg">Explore Our Solutions</a>
+          </div>
+        </div>
+        <aside class="indh-hero__panel" aria-label="Industries we serve">
+          <div class="indh-hero__panel-title">Jump to your sector</div>
+          <a class="indh-hero__jump" href="#ind-manufacturing"><i class="fas fa-industry"></i>Industry &amp; Manufacturing</a>
+          <a class="indh-hero__jump" href="#ind-transportation"><i class="fas fa-truck-fast"></i>Transportation &amp; Logistics</a>
+          <a class="indh-hero__jump" href="#ind-healthcare"><i class="fas fa-heart-pulse"></i>Healthcare</a>
+          <a class="indh-hero__jump" href="#ind-banking"><i class="fas fa-building-columns"></i>Banks &amp; Insurance</a>
+          <a class="indh-hero__jump" href="#ind-consulting"><i class="fas fa-handshake"></i>Consulting Providers</a>
+          <a class="indh-hero__jump" href="#ind-nonprofit"><i class="fas fa-hand-holding-heart"></i>Non-Profit</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="indh-cards" id="industries">
+    <div class="container">
+      <div class="section-label">How we do it</div>
+      <h2 class="section-title">Industries <em>we serve</em></h2>
+
+      <div class="indh-grid">
+        <a id="ind-manufacturing" href="industry" class="indh-card">
+          <img src="images/industry1.webp" alt="Industry & Manufacturing" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-industry"></i></div>
+          <div class="indh-card__body">
+            <h3>Industry &amp; Manufacturing</h3>
+            <p>Managed IT and integration support built for manufacturers — covering ERP, MES, PLM, supply chain, IoT and business intelligence across the shop floor.</p>
+            <span class="indh-card__cta">Learn more <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a id="ind-transportation" href="transportation" class="indh-card">
+          <img src="images/industry2.webp" alt="Transportation & Logistics" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-truck-fast"></i></div>
+          <div class="indh-card__body">
+            <h3>Transportation &amp; Logistics</h3>
+            <p>Transportation operations kept moving with TMS, fleet management, warehouse, route optimisation and real-time supply chain visibility solutions.</p>
+            <span class="indh-card__cta">Explore Transportation &amp; Logistics IT <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a id="ind-healthcare" href="healthcare" class="indh-card">
+          <img src="images/industry3.webp" alt="Healthcare" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-heart-pulse"></i></div>
+          <div class="indh-card__body">
+            <h3>Healthcare</h3>
+            <p>EHR, health information exchange, telehealth, PACS and LIMS solutions with HIPAA-compliant security frameworks for healthcare organizations.</p>
+            <span class="indh-card__cta">Explore Healthcare IT <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a id="ind-banking" href="banks" class="indh-card">
+          <img src="images/industry4.webp" alt="Banks & Insurance" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-building-columns"></i></div>
+          <div class="indh-card__body">
+            <h3>Banks &amp; Insurance</h3>
+            <p>Core banking, payments, CRM, online and mobile banking, fraud detection and cybersecurity solutions for financial institutions.</p>
+            <span class="indh-card__cta">Explore Banking &amp; Insurance IT <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a id="ind-consulting" href="consulting-providers" class="indh-card">
+          <img src="images/industry5.webp" alt="Consulting Providers" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-handshake"></i></div>
+          <div class="indh-card__body">
+            <h3>Consulting Providers</h3>
+            <p>IT strategy, cloud migration, digital transformation, cybersecurity posture and data analytics guidance for consulting practices and their clients.</p>
+            <span class="indh-card__cta">Explore Consulting Provider IT <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a id="ind-nonprofit" href="non-profit" class="indh-card">
+          <img src="images/industry6.webp" alt="Non-Profit" width="640" height="427" loading="lazy" decoding="async">
+          <div class="indh-card__overlay"></div>
+          <div class="indh-card__icon"><i class="fas fa-hand-holding-heart"></i></div>
+          <div class="indh-card__body">
+            <h3>Non-Profit</h3>
+            <p>Donation and fundraising platforms, donor management integrations, compliant data protection and cost-effective cloud and website solutions for non-profits.</p>
+            <span class="indh-card__cta">Explore Non-Profit IT <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -822,66 +902,6 @@
               <p>Integrations that keep your ERP, CRM and operations platforms working in sync.</p>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ───────── INDUSTRIES ───────── -->
-  <section class="solutions" id="industries">
-    <div class="container">
-      <div class="section-label">How we do it</div>
-      <h2 class="section-title">Industries <em>we serve</em></h2>
-
-      <div class="solutions__grid">
-        <div class="solution-card solution-card--featured">
-          <div class="solution-card__num">01</div>
-          <h3>Industry &amp; Manufacturing</h3>
-          <p>Managed IT and integration support built for manufacturers — covering ERP, MES, PLM,
-            supply chain, IoT and business intelligence across the shop floor.</p>
-          <a href="industry" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div class="solution-card__num">02</div>
-          <h3>Transportation &amp; Logistics</h3>
-          <p>Transportation operations kept moving with TMS, fleet management, warehouse, route
-            optimisation and real-time supply chain visibility solutions.</p>
-          <a href="transportation" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div class="solution-card__num">03</div>
-          <h3>Healthcare</h3>
-          <p>EHR, health information exchange, telehealth, PACS and LIMS solutions with
-            HIPAA-compliant security frameworks for healthcare organizations.</p>
-          <a href="healthcare" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div class="solution-card__num">04</div>
-          <h3>Banks &amp; Insurance</h3>
-          <p>Core banking, payments, CRM, online and mobile banking, fraud detection and
-            cybersecurity solutions for financial institutions.</p>
-          <a href="banks" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div class="solution-card__num">05</div>
-          <h3>Consulting Providers</h3>
-          <p>IT strategy, cloud migration, digital transformation, cybersecurity posture and data
-            analytics guidance for consulting practices and their clients.</p>
-          <a href="consulting-providers" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div class="solution-card__num">06</div>
-          <h3>Non-Profit</h3>
-          <p>Donation and fundraising platforms, donor management integrations, compliant data
-            protection and cost-effective cloud and website solutions for non-profits.</p>
-          <a href="non-profit" class="solution-card__link">Learn more</a>
-        </div>
-        <div class="solution-card">
-          <div style="font-size:2rem;">&#128640;</div>
-          <h3>Don&rsquo;t see your industry?</h3>
-          <p>Tell us how your organization works and what systems you run on. We&rsquo;ll map the right
-            services and integrations for your sector.</p>
-          <a href="contact" class="btn btn--primary">Get Free Consultation</a>
         </div>
       </div>
     </div>

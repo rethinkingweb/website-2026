@@ -533,3 +533,34 @@ input, select, textarea, button { font-family: inherit; }
     transition: transform .6s ease;
 }
 }
+
+/* ═══════════════════════════════════════════
+   INDUSTRIES PAGE — distinct hero + image cards
+═══════════════════════════════════════════ */
+.indh-hero { background: linear-gradient(135deg, #0f172a 0%, #1A1A1A 60%, #2D2D2D 100%); padding: 5rem 0 4.5rem; position: relative; overflow: hidden; }
+.indh-hero::before { content: ''; position: absolute; top: -120px; right: -80px; width: 480px; height: 480px; background: radial-gradient(circle, rgba(231,92,35,0.18), transparent 70%); border-radius: 50%; pointer-events: none; }
+.indh-hero__grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 1; }
+.indh-hero__label { font-family: var(--font-display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange-light); margin-bottom: 1rem; }
+.indh-hero__title { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.08; color: var(--white); margin-bottom: 1.25rem; }
+.indh-hero__title em { font-style: normal; background: linear-gradient(135deg, var(--orange-light), #ffb89a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.indh-hero__sub { color: rgba(255,255,255,0.72); font-size: 1rem; max-width: 560px; line-height: 1.7; margin-bottom: 2rem; }
+.indh-hero__cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+.indh-hero__panel { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius-lg); padding: 1.75rem; display: flex; flex-direction: column; gap: 0.65rem; }
+.indh-hero__panel-title { font-family: var(--font-display); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 0.5rem; }
+.indh-hero__jump { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.75rem; border-radius: 10px; font-size: 0.9rem; color: rgba(255,255,255,0.85); transition: background var(--trans), color var(--trans); }
+.indh-hero__jump i { color: var(--orange-light); width: 18px; text-align: center; }
+.indh-hero__jump:hover { background: rgba(231,92,35,0.15); color: var(--white); }
+.indh-cards { padding: 3rem 0 4rem; background: var(--bg2); }
+.indh-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
+.indh-card { position: relative; display: block; border-radius: var(--radius-lg); overflow: hidden; min-height: 330px; color: var(--white); box-shadow: var(--shadow); transition: transform var(--trans), box-shadow var(--trans); scroll-margin-top: 6rem; }
+.indh-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.indh-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-orange); }
+.indh-card:hover img { transform: scale(1.05); }
+.indh-card__overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,26,26,0.15) 0%, rgba(26,26,26,0.85) 100%); }
+.indh-card__icon { position: absolute; top: 1.25rem; left: 1.25rem; width: 44px; height: 44px; border-radius: 12px; background: var(--orange); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; box-shadow: var(--shadow-orange); }
+.indh-card__body { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.5rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.indh-card__body h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; color: var(--white); }
+.indh-card__body p { font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.78); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.indh-card__cta { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 700; color: var(--orange-light); display: inline-flex; align-items: center; gap: 0.4rem; }
+@media (max-width: 1024px) { .indh-hero__grid { grid-template-columns: 1fr; gap: 2.5rem; } .indh-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .indh-grid { grid-template-columns: 1fr; } .indh-hero__cta { flex-direction: column; align-items: stretch; } }
