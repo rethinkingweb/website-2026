@@ -536,4 +536,4 @@ input, select, textarea, button { font-family: inherit; }
 
 /* ── Hero eyebrow: centered, no leading dash ── */
 .page-hero .section-label { justify-content: center; }
-.page-hero .section-label::before { display: none; }
+.page-hero .section-label::before { display: inline-block; }
