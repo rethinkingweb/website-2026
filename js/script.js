@@ -185,15 +185,16 @@ document.addEventListener('click', function (e) {
       });
     }, { threshold: 0.5 });
     statEls.forEach(el => {
-      el.dataset.target = el.textContent.trim();
-      el.textContent = '0';
+      // The real value already lives in the HTML; only record it as the target.
+      if (!el.dataset.target) el.dataset.target = el.textContent.trim();
       observer.observe(el);
     });
   }
 
   function animateCount(el) {
     const target  = parseFloat(el.dataset.target);
-    const isFloat = el.dataset.target.includes('.');
+    if (!Number.isFinite(target)) return; // keep the real HTML value as-is
+    const isFloat = String(el.dataset.target).includes('.');
     const duration = 1600;
     const start = performance.now();
     function step(now) {
@@ -201,7 +202,12 @@ document.addEventListener('click', function (e) {
       const progress = Math.min(elapsed / duration, 1);
       const eased    = 1 - Math.pow(1 - progress, 3);
       const current  = eased * target;
-      el.textContent = isFloat ? current.toFixed(1) : Math.floor(current).toString();
+      if (isFloat) {
+        el.textContent = current.toFixed(1);
+      } else if (current >= 1 || progress >= 1) {
+        // Never paint a zero over the statistic that is already in the HTML.
+        el.textContent = Math.floor(current).toString();
+      }
       if (progress < 1) requestAnimationFrame(step);
       else el.textContent = isFloat ? target.toFixed(1) : target.toString();
     }
@@ -371,13 +377,30 @@ accordionBtns.forEach(btn => {
 
 // ── Stat pill counter ──
 function countUp(el) {
-  const target = parseInt(el.dataset.target, 10);
-  const sup    = el.querySelector('sup') ? el.querySelector('sup').outerHTML : '';
-  let current  = 0;
-  const inc    = Math.ceil(target / 55);
-  const timer  = setInterval(() => {
+  // Target comes from data-target, with the raw HTML value as the authoritative
+  // fallback. The HTML already holds the real statistic, so the animation only
+  // enhances it: it never resets the counter to zero and always ends on the
+  // exact HTML value.
+  const htmlValue = parseInt((el.textContent || '').replace(/[^0-9.]/g, ''), 10);
+  const attrValue = parseInt(el.dataset.target, 10);
+  const target    = Number.isFinite(attrValue) ? attrValue : htmlValue;
+  if (!Number.isFinite(target)) return;
+
+  const sup = el.querySelector('sup') ? el.querySelector('sup').outerHTML : '';
+  const render = (n) => { el.innerHTML = n + sup; };
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced || target === 0) { render(target); return; }
+
+  // Start part-way up (never zero) and count to the target with the same
+  // cadence as before (~55 ticks at 28ms).
+  const start = Math.max(1, Math.ceil(target * 0.1));
+  const inc   = Math.max(1, Math.ceil((target - start) / 55));
+  let current = start;
+  render(start);
+  const timer = setInterval(() => {
     current = Math.min(current + inc, target);
-    el.innerHTML = current + sup;
+    render(current);
     if (current >= target) clearInterval(timer);
   }, 28);
 }
