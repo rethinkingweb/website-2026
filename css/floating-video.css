@@ -42,20 +42,40 @@
   border-radius: 20px;
 }
 
-/* On touch-capable devices: fill the whole viewport */
+/* ── Full-screen expanded player on mobile and tablet ── */
 @media (hover: none) and (pointer: coarse) {
   #fvp-wrapper.fvp--expanded {
-    width:  min(100vw, calc(100vh * 9 / 16));  /* tallest 9:16 that fits viewport */
-    top:    50%;
-    left:   50%;
-    right:  auto;
-    bottom: auto;
-    transform: translate(-50%, -50%);
-    border-radius: 12px;
-    /* aspect-ratio keeps height proportional; browser calculates it */
+    position: fixed;
+    inset: 0;
+
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+
+    max-width: none;
+    max-height: none;
+
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    aspect-ratio: auto;
+    transform: none;
+
+    border-radius: 0;
+    border: none;
+    z-index: 999999;
   }
+
   #fvp-wrapper.fvp--expanded.fvp--hidden {
-    transform: translate(-50%, -50%) scale(0.92);
+    transform: scale(0.92);
+  }
+
+  #fvp-wrapper.fvp--expanded #fvp-video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 }
 
