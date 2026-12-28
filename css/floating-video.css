@@ -1,10 +1,12 @@
 /* ═══════════════════════════════════════════════════════════
    RETHINKINGWEB — Global Floating Video Player
-   Visual design and positioning are UNCHANGED from v1.
-   New in v2: mute button styles + full-viewport expand on mobile.
+   Visual design and positioning are UNCHANGED.
+   fix/mobile-video-fullscreen: compact-state breakpoint rules
+   now guard against the expanded state so full-viewport cover
+   is never overridden on mobile / tablet.
 ═══════════════════════════════════════════════════════════ */
 
-/* ── Wrapper ── */
+/* ── Wrapper (compact, floating) ── */
 #fvp-wrapper {
   position: fixed;
   bottom: 1.5rem;
@@ -30,52 +32,64 @@
   transform: translateY(20px) scale(0.92);
 }
 
-/* ── Expanded state ──
-   Desktop:        enlarged float, still bottom-right
-   Tablet/mobile:  full viewport cover, centred
-*/
+/* ── Desktop expanded: larger float, still bottom-right ── */
 #fvp-wrapper.fvp--expanded {
-  /* Desktop default: larger float */
   width: min(360px, 90vw);
   bottom: 1.5rem;
   right:  1.5rem;
   border-radius: 20px;
 }
 
-/* ── Full-screen expanded player on mobile and tablet ── */
+/* ════════════════════════════════════════════════════════
+   MOBILE / TABLET — full-viewport expanded state
+   Targets touch devices (phones and tablets).
+   Uses (hover: none) and (pointer: coarse) so mouse-driven
+   desktops are never affected.
+
+   NOTE: all compact-state breakpoint overrides below use
+   :not(.fvp--expanded) so they never clobber this block.
+════════════════════════════════════════════════════════ */
 @media (hover: none) and (pointer: coarse) {
   #fvp-wrapper.fvp--expanded {
+    /* Cover the entire viewport — no gaps, no visible edges */
     position: fixed;
-    inset: 0;
+    top:    0 !important;
+    left:   0 !important;
+    right:  0 !important;
+    bottom: 0 !important;
 
-    width: 100vw;
-    height: 100vh;
-    height: 100dvh;
+    /* Explicit 100% of the viewport in both axes */
+    width:  100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;   /* respects collapsing URL bar on iOS/Android */
 
-    max-width: none;
-    max-height: none;
+    /* Remove any max constraints */
+    max-width:  none !important;
+    max-height: none !important;
 
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    /* Fill the whole box — do not let aspect-ratio shrink to letterbox */
+    aspect-ratio: unset !important;
 
-    aspect-ratio: auto;
-    transform: none;
+    /* No rounding, no border on full-screen */
+    border-radius: 0 !important;
+    border: none !important;
 
-    border-radius: 0;
-    border: none;
-    z-index: 999999;
+    /* Sit above everything */
+    z-index: 999999 !important;
+
+    /* Cancel the base transition transform so hidden-state doesn't
+       show a partial slide when transitioning back */
+    transform: none !important;
   }
 
-  #fvp-wrapper.fvp--expanded.fvp--hidden {
-    transform: scale(0.92);
-  }
-
+  /* Show the video filling the box, letterboxed to preserve ratio */
   #fvp-wrapper.fvp--expanded #fvp-video {
-    width: 100%;
-    height: 100%;
     object-fit: contain;
+  }
+
+  /* Controls stay visible in fullscreen */
+  #fvp-wrapper.fvp--expanded #fvp-centre {
+    opacity: 1 !important;
   }
 }
 
@@ -147,13 +161,9 @@
 #fvp-wrapper.fvp--expanded #fvp-resize i.fa-expand   { display: none; }
 #fvp-wrapper.fvp--expanded #fvp-resize i.fa-compress { display: inline-block; }
 
-/* ── Mute icon states ──
-   Default (muted for autoplay): show volume-xmark
-   Unmuted: show volume-high
-*/
+/* ── Mute icon states ── */
 #fvp-mute i.fa-volume-high  { display: none; }
 #fvp-mute i.fa-volume-xmark { display: inline-block; }
-/* When NOT muted (.fvp--muted absent): show volume-high */
 #fvp-wrapper:not(.fvp--muted) #fvp-mute i.fa-volume-xmark { display: none; }
 #fvp-wrapper:not(.fvp--muted) #fvp-mute i.fa-volume-high  { display: inline-block; }
 
@@ -195,11 +205,13 @@
 #fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right   { display: inline-block !important; }
 #fvp-play-btn i.fa-rotate-right                           { display: none; }
 
-/* fade centre controls out while playing (shows on hover) */
-#fvp-wrapper.fvp--playing:not(:hover) #fvp-centre { opacity: 0; transition: opacity 0.4s; }
+/* fade centre controls while playing; show on hover or when expanded */
+#fvp-wrapper.fvp--playing:not(:hover):not(.fvp--expanded) #fvp-centre {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
 #fvp-wrapper.fvp--playing:hover       #fvp-centre { opacity: 1; transition: opacity 0.2s; }
-/* Always show controls in expanded state for usability */
-#fvp-wrapper.fvp--expanded #fvp-centre { opacity: 1 !important; }
+#fvp-wrapper.fvp--expanded            #fvp-centre { opacity: 1 !important; }
 
 /* ── Bottom row: duration ── */
 #fvp-bottom-row {
@@ -239,29 +251,57 @@
 #fvp-wrapper.fvp--error #fvp-fallback { display: flex; }
 #fvp-wrapper.fvp--error #fvp-video    { opacity: 0.2; }
 
-/* ── Responsive (compact state) ── */
+/* ════════════════════════════════════════════════════════
+   RESPONSIVE — compact (floating) state only.
+   Every expanded-state override is guarded with
+   :not(.fvp--expanded) so it never overrides the
+   full-viewport fullscreen rule above.
+════════════════════════════════════════════════════════ */
+
+/* ── Tablet compact (≤1024px) ── */
 @media (max-width: 1024px) {
-  #fvp-wrapper { width: 150px; bottom: 1.25rem; right: 1.25rem; border-radius: 14px; }
-  #fvp-wrapper.fvp--expanded { width: min(300px, 90vw); }
+  #fvp-wrapper:not(.fvp--expanded) {
+    width: 150px;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    border-radius: 14px;
+  }
+  /* Desktop-only expanded override — touch devices that also match
+     ≤1024px get the full-viewport rule from (hover:none) instead */
+  @media not all and (hover: none) and (pointer: coarse) {
+    #fvp-wrapper.fvp--expanded {
+      width: min(300px, 90vw);
+    }
+  }
   #fvp-play-btn { width: 40px; height: 40px; font-size: 0.9rem; }
 }
 
+/* ── Phone compact (≤640px) ── */
 @media (max-width: 640px) {
-  #fvp-wrapper { width: 110px; bottom: 5rem; right: 0.75rem; border-radius: 12px; }
-  #fvp-wrapper.fvp--expanded { width: min(240px, 90vw); bottom: 5rem; right: 0.5rem; }
+  #fvp-wrapper:not(.fvp--expanded) {
+    width: 110px;
+    bottom: 5rem;
+    right: 0.75rem;
+    border-radius: 12px;
+  }
+  /* Guard: do NOT set bottom/right/width on the expanded player here —
+     the full-viewport touch rule handles that. */
   #fvp-play-btn { width: 34px; height: 34px; font-size: 0.8rem; }
   #fvp-close, #fvp-mute, #fvp-resize { width: 20px; height: 20px; font-size: 0.62rem; }
   #fvp-duration { font-size: 0.58rem; }
 }
 
-/* ── Safe-area insets (notched devices) ── */
+/* ── Safe-area insets (notched devices, compact state only) ──
+   Applied only when NOT expanded so the fullscreen state keeps
+   inset: 0 without being shifted by safe-area values.
+── */
 @supports (bottom: env(safe-area-inset-bottom)) {
-  #fvp-wrapper {
+  #fvp-wrapper:not(.fvp--expanded) {
     bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
     right:  calc(1.5rem + env(safe-area-inset-right,  0px));
   }
   @media (max-width: 640px) {
-    #fvp-wrapper {
+    #fvp-wrapper:not(.fvp--expanded) {
       bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
       right:  calc(0.75rem + env(safe-area-inset-right, 0px));
     }
