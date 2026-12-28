@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    RETHINKINGWEB — Global Floating Video Player
-   Fixed bottom-right, portrait 9:16, white rounded border.
-   New: .fvp--expanded state for user resize toggle.
+   Visual design and positioning are UNCHANGED from v1.
+   New in v2: mute button styles + full-viewport expand on mobile.
 ═══════════════════════════════════════════════════════════ */
 
 /* ── Wrapper ── */
@@ -12,7 +12,7 @@
   z-index: 9000;
   width: 180px;
   aspect-ratio: 9 / 16;
-  border-radius: 18px;              /* rounded corners */
+  border-radius: 18px;
   overflow: hidden;
   border: 2px solid rgba(255,255,255,0.80);
   box-shadow: 0 12px 48px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.25);
@@ -23,20 +23,40 @@
               border-radius 0.4s ease;
 }
 
-/* hidden state */
+/* hidden */
 #fvp-wrapper.fvp--hidden {
   opacity: 0;
   pointer-events: none;
   transform: translateY(20px) scale(0.92);
 }
 
-/* ── Expanded / full-screen-ish state ── */
+/* ── Expanded state ──
+   Desktop:        enlarged float, still bottom-right
+   Tablet/mobile:  full viewport cover, centred
+*/
 #fvp-wrapper.fvp--expanded {
+  /* Desktop default: larger float */
   width: min(360px, 90vw);
   bottom: 1.5rem;
   right:  1.5rem;
   border-radius: 20px;
-  /* aspect-ratio still 9/16 — browser recomputes height automatically */
+}
+
+/* On touch-capable devices: fill the whole viewport */
+@media (hover: none) and (pointer: coarse) {
+  #fvp-wrapper.fvp--expanded {
+    width:  min(100vw, calc(100vh * 9 / 16));  /* tallest 9:16 that fits viewport */
+    top:    50%;
+    left:   50%;
+    right:  auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    border-radius: 12px;
+    /* aspect-ratio keeps height proportional; browser calculates it */
+  }
+  #fvp-wrapper.fvp--expanded.fvp--hidden {
+    transform: translate(-50%, -50%) scale(0.92);
+  }
 }
 
 /* ── Video element ── */
@@ -51,7 +71,7 @@
   background: #0f172a;
 }
 
-/* ── Overlay (controls layer) ── */
+/* ── Overlay ── */
 #fvp-overlay {
   position: absolute;
   inset: 0;
@@ -68,7 +88,7 @@
   border-radius: inherit;
 }
 
-/* ── Top row: close + resize ── */
+/* ── Top row: resize | mute | close ── */
 #fvp-top-row {
   display: flex;
   justify-content: space-between;
@@ -77,8 +97,9 @@
   gap: 0.3rem;
 }
 
-/* shared style for close & resize buttons */
+/* shared button base */
 #fvp-close,
+#fvp-mute,
 #fvp-resize {
   width: 24px;
   height: 24px;
@@ -97,13 +118,24 @@
   flex-shrink: 0;
 }
 #fvp-close:hover,
+#fvp-mute:hover,
 #fvp-resize:hover { background: rgba(255,255,255,0.38); }
 
-/* resize icon states */
+/* ── Resize icon states ── */
 #fvp-resize i.fa-compress { display: none; }
 #fvp-resize i.fa-expand   { display: inline-block; }
 #fvp-wrapper.fvp--expanded #fvp-resize i.fa-expand   { display: none; }
 #fvp-wrapper.fvp--expanded #fvp-resize i.fa-compress { display: inline-block; }
+
+/* ── Mute icon states ──
+   Default (muted for autoplay): show volume-xmark
+   Unmuted: show volume-high
+*/
+#fvp-mute i.fa-volume-high  { display: none; }
+#fvp-mute i.fa-volume-xmark { display: inline-block; }
+/* When NOT muted (.fvp--muted absent): show volume-high */
+#fvp-wrapper:not(.fvp--muted) #fvp-mute i.fa-volume-xmark { display: none; }
+#fvp-wrapper:not(.fvp--muted) #fvp-mute i.fa-volume-high  { display: inline-block; }
 
 /* ── Centre: play / pause / replay ── */
 #fvp-centre {
@@ -128,7 +160,6 @@
   cursor: pointer;
   transition: transform 0.2s, background 0.2s;
   box-shadow: 0 4px 18px rgba(0,0,0,0.5);
-  /* icon visibility controlled below */
 }
 #fvp-play-btn:hover { transform: scale(1.12); background: rgba(231,92,35,1); }
 #fvp-play-btn i { pointer-events: none; }
@@ -140,13 +171,15 @@
 #fvp-wrapper:not(.fvp--playing) #fvp-play-btn i.fa-pause   { display: none; }
 /* ended: show replay */
 #fvp-wrapper.fvp--ended #fvp-play-btn i.fa-play,
-#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-pause           { display: none; }
-#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right    { display: inline-block !important; }
-#fvp-play-btn i.fa-rotate-right                            { display: none; }
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-pause          { display: none; }
+#fvp-wrapper.fvp--ended #fvp-play-btn i.fa-rotate-right   { display: inline-block !important; }
+#fvp-play-btn i.fa-rotate-right                           { display: none; }
 
-/* hide play button while auto-playing (shows on hover / pause) */
+/* fade centre controls out while playing (shows on hover) */
 #fvp-wrapper.fvp--playing:not(:hover) #fvp-centre { opacity: 0; transition: opacity 0.4s; }
-#fvp-wrapper.fvp--playing:hover #fvp-centre        { opacity: 1; transition: opacity 0.2s; }
+#fvp-wrapper.fvp--playing:hover       #fvp-centre { opacity: 1; transition: opacity 0.2s; }
+/* Always show controls in expanded state for usability */
+#fvp-wrapper.fvp--expanded #fvp-centre { opacity: 1 !important; }
 
 /* ── Bottom row: duration ── */
 #fvp-bottom-row {
@@ -186,7 +219,7 @@
 #fvp-wrapper.fvp--error #fvp-fallback { display: flex; }
 #fvp-wrapper.fvp--error #fvp-video    { opacity: 0.2; }
 
-/* ── Responsive ── */
+/* ── Responsive (compact state) ── */
 @media (max-width: 1024px) {
   #fvp-wrapper { width: 150px; bottom: 1.25rem; right: 1.25rem; border-radius: 14px; }
   #fvp-wrapper.fvp--expanded { width: min(300px, 90vw); }
@@ -197,7 +230,7 @@
   #fvp-wrapper { width: 110px; bottom: 5rem; right: 0.75rem; border-radius: 12px; }
   #fvp-wrapper.fvp--expanded { width: min(240px, 90vw); bottom: 5rem; right: 0.5rem; }
   #fvp-play-btn { width: 34px; height: 34px; font-size: 0.8rem; }
-  #fvp-close, #fvp-resize { width: 20px; height: 20px; font-size: 0.62rem; }
+  #fvp-close, #fvp-mute, #fvp-resize { width: 20px; height: 20px; font-size: 0.62rem; }
   #fvp-duration { font-size: 0.58rem; }
 }
 
