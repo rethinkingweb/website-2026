@@ -58,6 +58,10 @@
 /integrations/sap-business-one-salesforce-integration  /salesforce-sap-integration         301
 /integrations/salesforce-sap-integration.html          /salesforce-sap-integration         301
 
+# --- 8D Report Management Studio vanity routes -> canonical /8d page ---
+/8D-report-management.html                               /8d-report-management                                 301
+/8d-report-management.html                               /8d-report-management                                 301
+
 # --- /integrations/ pages -> flat top-level slug ---
 /integrations/sap-business-one.html                    /sap-business-one                    301
 /integrations/quickbooks.html                          /quickbooks                          301

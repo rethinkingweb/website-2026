@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8D Report Management Studio | RethinkingWeb</title>
+  <meta name="description" content="Free browser-based 8D report builder from RethinkingWeb. Work the nine disciplines from preparation to team recognition, capture containment, root cause and corrective actions, then export a clean PDF for your quality record." />
+  <base href="/">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/8d.css" />
+  <link rel="stylesheet" href="css/floating-video.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="canonical" href="https://www.rethinkingweb.com/8d" />
+
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            orange: { DEFAULT: '#E75C23', dark: '#C44A18', light: '#FFA213', pale: '#FFF3EB' },
+            charcoal: { DEFAULT: '#1A1A1A', 2: '#2D2D2D', 3: '#3D3D3D' },
+            bg: { DEFAULT: '#FFFFFF', 2: '#F8F6F4', 3: '#F2EFEC' },
+            surface: { DEFAULT: '#FFFFFF', 2: '#F5F2EF' },
+            'rtw-border': { DEFAULT: '#E8E2DC', dark: '#D4CCC4' },
+            muted: '#7A6F68',
+          },
+          fontFamily: {
+            display: ['"Inter Tight"', 'sans-serif'],
+            body: ['"Inter Tight"', 'sans-serif'],
+          },
+          maxWidth: { container: '1200px', nav: '1280px' },
+          boxShadow: {
+            card: '0 4px 24px rgba(0,0,0,0.08)',
+            'card-md': '0 8px 40px rgba(0,0,0,0.1)',
+            'card-lg': '0 12px 30px rgba(0,0,0,0.08)',
+            orange: '0 8px 30px rgba(231,92,35,0.25)',
+          },
+        }
+      }
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://www.rethinkingweb.com/8d#webpage",
+    "name": "8D Report Management Studio",
+    "description": "Browser-based 8D report builder covering preparation through team recognition, with containment, root cause, corrective action and prevention capture, and PDF export.",
+    "url": "https://www.rethinkingweb.com/8d",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.rethinkingweb.com/#organization",
+      "name": "RethinkingWeb"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.rethinkingweb.com/8d#faq",
+    "mainEntity": [
+      {"@type": "Question","name": "What exactly is an 8D report?","acceptedAnswer": {"@type": "Answer","text": "A structured, team-based problem-solving record used across automotive, aerospace and manufacturing quality systems. The disciplines move from containment through verified corrective actions to systemic prevention and closure, usually in response to a customer complaint or a major internal escape."}},
+      {"@type": "Question","name": "Does this builder replace a customer SCAR form?","acceptedAnswer": {"@type": "Answer","text": "No. Customer and industry templates vary. This builder follows the recognised D0-D8 flow so your narrative, owners and dates stay consistent; align wording and attachments to your own quality system or customer form before submission."}},
+      {"@type": "Question","name": "How does 8D relate to 5 Whys or an A3?","acceptedAnswer": {"@type": "Answer","text": "5-Why and fishbone analysis feed D4, and this builder includes a guided 5-Why chain. An A3 can tell the same story on one page; an 8D is the formal corrective-action record with containment and verification steps attached."}},
+      {"@type": "Question","name": "How long does a typical 8D investigation take?","acceptedAnswer": {"@type": "Answer","text": "Containment is normally in place within hours or days. Proving root cause and closing every discipline typically takes from several days to a few weeks, depending on complexity and how quickly evidence can be gathered."}},
+      {"@type": "Question","name": "Where is my data stored, and can I keep a copy?","acceptedAnswer": {"@type": "Answer","text": "Entries stay in this browser's local storage and nothing is sent to a server; the builder autosaves as you type. Use Export PDF to keep a readable copy of every captured entry, since clearing browser data removes the draft."}},
+      {"@type": "Question","name": "What happens if my report is incomplete when I export it?","acceptedAnswer": {"@type": "Answer","text": "The PDF still contains every entry captured so far and lists the disciplines with outstanding required fields, so reviewers see exactly what remains open instead of missing sections silently."}},
+      {"@type": "Question","name": "Can I use this tool for supplier quality or audits?","acceptedAnswer": {"@type": "Answer","text": "Yes. Draft the investigation narrative here, then align the wording and attachments to your own quality system or supplier corrective action form before it is filed."}}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://www.rethinkingweb.com/8d#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.rethinkingweb.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "8D Problem-Solving Tool",
+        "item": "https://www.rethinkingweb.com/8d"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.rethinkingweb.com/#organization",
+  "name": "RethinkingWeb",
+  "alternateName": "RTW",
+  "url": "https://www.rethinkingweb.com",
+  "logo": "https://www.rethinkingweb.com/images/rtw_logo.webp",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+919920996021",
+    "contactType": "customer service",
+    "areaServed": ["US", "GB", "IN"],
+    "availableLanguage": "en"
+  },
+  "sameAs": ["https://www.linkedin.com/company/rethinkingweb/"]
+}
+</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1P5PFXZJR5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-1P5PFXZJR5');
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RethinkingWeb">
+  <meta property="og:url" content="https://www.rethinkingweb.com/8d">
+  <meta property="og:title" content="8D Report Management Studio | RethinkingWeb">
+  <meta property="og:description"
+    content="Work the nine 8D disciplines in the browser — containment, root cause, corrective actions and prevention — then export a clean PDF for your quality record.">
+  <meta property="og:image" content="https://www.rethinkingweb.com/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RethinkingWeb: Innovate Smarter, Transform Faster">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="8D Report Management Studio | RethinkingWeb">
+  <meta name="twitter:description"
+    content="Work the nine 8D disciplines in the browser — containment, root cause, corrective actions and prevention — then export a clean PDF for your quality record.">
+  <meta name="twitter:image" content="https://www.rethinkingweb.com/images/og-image.png">
+ <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+
+<body>
+
+<header class="nav nav--light" id="nav">
+    <div class="max-w-[1280px] mx-auto px-8 flex items-center gap-4">
+      <a href="index" class="flex items-center gap-2 flex-shrink-0">
+        <img src="images/rtw_logo.webp" alt="RethinkingWeb" style="height:40px;width:auto;" />
+      </a>
+      <nav class="hidden xl:flex items-center gap-1 ml-auto" id="navLinks">
+
+
+        <div class="nav__dropdown">
+          <a href="agent"
+            class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md flex items-center gap-1 hover:text-orange">
+            Agents
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            </svg>
+          </a>
+          <div class="mega-menu mega-menu--integrations mega-menu--agents">
+            <div class="mega-menu__header">
+              <span class="mega-menu__label">AI Agents</span>
+              <a href="agent" class="mega-menu__all">View all agents</a>
+            </div>
+            <div class="mega-menu__grid">
+              <a href="voice-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-microphone-lines"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Voice Agents</span>
+                  <span class="mega-item__desc">Calls answered &amp; made by AI</span>
+                </div>
+              </a>
+              <a href="email-and-document-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-envelope-open-text"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Email &amp; Document Agents</span>
+                  <span class="mega-item__desc">Triage, extract &amp; reply at scale</span>
+                </div>
+              </a>
+              <a href="customer-support-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-headset"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Customer Support Agents</span>
+                  <span class="mega-item__desc">24/7 resolution across channels</span>
+                </div>
+              </a>
+              <a href="sales-and-crm-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-handshake"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Sales &amp; CRM Agents</span>
+                  <span class="mega-item__desc">Lead follow-up &amp; CRM upkeep</span>
+                </div>
+              </a>
+              <a href="operations-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-gears"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Operations Agents</span>
+                  <span class="mega-item__desc">Scheduling, routing &amp; back-office</span>
+                </div>
+              </a>
+              <a href="finance-agents" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Finance Agents</span>
+                  <span class="mega-item__desc">Invoices, collections &amp; matching</span>
+                </div>
+              </a>
+              <a href="agent-governance" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-scale-balanced"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Agent Governance</span>
+                  <span class="mega-item__desc">Guardrails, approvals &amp; audit trails</span>
+                </div>
+              </a>
+              <a href="ai-workflow-audit" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-clipboard-check"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">AI Workflow Audit</span>
+                  <span class="mega-item__desc">Find the best workflows to automate</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="nav__dropdown">
+          <a href="integration-services"
+            class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md flex items-center gap-1 hover:text-orange"
+            onclick="event.preventDefault();">
+            Integrations
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            </svg>
+          </a>
+          <div class="mega-menu mega-menu--integrations">
+            <div class="mega-menu__header">
+              <span class="mega-menu__label">Integrations</span>
+              <a href="integration-services" class="mega-menu__all">View all integrations</a>
+            </div>
+            <div class="mega-menu__grid">
+              <a href="sap-business-one" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 52 26"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="rtwSap" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#00aeef" />
+                        <stop offset="1" stop-color="#0a3d8f" />
+                      </linearGradient>
+                    </defs>
+                    <rect width="52" height="26" rx="3" fill="url(#rtwSap)" /><text x="26" y="19"
+                      font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#fff"
+                      text-anchor="middle">SAP</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">SAP Business One</span>
+                  <span class="mega-item__desc">ERP integration &amp; consulting</span>
+                </div>
+              </a>
+              <a href="salesforce" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#00A1E0"
+                      d="M10.1 6.1a3.8 3.8 0 0 1 6.5-.5 3.2 3.2 0 0 1 4.6 2.9 3.1 3.1 0 0 1-.6 6.1H8a3.9 3.9 0 0 1-1.2-7.6 3.7 3.7 0 0 1 3.3-.9z" />
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Salesforce</span>
+                  <span class="mega-item__desc">CRM &amp; order-to-cash sync</span>
+                </div>
+              </a>
+              <a href="netsuite" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#0C3B5D" /><text x="12" y="17"
+                      font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#fff"
+                      text-anchor="middle">N</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">NetSuite</span>
+                  <span class="mega-item__desc">ERP, ecommerce &amp; EDI sync</span>
+                </div>
+              </a>
+              <a href="shopify" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#95BF47"
+                      d="M15.4 4.3c-.1 0-1 .2-1 .2s-.7-.7-.8-.8c-.3-.3-.9-.2-1.1-.1 0 0-.2 0-.4.1-.3-.8-.8-1.2-1.5-1.2h-.1c-.6-.7-1.3-.6-2 .1-1 1-1.4 2.6-1.6 3.4l-1.4.4c-.4.1-.4.2-.5.6L3.5 19l9 1.7L21 19 15.4 4.3zm-3.1.6-1.2.4c0-.5-.1-1.2-.3-1.6.7.1 1.2.9 1.5 1.2zm-1.9-1.4c.3.6.4 1.3.4 1.7l-1.9.6c.4-1.4 1.1-2 1.5-2.3zm-.9-.9c.1 0 .2 0 .3.1-.5.3-1.2 1-1.5 2.4l-1.4.4C6.7 4.4 7.6 3 8.6 2.9z" />
+                    <path fill="#fff" d="M15.4 4.3c-.1 0-1 .2-1 .2s-.7-.7-.8-.8l-.4-.1L14.5 22l6-1.4L15.4 4.3z"
+                      opacity=".12" /><text x="12" y="15" font-family="Arial,Helvetica,sans-serif" font-size="7.5"
+                      font-weight="700" fill="#fff" text-anchor="middle">S</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Shopify</span>
+                  <span class="mega-item__desc">Ecommerce &#8596; back office</span>
+                </div>
+              </a>
+              <a href="quickbooks" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="11" fill="#2CA01C" /><text x="12" y="16"
+                      font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" fill="#fff"
+                      text-anchor="middle">qb</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">QuickBooks</span>
+                  <span class="mega-item__desc">Accounting &amp; invoice sync</span>
+                </div>
+              </a>
+              <a href="woocommerce" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#7F54B3" /><text x="12" y="16"
+                      font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" fill="#fff"
+                      text-anchor="middle">Woo</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">WooCommerce</span>
+                  <span class="mega-item__desc">WordPress store integration</span>
+                </div>
+              </a>
+              <a href="zoho" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="7.5" cy="8" r="3.3" fill="#E42527" />
+                    <circle cx="16.5" cy="8" r="3.3" fill="#F9B21D" />
+                    <circle cx="7.5" cy="16.5" r="3.3" fill="#089949" />
+                    <circle cx="16.5" cy="16.5" r="3.3" fill="#226DB4" />
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Zoho</span>
+                  <span class="mega-item__desc">Zoho One suite integration</span>
+                </div>
+              </a>
+              <a href="zuper" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#0B3B6F" /><text x="12" y="16"
+                      font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" fill="#fff"
+                      text-anchor="middle">Zu</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Zuper</span>
+                  <span class="mega-item__desc">Field service management sync</span>
+                </div>
+              </a>
+              <a href="attio" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#16151A" /><text x="12" y="16"
+                      font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" fill="#fff"
+                      text-anchor="middle">At</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Attio</span>
+                  <span class="mega-item__desc">CRM &amp; record sync</span>
+                </div>
+              </a>
+              <a href="twenty" class="mega-item">
+                <div class="mega-item__icon mega-item__icon--brand"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#000000" /><text x="12" y="16.5"
+                      font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="-0.5"
+                      fill="#fff" text-anchor="middle">20</text>
+                  </svg></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Twenty</span>
+                  <span class="mega-item__desc">Open-source CRM sync</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="nav__dropdown">
+          <a href="solutions"
+            class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md flex items-center gap-1 hover:text-orange"
+            onclick="event.preventDefault();">
+            Solutions
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            </svg>
+          </a>
+          <div class="mega-menu">
+            <div class="mega-menu__header">
+              <span class="mega-menu__label">Our Solutions</span>
+              <a href="solutions" class="mega-menu__all">View all services</a>
+            </div>
+            <div class="mega-menu__grid">
+              <a href="managed" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-server"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Managed Services</span>
+                  <span class="mega-item__desc">24/7 IT infrastructure &amp; support</span>
+                </div>
+              </a>
+              <a href="consulting" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-lightbulb"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">IT Consulting &amp; Advisory</span>
+                  <span class="mega-item__desc">Strategic technology guidance</span>
+                </div>
+              </a>
+              <a href="cyber" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-shield-halved"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Cyber Security</span>
+                  <span class="mega-item__desc">Protect your digital assets</span>
+                </div>
+              </a>
+              <a href="web-development" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-code"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Web Development</span>
+                  <span class="mega-item__desc">Custom websites &amp; web apps</span>
+                </div>
+              </a>
+              <a href="mobile-development" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-mobile-screen"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Mobile Development</span>
+                  <span class="mega-item__desc">iOS &amp; Android solutions</span>
+                </div>
+              </a>
+              <a href="cloud" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-cloud"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Cloud Services</span>
+                  <span class="mega-item__desc">Scalable cloud infrastructure</span>
+                </div>
+              </a>
+              <a href="software" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-laptop-code"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Software Development</span>
+                  <span class="mega-item__desc">Bespoke software solutions</span>
+                </div>
+              </a>
+              <a href="airtable" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-table-cells"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Enterprise Airtable</span>
+                  <span class="mega-item__desc">No-code workflow automation</span>
+                </div>
+              </a>
+              <a href="web-performance" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-gauge-high"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Web Performance</span>
+                  <span class="mega-item__desc">Speed, Core Web Vitals &amp; UX</span>
+                </div>
+              </a>
+              <a href="seo" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">On-page Technical SEO</span>
+                  <span class="mega-item__desc">Rank higher, grow faster</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="nav__dropdown">
+          <a href="staff-augmentation"
+            class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md flex items-center gap-1 hover:text-orange"
+            onclick="event.preventDefault();">
+            Staff Augmentation
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            </svg>
+          </a>
+          <div class="mega-menu mega-menu--staffaug">
+            <div class="mega-menu__header">
+              <span class="mega-menu__label">Staff Augmentation</span>
+              <a href="staff-augmentation" class="mega-menu__all">View all</a>
+            </div>
+            <div class="mega-menu__grid">
+              <a href="specialist-staff-augmentation" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-user-gear"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Specialist Staff Augmentation</span>
+                  <span class="mega-item__desc">Vetted engineers into your team</span>
+                </div>
+              </a>
+              <a href="dedicated-expert-pods" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-people-group"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Dedicated Expert Pods</span>
+                  <span class="mega-item__desc">A cross-functional squad that owns delivery</span>
+                </div>
+              </a>
+              <a href="sme-on-demand" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-user-graduate"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">SME-on-Demand</span>
+                  <span class="mega-item__desc">Subject-matter experts, on call</span>
+                </div>
+              </a>
+              <a href="fractional-interim-leadership" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-user-tie"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Fractional &amp; Interim Leadership</span>
+                  <span class="mega-item__desc">Fractional CTO / CIO leadership</span>
+                </div>
+              </a>
+              <a href="tool-experts" class="mega-item">
+                <div class="mega-item__icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                <div class="mega-item__content">
+                  <span class="mega-item__title">Tool Experts</span>
+                  <span class="mega-item__desc">Zoho, Airtable, SAP, Salesforce &amp; automation</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="nav__dropdown">
+          <a href="about"
+            class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md flex items-center gap-1 hover:text-orange"
+            onclick="event.preventDefault();">
+            Company
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            </svg>
+          </a>
+          <div class="dropdown__panel" style="grid-template-columns: 1fr;">
+            <a href="about">About Us</a>
+            <a href="whyus">Why Us</a>
+            <a href="team">Team</a>
+            <a href="careers">Careers</a>
+            <a href="testimonials">Testimonials</a>
+            <a href="case">Case Studies</a>
+          </div>
+        </div>
+
+
+        
+        <a href="industries"
+          class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md hover:text-orange">Industries</a>
+
+        <a href="case"
+          class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md hover:text-orange">Case
+          Studies</a>
+
+
+        <a href="blog"
+          class="nav__link px-3 py-2 text-sm font-light tracking-wide text-charcoal-3 rounded-md hover:text-orange">Blog</a>
+
+      </nav>
+
+
+      <div class="hidden xl:flex items-center gap-4 ml-6 flex-shrink-0">
+        <a href="contact"
+          class="nav-connect-btn btn btn--primary inline-flex items-center gap-1 px-[1.4rem] py-[0.65rem] rounded-lg bg-orange text-white text-sm font-semibold whitespace-nowrap">Book
+          an AI Workflow Audit</a>
+      </div>
+
+
+      <button
+        class="nav__burger xl:hidden flex flex-col justify-center items-center gap-[5px] bg-transparent border-0 p-1.5 cursor-pointer ml-auto relative z-[1001]"
+        id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span class="block w-6 h-0.5 bg-charcoal rounded-sm transition-all duration-300"></span>
+        <span class="block w-6 h-0.5 bg-charcoal rounded-sm transition-all duration-300"></span>
+        <span class="block w-6 h-0.5 bg-charcoal rounded-sm transition-all duration-300"></span>
+      </button>
+    </div>
+  </header>
+
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="flex items-center justify-between px-6 py-5 border-b border-[#E8E2DC] flex-shrink-0">
+      <a href="index">
+        <img src="images/rtw_logo.webp" alt="RethinkingWeb" style="height:34px;width:auto;" />
+      </a>
+      <button
+        class="mobile-nav__close bg-transparent border-0 text-2xl text-charcoal cursor-pointer leading-none px-1 py-1 transition-colors duration-300 hover:text-orange"
+        id="mobileClose" aria-label="Close menu">✕</button>
+    </div>
+
+    <nav class="flex flex-col px-6 pb-8 pt-3">
+
+
+      <div class="mob-accordion border-b border-[#E8E2DC]">
+        <button
+          class="mob-accordion__btn w-full flex items-center justify-between bg-transparent border-0 py-[0.85rem] text-sm font-semibold text-charcoal cursor-pointer text-left transition-colors duration-300 hover:text-orange"
+          aria-expanded="false">
+          <a href="agent" class="mob-accordion__link">Agents</a>
+          <svg class="mob-chevron flex-shrink-0" width="16" height="16" viewBox="0 0 12 12" fill="none">
+            <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="mob-accordion__panel">
+          <a href="voice-agents">Voice Agents</a>
+          <a href="email-and-document-agents">Email &amp; Document Agents</a>
+          <a href="customer-support-agents">Customer Support Agents</a>
+          <a href="sales-and-crm-agents">Sales &amp; CRM Agents</a>
+          <a href="operations-agents">Operations Agents</a>
+          <a href="finance-agents">Finance Agents</a>
+          <a href="agent-governance">Agent Governance</a>
+          <a href="ai-workflow-audit">AI Workflow Audit</a>
+        </div>
+      </div>
+
+
+      <div class="mob-accordion border-b border-[#E8E2DC]">
+        <button
+          class="mob-accordion__btn w-full flex items-center justify-between bg-transparent border-0 py-[0.85rem] text-sm font-semibold text-charcoal cursor-pointer text-left transition-colors duration-300 hover:text-orange"
+          aria-expanded="false">
+          <a href="integration-services" class="mob-accordion__link">Integrations</a>
+          <svg class="mob-chevron flex-shrink-0" width="16" height="16" viewBox="0 0 12 12" fill="none">
+            <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="mob-accordion__panel">
+          <a href="sap-business-one">SAP Business One</a>
+          <a href="salesforce">Salesforce</a>
+          <a href="netsuite">NetSuite</a>
+          <a href="shopify">Shopify</a>
+          <a href="quickbooks">QuickBooks</a>
+          <a href="woocommerce">WooCommerce</a>
+          <a href="zoho">Zoho</a>
+          <a href="zuper">Zuper</a>
+          <a href="attio">Attio</a>
+          <a href="twenty">Twenty</a>
+        </div>
+      </div>
+
+
+      <div class="mob-accordion border-b border-[#E8E2DC]">
+        <div class="mob-accordion__header"></div>
+        <button
+          class="mob-accordion__btn w-full flex items-center justify-between bg-transparent border-0 py-[0.85rem] text-sm font-semibold text-charcoal cursor-pointer text-left transition-colors duration-300 hover:text-orange"
+          aria-expanded="false">
+          <a href="solutions" class="mob-accordion__link">Solutions</a>
+          <svg class="mob-chevron flex-shrink-0" width="16" height="16" viewBox="0 0 12 12" fill="none">
+            <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="mob-accordion__panel">
+          <a href="managed">Managed Services</a>
+          <a href="consulting">IT Consulting &amp; Advisory</a>
+          <a href="cyber">Cyber Security</a>
+          <a href="web-development">Web Development</a>
+          <a href="mobile-development">Mobile Development</a>
+          <a href="cloud">Cloud Services</a>
+          <a href="software">Software Development</a>
+          <a href="airtable">Enterprise Airtable Managed Services</a>
+          <a href="web-performance">Web Performance Optimization</a>
+          <a href="seo">On-page Technical SEO</a>
+        </div>
+      </div>
+
+
+      <div class="mob-accordion border-b border-[#E8E2DC]">
+        <button
+          class="mob-accordion__btn w-full flex items-center justify-between bg-transparent border-0 py-[0.85rem] text-sm font-semibold text-charcoal cursor-pointer text-left transition-colors duration-300 hover:text-orange"
+          aria-expanded="false">
+          <a href="staff-augmentation" class="mob-accordion__link">Staff Augmentation</a>
+          <svg class="mob-chevron flex-shrink-0" width="16" height="16" viewBox="0 0 12 12" fill="none">
+            <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="mob-accordion__panel">
+          <a href="specialist-staff-augmentation">Specialist Staff Augmentation</a>
+          <a href="dedicated-expert-pods">Dedicated Expert Pods</a>
+          <a href="sme-on-demand">SME-on-Demand</a>
+          <a href="fractional-interim-leadership">Fractional &amp; Interim Leadership</a>
+          <a href="tool-experts">Tool Experts</a>
+        </div>
+      </div>
+
+
+      <div class="mob-accordion border-b border-[#E8E2DC]">
+        <button
+          class="mob-accordion__btn w-full flex items-center justify-between bg-transparent border-0 py-[0.85rem] text-sm font-semibold text-charcoal cursor-pointer text-left transition-colors duration-300 hover:text-orange"
+          aria-expanded="false">
+          <a href="about" class="mob-accordion__link">Company</a>
+          <svg class="mob-chevron flex-shrink-0" width="16" height="16" viewBox="0 0 12 12" fill="none">
+            <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="mob-accordion__panel">
+          <a href="about">About Us</a>
+          <a href="whyus">Why Us</a>
+          <a href="team">Team</a>
+          <a href="careers">Careers</a>
+          <a href="testimonials">Testimonials</a>
+          <a href="case">Case Studies</a>
+        </div>
+      </div>
+
+      <a href="industries"
+        class="mob-link block text-sm font-semibold text-charcoal py-[0.85rem] border-b border-[#E8E2DC] hover:text-orange transition-colors duration-300">Industries</a>
+
+
+      <a href="case"
+        class="mob-link block text-sm font-semibold text-charcoal py-[0.85rem] border-b border-[#E8E2DC] hover:text-orange transition-colors duration-300">Case
+        Studies</a>
+
+
+      <a href="blog"
+        class="mob-link block text-sm font-semibold text-charcoal py-[0.85rem] border-b border-[#E8E2DC] hover:text-orange transition-colors duration-300">Blog</a>
+
+
+      <a href="contact"
+        class="mob-link mob-link--cta mt-5 bg-orange text-white text-center rounded-lg py-[0.85rem] px-6 text-sm font-semibold block hover:bg-orange-dark transition-colors duration-300">Book
+        an AI Workflow Audit</a>
+    </nav>
+  </div>
+
+ 
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main id="main">
+
+  <!-- ═══════════════════════════════
+       HERO
+  ═══════════════════════════════ -->
+  <section class="e8d-hero">
+    <div class="grid-overlay"></div>
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="container e8d-hero__inner">
+
+      <p class="e8d-hero__eyebrow">Free browser tool</p>
+      <h1 class="e8d-hero__title">8D Report <em>Management Studio</em></h1>
+      <p class="e8d-hero__sub">Major defects and customer complaints need more than a quick fix. Walk the nine disciplines in order — contain first, prove root cause, fix permanently, prevent systemically — then export a clean PDF for your quality record or supplier corrective action request.</p>
+
+      <div class="e8d-hero__ctas">
+        <a href="#e8d-builder" class="btn btn--primary btn--lg">Start your 8D report</a>
+        <a href="#e8d-method"    class="btn btn--outline btn--lg">See how the method works</a>
+      </div>
+
+      <ul class="e8d-hero__facts">
+        <li><i class="fas fa-bolt" aria-hidden="true"></i>No account needed</li>
+        <li><i class="fas fa-floppy-disk" aria-hidden="true"></i>Auto-saves in your browser</li>
+        <li><i class="fas fa-file-arrow-down" aria-hidden="true"></i>Export PDF or data file</li>
+        <li><i class="fas fa-lock" aria-hidden="true"></i>Stays on your device</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       WHAT IT SOLVES (dark band)
+  ═══════════════════════════════ -->
+  <section class="e8d-why">
+    <div class="container">
+      <div class="e8d-why__head">
+        <div>
+          <div class="section-label">Why 8D</div>
+          <h2 class="section-title">A closed loop, <em>not a quick fix</em></h2>
+        </div>
+        <p class="e8d-why__lead">8D turns a metric breach, escaped defect or supplier failure into a traceable record: containment with owners, verified root cause, permanent corrective actions and systemic prevention — so the same failure mode does not reappear next quarter under a new label.</p>
+      </div>
+
+      <div class="e8d-why__grid">
+        <div class="e8d-why-card">
+          <div class="e8d-why-card__icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+          <h3>Contain before you fix</h3>
+          <p>Protect the customer and the line within hours, while the real investigation is still running. The builder refuses to let a report skip D3 containment.</p>
+        </div>
+        <div class="e8d-why-card">
+          <div class="e8d-why-card__icon"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+          <h3>Prove cause with evidence</h3>
+          <p>Work a guided 5-Why chain, name the escape point, and record the evidence that confirms the cause — not the first plausible theory.</p>
+        </div>
+        <div class="e8d-why-card">
+          <div class="e8d-why-card__icon"><i class="fas fa-clipboard-check" aria-hidden="true"></i></div>
+          <h3>Verify before you close</h3>
+          <p>Each corrective action carries an owner, a date and a verification result. Nothing is marked complete until effectiveness is confirmed.</p>
+        </div>
+        <div class="e8d-why-card">
+          <div class="e8d-why-card__icon"><i class="fas fa-repeat" aria-hidden="true"></i></div>
+          <h3>Prevent, then read across</h3>
+          <p>Update the systems that let the issue escape, and apply the same fix to sibling processes, products and suppliers before the report closes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       METHOD — nine disciplines
+  ═══════════════════════════════ -->
+  <section class="e8d-method" id="e8d-method">
+    <div class="container">
+      <div class="e8d-method__head">
+        <div>
+          <div class="section-label">The method</div>
+          <h2 class="section-title">Nine disciplines, <em>one workflow</em></h2>
+        </div>
+        <p class="e8d-method__lead">The builder follows the widely recognised D0–D8 flow used across automotive, aerospace and manufacturing quality systems. Fill each discipline in order; every entry feeds the exported report.</p>
+      </div>
+
+      <div class="e8d-method__grid">
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D0</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-flag-checkered" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Prepare the response</h3>
+          <p class="e8d-dcard__desc">Decide whether the symptom deserves a full 8D, and capture what triggered it: a complaint, an audit finding, a KPI breach or a recurring defect.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D1</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Establish the team</h3>
+          <p class="e8d-dcard__desc">Charter a cross-functional team with a champion who can remove obstacles, and give the investigation a target close date.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D2</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-chart-simple" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Describe the problem</h3>
+          <p class="e8d-dcard__desc">Quantify what failed, where, when and how much — in units, defect rate and money — so success at D6 can be measured against a number.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D3</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-shield" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Contain the symptom</h3>
+          <p class="e8d-dcard__desc">Interim actions that protect the customer immediately: quarantine stock, block shipments, sort in the field. Each with an owner and a status.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D4</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Find the root cause</h3>
+          <p class="e8d-dcard__desc">Drive a 5-Why chain from symptom to systemic cause, name the escape point that let it through, and record the evidence that confirms both.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D5</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-wrench" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Choose corrective actions</h3>
+          <p class="e8d-dcard__desc">Select permanent actions that remove the root cause and the escape point — with owners, due dates and the reason discarded options lost.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D6</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-clipboard-check" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Implement and verify</h3>
+          <p class="e8d-dcard__desc">Put the actions in place and prove effectiveness with data: defect rate to zero, escapes stopped, containment withdrawn safely.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D7</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-cubes-stacked" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Prevent recurrence</h3>
+          <p class="e8d-dcard__desc">Update the systems that failed — work instructions, FMEAs, controls, supplier specs — and read the fix across similar parts and processes.</p>
+        </article>
+
+        <article class="e8d-dcard">
+          <span class="e8d-dcard__num">D8</span>
+          <div class="e8d-dcard__icon"><i class="fas fa-award" aria-hidden="true"></i></div>
+          <h3 class="e8d-dcard__name">Close and recognise</h3>
+          <p class="e8d-dcard__desc">Capture the lessons learned, recognise the team that closed the loop, and sign the report off with a name and a date.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       BUILDER
+  ═══════════════════════════════ -->
+  <section class="e8d-builder" id="e8d-builder">
+    <div class="container">
+
+      <div class="e8d-builder__head">
+        <div>
+          <div class="section-label">The builder</div>
+          <h2 class="section-title">Build your <em>8D report</em></h2>
+        </div>
+        <p class="e8d-builder__lead">Work top to bottom or jump between disciplines with the stepper. Your entries stay in this browser and can be downloaded as a data file to continue on another machine.</p>
+      </div>
+
+      <!-- Sticky toolbar: progress + stepper + actions -->
+      <div class="e8d-toolbar" id="e8dToolbar">
+        <div class="e8d-toolbar__top">
+          <div class="e8d-toolbar__progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="e8dProgress" aria-label="Report completion">
+            <span class="e8d-toolbar__progress-label">Report completion</span>
+            <span class="e8d-toolbar__progress-value" id="e8dProgressText">0%</span>
+            <div class="e8d-toolbar__bar"><div class="e8d-toolbar__fill" id="e8dProgressFill"></div></div>
+          </div>
+          <div class="e8d-toolbar__actions">
+            <button type="button" class="e8d-tool-btn" id="e8dBtnSave" title="Save to this browser"><i class="fas fa-floppy-disk" aria-hidden="true"></i><span>Save</span></button>
+            <button type="button" class="e8d-tool-btn" id="e8dBtnExport" title="Download the complete 8D report as a PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Export PDF</span></button>
+            <button type="button" class="e8d-tool-btn" id="e8dBtnImport" title="Load a previously exported data file"><i class="fas fa-upload" aria-hidden="true"></i><span>Import data</span></button>
+            <button type="button" class="e8d-tool-btn e8d-tool-btn--danger" id="e8dBtnClear" title="Clear every field and start over"><i class="fas fa-trash-can" aria-hidden="true"></i><span>Clear</span></button>
+            <input type="file" id="e8dImportFile" accept="application/json,.json" hidden />
+          </div>
+        </div>
+        <div class="e8d-toolbar__steps" id="e8dStepper" role="tablist" aria-label="8D disciplines"></div>
+      </div>
+
+      <!-- ══ STEP PANELS ══ -->
+      <form class="e8d-form" id="e8dForm" novalidate>
+
+        <!-- D0 -->
+        <fieldset class="e8d-step" id="e8d-step-0" data-step="0">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D0</span>
+            <span class="e8d-step__title">Prepare the response</span>
+            <span class="e8d-step__hint">Confirm the problem warrants a full 8D and record what triggered it.</span>
+          </legend>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field">
+              <label for="e8d-title">Problem title <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="text" id="e8d-title" data-bind="d0.title" placeholder="e.g. Escaped burr on machined housing P/N 4471" autocomplete="off" />
+              <p class="e8d-error" data-error-for="e8d-title" hidden>Please give the problem a short title.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-owner">Report owner <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="text" id="e8d-owner" data-bind="d0.owner" placeholder="Who writes and maintains this report?" autocomplete="off" />
+              <p class="e8d-error" data-error-for="e8d-owner" hidden>Name the report owner.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-trigger">What triggered the 8D? <span class="e8d-req" aria-hidden="true">*</span></label>
+              <select id="e8d-trigger" data-bind="d0.trigger">
+                <option value="">Select a trigger…</option>
+                <option>Customer complaint</option>
+                <option>Internal defect escape</option>
+                <option>Audit or inspection finding</option>
+                <option>KPI / target breach</option>
+                <option>Recurring issue after a prior fix</option>
+                <option>Supplier corrective action request</option>
+              </select>
+              <p class="e8d-error" data-error-for="e8d-trigger" hidden>Choose what triggered this investigation.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-severity">Severity</label>
+              <select id="e8d-severity" data-bind="d0.severity">
+                <option>Minor</option>
+                <option>Moderate</option>
+                <option>Major</option>
+                <option>Critical — customer line stoppage</option>
+              </select>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-opened">Report opened</label>
+              <input type="date" id="e8d-opened" data-bind="d0.opened" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-target">Target closure date</label>
+              <input type="date" id="e8d-target" data-bind="d0.target" />
+            </div>
+            <div class="e8d-field e8d-field--full">
+              <label for="e8d-symptom">Symptom as the customer reported it</label>
+              <textarea id="e8d-symptom" data-bind="d0.symptom" rows="3" placeholder="Paste the complaint text or describe the observed failure in plain words."></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- D1 -->
+        <fieldset class="e8d-step" id="e8d-step-1" data-step="1">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D1</span>
+            <span class="e8d-step__title">Establish the team</span>
+            <span class="e8d-step__hint">Charter the people who will close the loop.</span>
+          </legend>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field">
+              <label for="e8d-champion">Team champion <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="text" id="e8d-champion" data-bind="d1.champion" placeholder="Sponsor who can remove obstacles" autocomplete="off" />
+              <p class="e8d-error" data-error-for="e8d-champion" hidden>Name the champion who authorises the team.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-lead">Team lead</label>
+              <input type="text" id="e8d-lead" data-bind="d1.lead" placeholder="Who runs the investigation day to day" autocomplete="off" />
+            </div>
+          </div>
+          <div class="e8d-subhead">
+            <h4>Team members</h4>
+            <span class="e8d-subhead__count" id="e8d-team-count">0 members</span>
+          </div>
+          <div class="e8d-rows" id="e8d-team-rows"></div>
+          <p class="e8d-error" id="e8d-team-error" hidden>Add at least one team member beside the champion.</p>
+          <button type="button" class="e8d-add-btn" id="e8d-team-add"><i class="fas fa-plus" aria-hidden="true"></i> Add team member</button>
+        </fieldset>
+
+        <!-- D2 -->
+        <fieldset class="e8d-step" id="e8d-step-2" data-step="2">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D2</span>
+            <span class="e8d-step__title">Describe and quantify the problem</span>
+            <span class="e8d-step__hint">The is / is-not grid plus numbers the fix will be measured against.</span>
+          </legend>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field">
+              <label for="e8d-is">What the problem IS</label>
+              <textarea id="e8d-is" data-bind="d2.isText" rows="3" placeholder="Object + defect: which part, which failure, observed where and when."></textarea>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-isnot">What the problem IS NOT</label>
+              <textarea id="e8d-isnot" data-bind="d2.isNotText" rows="3" placeholder="Where and when it does not occur, which parts are clean — the contrast that narrows cause."></textarea>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-units">Units affected <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="number" id="e8d-units" data-bind="d2.units" min="0" step="1" placeholder="e.g. 480" />
+              <p class="e8d-error" data-error-for="e8d-units" hidden>Enter how many units are affected (0 if none escaped).</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-rate">Defect rate observed (%)</label>
+              <input type="number" id="e8d-rate" data-bind="d2.rate" min="0" max="100" step="0.1" placeholder="e.g. 6.5" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-unitcost">Cost per affected unit (USD)</label>
+              <input type="number" id="e8d-unitcost" data-bind="d2.unitCost" min="0" step="0.01" placeholder="e.g. 38.50" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-hours">Investigation hours to date</label>
+              <input type="number" id="e8d-hours" data-bind="d2.hours" min="0" step="0.5" placeholder="e.g. 24" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-hourly">Loaded hourly rate (USD)</label>
+              <input type="number" id="e8d-hourly" data-bind="d2.hourlyRate" min="0" step="1" placeholder="e.g. 65" />
+            </div>
+            <div class="e8d-field e8d-field--check">
+              <input type="checkbox" id="e8d-escaped" data-bind="d2.escaped" />
+              <label for="e8d-escaped">Defects escaped to the customer</label>
+            </div>
+          </div>
+          <div class="e8d-calc" id="e8d-calc" aria-live="polite">
+            <div class="e8d-calc__item">
+              <span class="e8d-calc__label">Scrap / rework exposure</span>
+              <span class="e8d-calc__value" id="e8d-calc-material">$0</span>
+            </div>
+            <div class="e8d-calc__item">
+              <span class="e8d-calc__label">Investigation effort</span>
+              <span class="e8d-calc__value" id="e8d-calc-effort">$0</span>
+            </div>
+            <div class="e8d-calc__item e8d-calc__item--total">
+              <span class="e8d-calc__label">Quantified impact so far</span>
+              <span class="e8d-calc__value" id="e8d-calc-total">$0</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- D3 -->
+        <fieldset class="e8d-step" id="e8d-step-3" data-step="3">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D3</span>
+            <span class="e8d-step__title">Contain the symptom</span>
+            <span class="e8d-step__hint">Interim actions that protect the customer while the cause is proven.</span>
+          </legend>
+          <div class="e8d-field e8d-field--full">
+            <label for="e8d-contain-note">Containment strategy</label>
+            <textarea id="e8d-contain-note" data-bind="d3.strategy" rows="2" placeholder="In one or two lines: how the customer and the line are protected right now."></textarea>
+          </div>
+          <div class="e8d-subhead">
+            <h4>Containment actions</h4>
+            <span class="e8d-subhead__count" id="e8d-contain-count">0 actions</span>
+          </div>
+          <div class="e8d-rows" id="e8d-contain-rows"></div>
+          <p class="e8d-error" id="e8d-contain-error" hidden>Record at least one containment action before moving on.</p>
+          <button type="button" class="e8d-add-btn" id="e8d-contain-add"><i class="fas fa-plus" aria-hidden="true"></i> Add containment action</button>
+        </fieldset>
+
+        <!-- D4 -->
+        <fieldset class="e8d-step" id="e8d-step-4" data-step="4">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D4</span>
+            <span class="e8d-step__title">Find the root cause</span>
+            <span class="e8d-step__hint">Drive the symptom back to a systemic cause, and find the escape point.</span>
+          </legend>
+          <div class="e8d-subhead">
+            <h4>5-Why chain</h4>
+            <span class="e8d-subhead__count" id="e8d-why-count">0 of 5 answered</span>
+          </div>
+          <div class="e8d-whys" id="e8d-whys"></div>
+          <button type="button" class="e8d-add-btn" id="e8d-why-add"><i class="fas fa-plus" aria-hidden="true"></i> Ask the next why</button>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field">
+              <label for="e8d-rootcause">Confirmed root cause <span class="e8d-req" aria-hidden="true">*</span></label>
+              <textarea id="e8d-rootcause" data-bind="d4.rootCause" rows="2" placeholder="The systemic cause your evidence supports — usually the last answer in the chain."></textarea>
+              <p class="e8d-error" data-error-for="e8d-rootcause" hidden>State the root cause the evidence supports.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-escape">Escape point <span class="e8d-req" aria-hidden="true">*</span></label>
+              <textarea id="e8d-escape" data-bind="d4.escapePoint" rows="2" placeholder="Which control should have caught this, and why it did not."></textarea>
+              <p class="e8d-error" data-error-for="e8d-escape" hidden>Name the escape point — what should have detected this.</p>
+            </div>
+            <div class="e8d-field e8d-field--full">
+              <label for="e8d-evidence">Evidence that confirms the cause</label>
+              <textarea id="e8d-evidence" data-bind="d4.evidence" rows="3" placeholder="Tests, recreations, data cuts or records that turn the theory into fact."></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- D5 -->
+        <fieldset class="e8d-step" id="e8d-step-5" data-step="5">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D5</span>
+            <span class="e8d-step__title">Choose permanent corrective actions</span>
+            <span class="e8d-step__hint">Actions that remove both the root cause and the escape point.</span>
+          </legend>
+          <div class="e8d-field e8d-field--full">
+            <label for="e8d-choice">Why these actions were chosen</label>
+            <textarea id="e8d-choice" data-bind="d5.selectionNote" rows="2" placeholder="Options considered and why the discarded ones lost — one or two lines keeps the decision traceable."></textarea>
+          </div>
+          <div class="e8d-subhead">
+            <h4>Corrective actions</h4>
+            <span class="e8d-subhead__count" id="e8d-ca-count">0 actions</span>
+          </div>
+          <div class="e8d-rows" id="e8d-ca-rows"></div>
+          <p class="e8d-error" id="e8d-ca-error" hidden>Add at least one permanent corrective action.</p>
+          <button type="button" class="e8d-add-btn" id="e8d-ca-add"><i class="fas fa-plus" aria-hidden="true"></i> Add corrective action</button>
+        </fieldset>
+
+        <!-- D6 -->
+        <fieldset class="e8d-step" id="e8d-step-6" data-step="6">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D6</span>
+            <span class="e8d-step__title">Implement and verify</span>
+            <span class="e8d-step__hint">Prove the fix works before containment is withdrawn.</span>
+          </legend>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field">
+              <label for="e8d-impl-date">Corrective actions implemented on</label>
+              <input type="date" id="e8d-impl-date" data-bind="d6.implemented" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-verify-method">Verification method <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="text" id="e8d-verify-method" data-bind="d6.method" placeholder="e.g. 3 consecutive clean lots + 30-day escape monitor" autocomplete="off" />
+              <p class="e8d-error" data-error-for="e8d-verify-method" hidden>Describe how effectiveness will be proven.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-verify-result">Result observed <span class="e8d-req" aria-hidden="true">*</span></label>
+              <textarea id="e8d-verify-result" data-bind="d6.result" rows="2" placeholder="What the verification data showed — numbers beat adjectives."></textarea>
+              <p class="e8d-error" data-error-for="e8d-verify-result" hidden>Record the observed verification result.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-withdraw">Containment withdrawn on</label>
+              <input type="date" id="e8d-withdraw" data-bind="d6.withdrawn" />
+            </div>
+            <div class="e8d-field e8d-field--check e8d-field--full">
+              <input type="checkbox" id="e8d-verified" data-bind="d6.verified" />
+              <label for="e8d-verified">Effectiveness verified — containment can be withdrawn</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- D7 -->
+        <fieldset class="e8d-step" id="e8d-step-7" data-step="7">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D7</span>
+            <span class="e8d-step__title">Prevent recurrence</span>
+            <span class="e8d-step__hint">Fix the systems that let the cause exist and the defect escape.</span>
+          </legend>
+          <div class="e8d-subhead">
+            <h4>System updates</h4>
+            <span class="e8d-subhead__count" id="e8d-prev-count">0 updates</span>
+          </div>
+          <div class="e8d-rows" id="e8d-prev-rows"></div>
+          <p class="e8d-error" id="e8d-prev-error" hidden>Log at least one system update — the document, control or standard that changed.</p>
+          <button type="button" class="e8d-add-btn" id="e8d-prev-add"><i class="fas fa-plus" aria-hidden="true"></i> Add system update</button>
+          <div class="e8d-field e8d-field--full">
+            <label for="e8d-readacross">Read-across — where else this fix applies</label>
+            <textarea id="e8d-readacross" data-bind="d7.readAcross" rows="2" placeholder="Similar parts, lines, suppliers or specs that need the same change before this closes."></textarea>
+          </div>
+        </fieldset>
+
+        <!-- D8 -->
+        <fieldset class="e8d-step" id="e8d-step-8" data-step="8">
+          <legend class="e8d-step__legend">
+            <span class="e8d-step__badge">D8</span>
+            <span class="e8d-step__title">Close and recognise</span>
+            <span class="e8d-step__hint">Capture the learning and sign the report off.</span>
+          </legend>
+          <div class="e8d-grid e8d-grid--2">
+            <div class="e8d-field e8d-field--full">
+              <label for="e8d-lessons">Lessons learned <span class="e8d-req" aria-hidden="true">*</span></label>
+              <textarea id="e8d-lessons" data-bind="d8.lessons" rows="3" placeholder="What the team now knows that it did not know at D0 — systemic, not personal."></textarea>
+              <p class="e8d-error" data-error-for="e8d-lessons" hidden>Capture the lessons learned before closing.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-recognise">Team recognition</label>
+              <input type="text" id="e8d-recognise" data-bind="d8.recognition" placeholder="How the team's closure is being recognised" autocomplete="off" />
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-signoff">Signed off by <span class="e8d-req" aria-hidden="true">*</span></label>
+              <input type="text" id="e8d-signoff" data-bind="d8.signoff" placeholder="Name of the closing authority" autocomplete="off" />
+              <p class="e8d-error" data-error-for="e8d-signoff" hidden>Name who signs the report off.</p>
+            </div>
+            <div class="e8d-field">
+              <label for="e8d-closed">Closed on</label>
+              <input type="date" id="e8d-closed" data-bind="d8.closed" />
+            </div>
+          </div>
+        </fieldset>
+
+      </form>
+
+      <!-- Nav between steps -->
+      <div class="e8d-nav">
+        <button type="button" class="btn btn--outline" id="e8dPrev"><i class="fas fa-arrow-left" aria-hidden="true"></i>&nbsp; Previous discipline</button>
+        <button type="button" class="btn btn--primary" id="e8dNext">Next discipline &nbsp;<i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+      </div>
+      <p class="e8d-nav__status" id="e8dNavStatus" role="status" aria-live="polite"></p>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       REPORT PREVIEW
+  ═══════════════════════════════ -->
+  <section class="e8d-report" id="e8d-report-section">
+    <div class="container">
+      <div class="e8d-report__head">
+        <div>
+          <div class="section-label">Review</div>
+          <h2 class="section-title">Preview your <em>8D report</em></h2>
+        </div>
+        <p class="e8d-report__lead">Everything you entered, assembled in reading order. Generate the preview to check it, then print or save it as a PDF.</p>
+      </div>
+      <div class="e8d-report__actions">
+        <button type="button" class="btn btn--primary" id="e8dBtnPreview"><i class="fas fa-eye" aria-hidden="true"></i>&nbsp; Generate preview</button>
+        <button type="button" class="btn btn--outline" id="e8dBtnPrint" disabled><i class="fas fa-file-pdf" aria-hidden="true"></i>&nbsp; Print / save as PDF</button>
+      </div>
+      <div class="e8d-report__empty" id="e8d-report-empty">
+        <i class="fas fa-file-lines" aria-hidden="true"></i>
+        <p>Your report preview appears here once generated.</p>
+      </div>
+      <article class="e8d-report__paper" id="e8d-report-paper" hidden></article>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       FAQ — follows the site-wide isvc-/sap-faq accordion conventions
+  ═══════════════════════════════ -->
+  <section class="e8d-faq" id="e8d-faq">
+    <div class="container e8d-faq__inner">
+      <div class="e8d-faq__head">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+      </div>
+      <div class="e8d-faq__list">
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">What exactly is an 8D report?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>A structured, team-based problem-solving record used across automotive, aerospace and manufacturing quality systems. The disciplines move from containment through verified corrective actions to systemic prevention and closure — usually in response to a customer complaint or a major internal escape.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">Does this builder replace a customer SCAR form?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>No. Customer and industry templates vary. This builder follows the recognised D0–D8 flow so your narrative, owners and dates stay consistent; align wording and attachments to your own quality system or customer form before submission.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">How does 8D relate to 5 Whys or an A3?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>5-Why and fishbone analysis feed D4 — this builder includes a guided 5-Why chain. An A3 can tell the same story on one page; an 8D is the formal corrective-action record with containment and verification steps attached.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">How long does a typical 8D investigation take?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>Containment is normally in place within hours or days. Proving root cause and closing every discipline typically takes from several days to a few weeks, depending on complexity and how quickly evidence can be gathered.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">Where is my data stored, and can I keep a copy?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>Entries stay in this browser's local storage — nothing is sent to a server — and the builder autosaves as you type. Use Export PDF to keep a readable copy of every captured entry, since clearing this browser's data removes the draft.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">What happens if my report is incomplete when I export it?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>The PDF still contains every entry captured so far and lists the disciplines with outstanding required fields, so reviewers see exactly what remains open instead of sections going missing silently.</p></div>
+        </div>
+
+        <div class="e8d-faq__item">
+          <button class="e8d-faq__q" aria-expanded="false">Can I use this tool for supplier quality or audits?<i class="fas fa-plus" aria-hidden="true"></i></button>
+          <div class="e8d-faq__a"><p>Yes. Draft the investigation narrative here, then align the wording and attachments to your own quality system or supplier corrective action form before it is filed.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       CTA
+  ═══════════════════════════════ -->
+  <section class="e8d-cta">
+    <div class="container e8d-cta__inner">
+      <div class="e8d-cta__left">
+        <div class="section-label">When the tool is not enough</div>
+        <h2 class="section-title">Need the loop to <em>stay closed</em>?</h2>
+        <p>The report is where the discipline starts, not where it ends. RethinkingWeb builds the systems that keep containment, corrective actions and KPI reviews running continuously — so recurrence prevention lives in software, not in a PDF.</p>
+      </div>
+      <div class="e8d-cta__right">
+        <a href="contact" class="btn btn--primary btn--lg">Book an execution review</a>
+        <a href="case" class="e8d-cta__alt">or see the quality-system work in our case studies <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div class="e8d-toast" id="e8dToast" role="status" aria-live="polite" hidden></div>
+
+<footer class="bg-[#0f172a] text-white pt-16 pb-8">
+    <div class="container">
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+        <div>
+          <a href="index" class="inline-block mb-4">
+            <img src="images/rtw_logo.webp" alt="RethinkingWeb" style="height:38px;width:auto;" />
+          </a>
+          <p class="text-white/80 text-sm leading-relaxed mb-6">Streamlining IT for an Ever Changing World</p>
+          <div class="flex gap-4">
+            <a href="https://www.linkedin.com/company/rethinkingweb/" target="_blank"
+              class="text-sm font-light tracking-wide text-white hover:text-white transition-colors duration-300 font-['Inter_Tight',sans-serif]">LinkedIn</a>
+            <a href="https://www.facebook.com/rethinkingweb/" target="_blank"
+              class="text-sm font-light tracking-wide text-white hover:text-white transition-colors duration-300 font-['Inter_Tight',sans-serif]">Facebook</a>
+          </div>
+        </div>
+
+       
+        <div>
+          <h4 class="text-xs font-light uppercase tracking-[0.22em] text-white mb-5 font-['Inter_Tight',sans-serif]">
+            Solutions</h4>
+          <div class="flex flex-col gap-3">
+            <a href="managed"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Managed
+              Services</a>
+            <a href="consulting"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">IT
+              Consulting &amp; Advisory</a>
+            <a href="cyber"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Cyber
+              Security</a>
+            <a href="web-development"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Web
+              Development</a>
+            <a href="mobile-development"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Mobile
+              Development</a>
+          </div>
+        </div>
+
+          
+        <div>
+          <div class="flex flex-col gap-3">
+            <a href="cloud"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Cloud
+              Services</a>
+            <a href="software"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Software
+              Development</a>
+            <a href="airtable"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Enterprise
+              Airtable Managed Services</a>
+            <a href="web-performance"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Web
+              Performance Optimization Services</a>
+            <a href="seo"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">On-page
+              Technical SEO implementation</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-light uppercase tracking-[0.22em] text-white mb-5 font-['Inter_Tight',sans-serif]">
+            Company</h4>
+          <div class="flex flex-col gap-3">
+            <a href="about"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">About
+              Us</a>
+            <a href="whyus"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Why
+              Us</a>
+            <a href="team"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Team</a>
+            <a href="careers"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Careers</a>
+            <a href="testimonials"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Testimonials</a>
+            <a href="case"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">Case
+              Studies</a>
+            <a href="yoarena"
+              class="text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]">YoArena
+              </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-light uppercase tracking-[0.22em] text-white mb-5 font-['Inter_Tight',sans-serif]">
+            Contact</h4>
+          <div class="flex flex-col gap-3">
+            <span
+              class="flex items-center gap-3 text-sm font-bold tracking-wide text-white font-['Inter_Tight',sans-serif]"><i
+                class="fas fa-location-dot text-orange"></i>USA</span>
+            <span
+              class="flex items-center gap-3 text-sm font-bold tracking-wide text-white font-['Inter_Tight',sans-serif]"><i
+                class="fas fa-location-dot text-orange"></i>Mumbai</span>
+            <span
+              class="flex items-center gap-3 text-sm font-bold tracking-wide text-white font-['Inter_Tight',sans-serif]"><i
+                class="fas fa-location-dot text-orange"></i>Vadodara</span>
+            <a href="mailto:info@rethinkingweb.com"
+              class="flex items-center gap-3 text-sm font-light tracking-wide text-white hover:text-orange transition-colors duration-300 font-['Inter_Tight',sans-serif]"><i
+                class="fas fa-envelope text-orange"></i>info@rethinkingweb.com</a>
+            <a href="contact"
+              class="inline-flex items-center justify-center self-start mt-2 px-5 py-2.5 rounded-lg bg-orange text-white text-sm font-semibold hover:bg-orange-dark transition-all duration-300">Schedule
+              Consultation</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
+        <a href="index"
+          class="text-xs font-light tracking-wide text-white/70 hover:text-white transition-colors duration-300 font-['Inter_Tight',sans-serif]">©
+          2026 RethinkingWeb</a>
+        <div class="flex gap-6">
+          <a href="terms"
+            class="text-xs font-light tracking-wide text-white/70 hover:text-white transition-colors duration-300 font-['Inter_Tight',sans-serif]">Terms
+            &amp; Conditions</a>
+          <a href="privacy"
+            class="text-xs font-light tracking-wide text-white/70 hover:text-white transition-colors duration-300 font-['Inter_Tight',sans-serif]">Privacy
+            Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page JS: nav, builder logic, report preview/PDF export -->
+  <script src="/js/8d.js"></script>
+
+  <script src="/js/floating-video.js"></script>
+</body>
+
+</html>

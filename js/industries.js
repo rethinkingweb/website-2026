@@ -100,6 +100,25 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ══════════════════════════════
+     4b. HERO CHIPS — scroll to their sector card / studio card.
+     <base href="/"> resolves fragment-only hrefs against the site root,
+     so a raw #ind-* link navigates to the homepage instead of jumping
+     within this page. Resolve the id locally, block that navigation,
+     and smooth-scroll clear of the fixed nav.
+  ══════════════════════════════ */
+  document.querySelectorAll('.ind-chip').forEach(chip => {
+    chip.addEventListener('click', e => {
+      const id = (chip.getAttribute('href') || '').slice(1);
+      const target = id ? document.getElementById(id) : null;
+      if (!target) return; /* unknown hash: leave default behaviour alone */
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - 88;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      history.replaceState(null, '', '/industries#' + id);
+    });
+  });
+
+  /* ══════════════════════════════
      5. SCROLL REVEAL — industry cards
   ══════════════════════════════ */
   if ('IntersectionObserver' in window) {
